@@ -1,36 +1,28 @@
 ## Implied keywords
 
-For a given object member, keywords (or their absence thereof) implied into determining schemas (because there can be _more than one_) the value associated with this member must validate against are:
+Keywords implied into determining schemas which values of an object instance must obey are:
 
-* <tt>properties</tt>,
-* <tt>patternProperties</tt>,
-* <tt>additionalProperties</tt>.
+* <tt>properties</tt> (default value: empty object),
+* <tt>patternProperties</tt> (default value: empty object),
+* <tt>additionalProperties</tt> (default value: empty schema -- note that boolean value <tt>true</tt> is equivalent to an empty schema as well).
 
 **NOTE:** at this point in the validation process, the object instance itself has **already been validated** by all the relevant keywords.
 
-## Default values for the three implied keywords
+This page starts with the algorithm to determine the set of schemas which an object value must obey. The entire algorithm is based on the member with which this value is associated.
 
-When absent, all three keywords have an empty object as a value. The difference comes form the fact that with regards to <tt>additionalItems</tt>, this empty object MUST be considered as an empty JSON Schema.
-
-Note also that if <tt>additionalItems</tt> has boolean value <tt>true</tt>, it is equivalent to an empty schema.
-
-This page starts with the algorithm to determine the set of schemas which an instance must obey, and will then give examples.
-
-## Algorithm to determine the schemas which an object member value must validate against
+## Algorithm for one instance member and its associated value
 
 We start with an empty set of schemas, which we will call <tt>s</tt>.
 
 ### Schemas from <tt>properties</tt>
 
-If one member of the <tt>properties</tt> keyword value has the same value than the target member of the object instance, then the corresponding value of <tt>properties</tt> (which is a schema) is added to <tt>s</tt>.
-
-But this does not end here...
+If one member of the <tt>properties</tt> keyword value has the same value than the target member, the corresponding value of <tt>properties</tt> is added to <tt>s</tt>.
 
 ### Schemas from <tt>patternProperties</tt>
 
-For the recall: members (keys) of <tt>patternProperties</tt> are ECMA 262 regular expressions (see [pattern](pattern)). We will call <tt>pp</tt> the set of members of <tt>patternProperties</tt> and will refer to the members of this set as regexes in this section.
+For the recall: members of <tt>patternProperties</tt> are ECMA 262 regular expressions (see [pattern](pattern)). For convenience, these members will be referred to as _regexes_ from now on.
 
-For each regex in <tt>pp</tt>, if it matches the target member successfully, then the value associated to that regex (again, a schema) is _also_ added to <tt>s</tt>.
+For each regex, if it matches the target member successfully, then the value associated to that regex is _also_ added to <tt>s</tt>.
 
 **This means that several schemas may be added to the set at this step!**
 
