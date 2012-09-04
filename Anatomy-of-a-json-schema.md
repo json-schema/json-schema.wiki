@@ -41,7 +41,7 @@ Schema keywords can be further divided according to their purpose (_OK, I made t
 
 ### Handling of unknown keywords
 
-Implementations are free to add support for keywords not defined here. However, it can be the case that one implementation "A" this particular keyword one meaning and implmentation "B" another.
+Implementations are free to add support for keywords not defined here. However, it can be the case that one implementation "A" give this particular keyword one meaning and implmentation "B" another.
 
 Therefore, it is recommended that unknown keywords be purely and simply ignored. "Recommended" only because the draft does not actually specify a policy to handle them. In essence, this means that:
 
