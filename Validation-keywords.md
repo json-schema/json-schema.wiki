@@ -1,0 +1,78 @@
+## Foreword
+
+In this page, you will find links to all currently existing defined validation keywords, and notes on the validation process itself.
+
+### Primitive types defined by JSON Schema
+
+JSON Schema defines the following primitive types (in alphabetical order):
+
+* **array**: any JSON array;
+* **boolean**: JSON values <tt>true</tt> and <tt>false</tt>;
+* **integer**: this is not defined in the JSON RFC per se; an integer is a numeric instance with no_ decimal part;
+* **number**: this is any JSON numeric instance (therefore, with or without a decimal part, which means every "integer" is also a "number");
+* **null**: the single JSON value <tt>null</tt>;
+* **object**: any JSON object;
+* **string**: any JSON string.
+
+Some keywords only apply to a defined set of primitive types, while other keywords apply to all instances. Sections below sort keywords according to this criterion.
+
+### The validation process
+
+An entire section is devoted to the validation process. More often than not, instances to be validated will be "containers", that is arrays or objects. For a given schema, this section will show how to determine which schema(s) a child instance will have to validate against.
+
+## Validating keywords sorted by instance type
+
+### Preliminary note
+
+If the type (as defined by JSON Schema) of the instance to validate is **not** one of the primitive types to which a particular keyword applies, then validation with regards to that keyword **succeeds**.
+
+Some keywords also have no meaning in the absence of other keywords: in this case, both will be covered in the same section.
+
+### Numeric instances (<tt>number</tt> and <tt>integer</tt>)
+
+The following keywords apply to numeric instances:
+
+* <tt>divisibleBy</tt>;
+* <tt>minimum</tt> and <tt>exclusiveMinimum</tt>;
+* <tt>maximum</tt> and <tt>exclusiveMaximum</tt>.
+
+### String instances
+
+The following keywords apply to string instances:
+
+* <tt>maxLength</tt>;
+* <tt>minLength</tt>;
+* <tt>pattern</tt>.
+
+### Array instances
+
+The following keywords apply to array instances:
+
+* <tt>additionalItems</tt>;
+* <tt>items</tt>;
+* <tt>maxItems</tt>;
+* <tt>minItems</tt>;
+* <tt>uniqueItems</tt>.
+
+### Object instances
+
+The following keywords apply to object instances:
+
+* <tt>additionalProperties</tt>;
+* <tt>dependencies</tt>;
+* <tt>patternProperties</tt>;
+* <tt>properties</tt> and <tt>required</tt>.
+
+### Any instance type
+
+The following keywords do not apply to any instance type and particular:
+
+* <tt>disallow</tt>;
+* <tt>enum</tt>;
+* <tt>extends</tt>;
+* <tt>format</tt>;
+* <tt>type</tt>.
+
+## Validation of "container" instances: determining what schema(s) a child item should validate against
+
+TODO
