@@ -1,6 +1,6 @@
 ## Description
 
-An object instance is valid against these two keywords if and only if the set of its members contains all required members as determined by these two keywords. See below.
+An object instance is valid against these two keywords if and only if it contains all required members as determined by these two keywords. See below.
 
 ## Valid values
 
@@ -12,7 +12,7 @@ This JSON Schema MAY contain a <tt>required</tt> keyword. In this case, this key
 
 ### Note
 
-Strictly speaking, <tt>required</tt> is a strange beast because it has no meaning in and of itself. It only has a meaning with regards to the enclosing keyword's value, and only if this keyword is indeed <tt>properties</tt>. For instance, this is a perfectly legal schema:
+Strictly speaking, <tt>required</tt> is a strange beast because it has no meaning in and of itself. It only has a meaning with regards to the enclosing keyword, and only if this keyword is indeed <tt>properties</tt>. For instance, this is a perfectly legal schema:
 
 ```json
 {
