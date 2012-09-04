@@ -6,6 +6,6 @@ Validation of an object instance against <tt>patternProperties</tt> always succe
 
 The value of this keyword MUST be an object.
 
-Members of this object MUST be valid ECMA 262 regular expressions (see [pattern](pattern)).
+Member names of this object MUST be valid ECMA 262 regular expressions (see [pattern](pattern)).
 
 Member values of this object MUST be objects. Furthermore, these objects MUST be valid JSON Schemas.
