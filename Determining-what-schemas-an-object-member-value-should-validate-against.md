@@ -70,7 +70,7 @@ And this object instance:
 [ { "type": "string" } ]
 ```
 
-* both regexes in <tt>patternProperties</tt> successfully match <tt>p1</tt>, so schemas associated with _both_ of these regexes (members) are added to the set, which is now:
+* both regexes in <tt>patternProperties</tt> successfully match <tt>p1</tt>, so schemas associated with _both_ of these regexes are added to the set, which is now:
 
 ```json
 [ { "type": "string" }, { "minLength": 10 }, { "format": "host-name" } ]
