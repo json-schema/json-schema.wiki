@@ -1,6 +1,6 @@
 ## Description
 
-An array instance is <tt>always</tt> valid with regards to this keyword. This keyword's purpose is to validate the elements of an array instance.
+An array instance is **always** valid with regards to this keyword. This keyword's purpose is to validate the elements of an array instance.
 
 ## Valid values
 
