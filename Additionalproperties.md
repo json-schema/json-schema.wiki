@@ -22,7 +22,7 @@ This is an example algorithm to determine if the instance is valid:
     * <tt>p</tt>: the set of members of the <tt>properties</tt> keyword value (if any);
     * <tt>pp</tt>: the set of members of the <tt>patternProperties</tt> keyword value (if any);
 * remove from <tt>s</tt> all values in <tt>p</tt>;
-* for each value in <tt>pp</tt> (which is an ECMA 262 regex, see [pattern](pattern)):
+* for each value in <tt>pp</tt> (which is an ECMA 262 regular expression, see [pattern](pattern)):
     * grab a value of <tt>s</tt>;
     * try and match it against the regex: if it matches, remove it from <tt>s</tt>;
 * the instance is valid if and only if, at this stage, <tt>s</tt> is _empty_.
