@@ -1,10 +1,6 @@
 ## Description
 
-An object instance is valid against these two keywords if and only if one of these conditions are true:
-* the instance is not an object, or:
-* the instance is an object, and both the following are true:
-    * for every property specified using the <tt>required</tt> property (as described below), there is a value defined in the instance
-    * for every property of the instance that has a corresponding entry in the schema's <tt>properties</tt>, the value of that instance in the property is valid according to the schema listed under <tt>properties</tt>
+An object instance is valid against these two keywords if and only if the set of its members contains all required members as determined by these two keywords. See below.
 
 ## Valid values
 
@@ -26,41 +22,7 @@ Strictly speaking, <tt>required</tt> is a strange beast because it has no meanin
 
 but <tt>required</tt> here serves no purpose.
 
-## Example: <tt>properties</tt>
-
-Considering this schema:
-
-```json
-{
-    "properties": {
-        "a": { "type": "string" }
-    }
-}
-```
-
-then the following instances are valid:
-
-```json
-{
-    "a": "foo"
-}
-```
-
-```json
-{
-    "b": []
-}
-```
-
-but the following is not:
-
-```json
-{
-    "a": 1.5
-}
-```
-
-## Example: <tt>required</tt>
+## Example
 
 Considering this schema:
 
