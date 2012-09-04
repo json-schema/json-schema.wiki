@@ -1,4 +1,10 @@
-The <tt>schema</tt> property of the Link Description Object describes the format of any data that should be submitted as part of the request when following the link.  The <tt>encType</tt> property describes how that data should be encoded when submitting it.
+Hyper-links can be completely static - all information is pre-defined, and an agent just needs to fetch the resource using whatever method is appropriate for that URI scheme (for instance, in HTTP the default method is GET).
+
+But some hyper-links can include data, submitted as part of the request.
+
+* <tt>method</tt> - the method used to follow the hyperlink.  For HTTP (or HTTPS), this could be "GET" or "POST"
+* <tt>encType</tt> - how to encode any data you are providing when you request the link, described as a MIME type
+* <tt>schema</tt> - describes the format of any data that should be submitted as part of the request when following the link.
 
 # Walkthrough 1: simple search
 
