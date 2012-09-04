@@ -52,7 +52,7 @@ The following keywords apply to array instances:
 
 * [<tt>additionalItems</tt>](additionalItems);
 * [<tt>items</tt>](items);
-* <tt>maxItems</tt>;
+* [<tt>maxItems</tt>](maxItems);
 * <tt>minItems</tt>;
 * <tt>uniqueItems</tt>.
 
