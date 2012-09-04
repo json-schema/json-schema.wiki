@@ -69,11 +69,11 @@ After the first step of the algorithm, <tt>"p1"</tt> is removed from <tt>s</tt>,
 For the second step:
 
 * <tt>"p"</tt> matches <tt>"p2"</tt>;
-* <tt>"\\\\d"</tt< matches <tt>"a32&o"</tt>;
+* <tt>"\\\\d"</tt> matches <tt>"a32&o"</tt>;
 * <tt>"p"</tt> matches <tt>"apple"</tt>.
 
 Which means <tt>s</tt> is left with the following values:
 
 <tt>{ "", "finance" }</tt>
 
-Therefore, validation fails.
+It is therefore nonempty, which means validation **fails**.
