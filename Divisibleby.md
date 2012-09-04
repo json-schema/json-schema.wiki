@@ -18,7 +18,7 @@ Against this schema:
 
 the following instances are valid:
 
-* <tt>0</tt>,
+* <tt>0</tt>;
 * <tt>10.8</tt>;
 * <tt>5.4</tt>;
 * <tt>-5.4</tt>;
