@@ -25,7 +25,8 @@ Say we have a Link Description Object:
                     "required": true
                 },
                 "resultsPerPage": {
-                    "enum": [10, 20, 30, 50, 100]
+                    "enum": [10, 20, 30, 50, 100],
+                    "default": 20
                 }
             },
             "additionalProperties": false
