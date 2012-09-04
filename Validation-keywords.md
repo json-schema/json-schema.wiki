@@ -8,7 +8,7 @@ JSON Schema defines the following primitive types (in alphabetical order):
 
 * **array**: any JSON array;
 * **boolean**: JSON values <tt>true</tt> and <tt>false</tt>;
-* **integer**: this is not defined in the JSON RFC per se; an integer is a numeric instance with no_ decimal part;
+* **integer**: this is not defined in the JSON RFC per se; an integer is a numeric instance with _no_ decimal part;
 * **number**: this is any JSON numeric instance (therefore, with or without a decimal part, which means every "integer" is also a "number");
 * **null**: the single JSON value <tt>null</tt>;
 * **object**: any JSON object;
@@ -28,7 +28,7 @@ If the type (as defined by JSON Schema) of the instance to validate is **not** o
 
 Some keywords also have no meaning in the absence of other keywords: in this case, both will be covered in the same section.
 
-Each page describes the valid values for a particular keyword. It should be noted that, with keywords related to arrays and objects, a keyword has no validation purpose at the _instance_ level but only for this instance's _children_ (array elements, object member values). This will be mentioned when appropriate.
+Each page describes the valid values for a particular keyword. It should be noted that, with keywords related to arrays and objects, some keywords have no validation purpose at the _instance_ level but only for this instance's _children_ (array elements, object member values). This will be mentioned when appropriate.
 
 ### Numeric instances (<tt>number</tt> and <tt>integer</tt>)
 
