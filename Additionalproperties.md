@@ -29,7 +29,7 @@ This is an example algorithm to determine if the instance is valid:
 
 ### Example
 
-Consider the following schema:
+Consider the following schema (note: the regular expression <tt>\\d</tt> matches a single digit):
 
 ```json
 {
