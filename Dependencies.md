@@ -86,5 +86,6 @@ while the following is not:
     "a": true,
     "x": 1.1
 }
+```
 
-(<tt>"x"</tt> is not an integer).
+since <tt>"x"</tt> is not an integer.
