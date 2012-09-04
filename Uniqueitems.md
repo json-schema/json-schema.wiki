@@ -12,10 +12,10 @@ Two JSON values are considered equal if and only if:
 * both are of type boolean, number or string and have the same value; or
 * both are arrays, and:
     * have the same number of elements, and
-    * each element of both arrays, at the same position, are equal to one another according to this definition; or
+    * elements of both arrays, at the same position, are equal according to this definition; or
 * both are objects, and:
     * have the same set of members (keys), and
-    * each value of a given member for both objects are equal to one another according to this definition.
+    * member values of both objects, for the same member, are equal according to this definition.
 
 Phew.
 
