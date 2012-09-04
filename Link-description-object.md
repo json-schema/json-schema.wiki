@@ -10,6 +10,8 @@ A Link Description Object must be an object, and it has the following properties
 
 These properties describe exactly what an agent needs to do to follow the hyperlink.
 
-* [<tt>method</tt>](method) - the method used to follow the hyperlink.  For HTTP (or HTTPS), this could be "GET" or "POST"
-* [<tt>encType</tt>](encType) - how to encode any data you are providing when you request the link, as a MIME type
-* [<tt>schema</tt>](schema) - a schema for the data that should be supplied along with the link.
+* <tt>method</tt> - the method used to follow the hyperlink.  For HTTP (or HTTPS), this could be "GET" or "POST"
+* <tt>encType</tt> - how to encode any data you are providing when you request the link, as a MIME type
+* <tt>schema</tt> - a schema for the data that should be supplied along with the link.
+
+These three properties interact very closely, so they are all described on the same page: [schema, encType and method](schema, encType and method).
