@@ -28,10 +28,12 @@ Boolean value <tt>true</tt> can be considered equivalent to an empty schema.
 
 Given this schema:
 
+```json
 {
     "items": [ {}, {}, {} ],
     "additionalItems": false
 }
+```
 
 the following instances are valid:
 
