@@ -9,7 +9,7 @@ The validity of an object instance with regards to this keyword depends on its v
 
 The value for <tt>additionalProperties</tt> MUST be a boolean or an object. If it is an object, then this object MUST be a valid JSON Schema.
 
-Boolean value <tt>true</tt> may be considered the same as an empty schema (ie, <tt>{}</tt>).
+Boolean value <tt>true</tt> may be considered the same as an empty schema.
 
 ## Determining validation success if <tt>additionalProperties</tt> has boolean value <tt>false</tt>
 
