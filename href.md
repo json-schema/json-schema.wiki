@@ -25,4 +25,6 @@ So inside the <tt>links</tt> property is a single Link Description Object.  The 
 
 However, if we want to get the comments for the above instance, we should **not** fetch <tt>http://example.com/posts/{postId}/comments</tt>.  To find out the URI that we should fetch, we need to fill out this template with values from our instance.
 
+### Filling out the template
+
 Essentially, we just want to look for pairs of <tt>{</tt> and <tt>}</tt>.  The values in between these curly brackets are keys.  In this case, there only have one pair of brackets, and the text inside them is <tt>"postId"</tt>.  This means that to find the URI of the instance's commentary, we replace <tt>"{postId}"</tt> with the value of our instance's <tt>postId</tt> property.
