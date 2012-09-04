@@ -1,6 +1,6 @@
 ## Description
 
-An array instance is _always_ structurally valid with regards to this keyword; this keyword is meant to validate the _elements_ of an array instance.
+Validation of an array instance always succeeds with regards to this keyword. The purpose of <tt>items</tt> is to validate an array instance's children (ie, elements).
 
 ## Valid values
 
