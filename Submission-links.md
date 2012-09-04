@@ -38,7 +38,7 @@ This link represents a URI for some kind of search service.  However, just makin
 So, to use the link properly, we assemble some data that follows the schema described in the <tt>schema</tt> property: *(note that the <tt>resultsPerPage</tt> property is optional)*
 
     {
-        "searchText": "foo bar".
+        "searchText": "foo bar",
         "resultsPerPage": 30
     }
 
