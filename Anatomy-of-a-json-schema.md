@@ -8,9 +8,9 @@ A JSON Schema is a JSON Object, as defined by the [JSON RFC](http://tools.ietf.o
 {}
 ```
 
-which validates everything.
+also called (quite obviously so) an _empty schema_.
 
-### Parent Schema
+### Parent schema
 
 Schemas _can_ be nested. For instance, this is a legal JSON Schema:
 
@@ -23,17 +23,21 @@ Schemas _can_ be nested. For instance, this is a legal JSON Schema:
 }
 ```
 
-A _parent schema_ is a schema which enclosing schema is itself. In the example above, the schema with name <tt>parent</tt> is a parent schema. <tt>{ "foo": "bar" }</tt>, however, is not: its enclosing schema is the schema with name <tt>parent</tt>.
+A _parent schema_ is a schema which _enclosing schema_ is itself. In the example above, the schema with name <tt>parent</tt> is a parent schema. <tt>{ "foo": "bar" }</tt>, however, is not: its enclosing schema is the schema with name <tt>parent</tt>.
 
-### Keywords, instance
+### Instance
 
-In the scope of JSON Schema, what is called _members_ (ie, keys of an object) in the JSON RFC will be called **keywords** (or schema keywords). A JSON document to be analyzed by a JSON Schema is called an **instance**.
+An _instance_ is any JSON document to be processed by a JSON Schema. And it _does_ mean any: <tt>null</tt> is a valid instance, so is <tt>true</tt>, so is <tt>11.923</tt>, etc.
+
+### Keywords
+
+In the scope of JSON Schema, what is called _members_ (ie, keys of an object) in the JSON RFC will be called **keywords** (or schema keywords).
 
 Schema keywords can be further divided according to their purpose (_OK, I made this up and this is not in the draft yet, but I think it is a decent way of sorting them out_). Each purpose has its own, dedicated wiki page:
 
-* **[identifying keywords](identifying keywords)**: these keywords help identify the schema in a unique way. Those are <tt>$ref</tt> and <tt>id</tt>.
-* **[validation keywords](validation keywords)**: these keywords are used by implementations to actually validate instances.
-* **[informational keywords](informational keywords)**: these keywords add documentation to a JSON Schema. This documentation can be displayed to the user interactively so that she understand the purpose of the data which is being produced.
+* **[identifying keywords](identifying keywords)**: these keywords help identify schemas in a unique way. There are two such keywords: <tt>$ref</tt> and <tt>id</tt>.
+* **[validation keywords](validation keywords)**: these keywords are used to verify the validity of instances against a schema.
+* **[informational keywords](informational keywords)**: these keywords add documentation to a JSON Schema. This documentation can be displayed to the user interactively so that she understand the purpose of the data being produced.
 
 ### Handling of unknown keywords
 
