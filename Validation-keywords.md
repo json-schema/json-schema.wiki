@@ -69,7 +69,7 @@ The following keywords apply to object instances:
 
 The following keywords do not apply to any instance type in particular:
 
-* <tt>disallow</tt>;
+* [<tt>disallow</tt>](disallow);
 * [<tt>enum</tt>](enum);
 * [<tt>extends</tt>](extends);
 * [<tt>format</tt>](format);
