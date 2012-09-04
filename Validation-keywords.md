@@ -22,13 +22,15 @@ An entire section is devoted to the validation process. More often than not, ins
 
 ## Validating keywords sorted by instance type
 
-### Preliminary note
+### Preliminary notes
 
 If the type (as defined by JSON Schema) of the instance to validate is **not** one of the primitive types to which a particular keyword applies, then validation with regards to that keyword **succeeds**.
 
 Some keywords also have no meaning in the absence of other keywords: in this case, both will be covered in the same section.
 
-Each page describes the valid values for a particular keyword. **It should be noted that, with keywords related to arrays and objects, some keywords have no validation purpose at the _instance_ level but only for this instance's _children_ (array elements, object member values)**. This will be mentioned when appropriate.
+Each page describes the valid values for a particular keyword, or set of keywords.
+
+**It should be noted that the validation process highlighted below for container instances (arrays, objects) only describes the STRUCTURAL validation aspects. Validation of a container's individual children (array elements, object values) is covered in the next section.**
 
 ### Numeric instances (<tt>number</tt> and <tt>integer</tt>)
 
