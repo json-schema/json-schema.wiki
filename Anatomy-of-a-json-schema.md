@@ -35,7 +35,7 @@ In the scope of JSON Schema, what is called _members_ (ie, keys of an object) in
 
 Schema keywords can be further divided according to their purpose (_OK, I made this up and this is not in the draft yet, but I think it is a decent way of sorting them out_). Each purpose has its own, dedicated wiki page:
 
-* **[identifying keywords](identifying keywords)**: these keywords help identify schemas in a unique way. There are two such keywords: <tt>$ref</tt> and <tt>id</tt>.
+* **[identifying keywords](identifying keywords)**: these keywords help identify schemas in a unique way, or find other schemas. There are three such keywords: <tt>$schema</tt>, <tt>$ref</tt> and <tt>id</tt>.
 * **[validation keywords](validation keywords)**: these keywords are used to verify the validity of instances against a schema.
 * **[documentation keywords](documentation keywords)**: these keywords add documentation to a JSON Schema. This documentation can be displayed to the user interactively (so that she understand the purpose of the data being produced) or used by developers to gain insight into the purpose of data structures.
 * **[hyperlink keywords](hyperlink keywords)**: these keywords describe relationships between instances and other resources, including data to submit with the request
