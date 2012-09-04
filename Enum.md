@@ -29,5 +29,5 @@ the following instances are valid:
 the following instances are invalid:
 
 * <tt>[ null ]</tt>;
-* <tt>{ "x": [ 31.5, 3, 0.0 ] }</tt> (it _is_ invalid: even though <tt>0</tt> and <tt>0.0</tt> are equal mathematecally speaking, their JSON representation differs);
+* <tt>{ "x": [ 31.5, 3, 0.0 ] }</tt> (it _is_ invalid: even though <tt>0</tt> and <tt>0.0</tt> are equal mathematically speaking, their JSON representation differs);
 * <tt>"hello, world"</tt>.
