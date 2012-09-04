@@ -1,6 +1,6 @@
 The <tt>schema</tt> property of the Link Description Object describes the format of any data that should be submitted as part of the request when following the link.  The <tt>encType</tt> property describes how that data should be encoded when submitting it.
 
-# Walkthrough 1
+# Walkthrough 1: simple search
 
 ## Assembling data
 
