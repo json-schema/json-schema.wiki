@@ -54,7 +54,7 @@ The following keywords apply to array instances:
 * [<tt>items</tt>](items);
 * [<tt>maxItems</tt>](maxItems);
 * [<tt>minItems</tt>](minItems);
-* <tt>uniqueItems</tt>.
+* [<tt>uniqueItems</tt>](uniqueItems).
 
 ### Object instances
 
