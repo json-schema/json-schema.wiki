@@ -15,7 +15,7 @@ Two JSON values are considered equal if and only if:
     * each element of both arrays, at the same position, are equal to one another according to this definition; or
 * both are objects, and:
     * have the same set of members (keys), and
-    * each value for a given member for both objects are equal to one another according to this definition.
+    * each value of a given member for both objects are equal to one another according to this definition.
 
 Phew.
 
