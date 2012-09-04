@@ -1,6 +1,6 @@
 ## Implied keywords
 
-For an object member value, keywords (or their absence thereof) implied into determining schemas (because there can be _more than one_) which this member value are obeyed are:
+For a given object member, keywords (or their absence thereof) implied into determining schemas (because there can be _more than one_) the value associated with this member must validate against are:
 
 * <tt>properties</tt>,
 * <tt>patternProperties</tt>,
