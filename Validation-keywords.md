@@ -61,7 +61,7 @@ The following keywords apply to array instances:
 The following keywords apply to object instances:
 
 * [<tt>additionalProperties</tt>](additionalProperties);
-* <tt>dependencies</tt>;
+* [<tt>dependencies</tt>](dependencies);
 * <tt>patternProperties</tt>;
 * <tt>properties</tt> and <tt>required</tt>.
 
