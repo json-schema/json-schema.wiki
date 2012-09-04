@@ -67,10 +67,10 @@ The following keywords apply to object instances:
 
 ### Any instance type
 
-The following keywords do not apply to any instance type and particular:
+The following keywords do not apply to any instance type in particular:
 
 * <tt>disallow</tt>;
-* <tt>enum</tt>;
+* [<tt>enum</tt>](enum);
 * <tt>extends</tt>;
 * <tt>format</tt>;
 * <tt>type</tt>.
