@@ -32,7 +32,7 @@ Some keywords also have no meaning in the absence of other keywords: in this cas
 
 The following keywords apply to numeric instances:
 
-* <tt>divisibleBy</tt>;
+* [<tt>divisibleBy</tt>](<tt>divisibleBy</tt>);
 * <tt>minimum</tt> and <tt>exclusiveMinimum</tt>;
 * <tt>maximum</tt> and <tt>exclusiveMaximum</tt>.
 
