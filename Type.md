@@ -1,6 +1,6 @@
 ## Description
 
-An instance is valid with regards to this keyword if:
+An instance is valid with regards to this keyword if and only if:
 
 * its type is one of the primitive types specified by this keyword, if any (see <a href="https://github.com/json-schema/json-schema/wiki/Validation-keywords">here</a> for a list); or
 * it is valid against at least one of the schemas specified by this keyword, if any.
