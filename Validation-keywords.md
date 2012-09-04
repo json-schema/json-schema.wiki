@@ -28,6 +28,8 @@ If the type (as defined by JSON Schema) of the instance to validate is **not** o
 
 Some keywords also have no meaning in the absence of other keywords: in this case, both will be covered in the same section.
 
+Each page describes the valid values for a particular keyword. It should be noted that, with keywords related to arrays and objects, a keyword has no validation purpose at the _instance_ level but only for this instance's _children_ (array elements, object member values). This will be mentioned when appropriate.
+
 ### Numeric instances (<tt>number</tt> and <tt>integer</tt>)
 
 The following keywords apply to numeric instances:
