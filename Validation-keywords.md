@@ -75,6 +75,12 @@ The following keywords do not apply to any instance type in particular:
 * [<tt>format</tt>](format);
 * [<tt>type</tt>](type).
 
-## Validation of "container" instances: determining what schema(s) a child item should validate against
+## Validation of arrays and objects: determining what schema(s) an array element/object member should validate against
 
-TODO
+This is an entire topic by itself, since the algorithm to determine these is not obvious.
+
+It is easier for arrays, since an element will only have one schema to validate against. Not so with objects!
+
+Read on below:
+
+* <a href="https://github.com/json-schema/json-schema/wiki/Determining-what-schema-an-array-element-should-validate-against">how to determine which schema an array element should validate against</a>;
