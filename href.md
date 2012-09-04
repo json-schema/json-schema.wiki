@@ -6,20 +6,23 @@ Let's work through a simple example, to see how it works.
 
 Say we have an object:
 
-    {
-        "postId": 101
-    }
+```json
+{
+    "postId": 101
+}
 
 The schema describing the object looks like this:
 
-    {
-        "links": [
-            {
-                "href": "http://example.com/posts/{postId}/comments",
-                "rel": "comments"
-            }
-        ]
-    }
+```json
+{
+    "links": [
+        {   
+            "href": "http://example.com/posts/{postId}/comments",
+            "rel": "comments"
+        }   
+    ]   
+}
+```
 
 So inside the <tt>links</tt> property is a single Link Description Object.  The <tt>href</tt> property of that Link Description Object is <tt>"http://example.com/posts/{postId}/children"</tt>.  The <tt>rel</tt> property tells us that the link being described contains commentary on the post.
 
@@ -35,14 +38,18 @@ If the instance for which the links are being described is not an object, then t
 
 For example, if our instance data was a simple string:
 
-    "foo"
+```json
+"foo"
+```
 
 and our Link Description Object was as follows:
 
-    {
-        "href": "http://example.com/strings/{@}",
-        "rel",
-    }
+```json
+{
+    "href": "http://example.com/strings/{@}",
+    "rel",
+}
+```
 
 then the value of our instance should be inserted into <tt>href</tt>, resulting in a URI of: <tt>"http://example.com/strings/foo"</tt>.
 
