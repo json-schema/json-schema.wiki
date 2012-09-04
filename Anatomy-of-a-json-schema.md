@@ -37,13 +37,14 @@ Schema keywords can be further divided according to their purpose (_OK, I made t
 
 * **[identifying keywords](identifying keywords)**: these keywords help identify schemas in a unique way. There are two such keywords: <tt>$ref</tt> and <tt>id</tt>.
 * **[validation keywords](validation keywords)**: these keywords are used to verify the validity of instances against a schema.
-* **[informational keywords](informational keywords)**: these keywords add documentation to a JSON Schema. This documentation can be displayed to the user interactively so that she understand the purpose of the data being produced.
+* **[documentation keywords](documentation keywords)**: these keywords add documentation to a JSON Schema. This documentation can be displayed to the user interactively (so that she understand the purpose of the data being produced) or used by developers to gain insight into the purpose of data structures.
+* **[hyperlink keywords](hyperlink keywords)**: these keywords describe relationships between instances and other resources, including data to submit with the request
 
 ### Handling of unknown keywords
 
 Implementations are free to add support for keywords not defined here. However, it can be the case that one implementation "A" give this particular keyword one meaning and implmentation "B" another.
 
-Therefore, it is recommended that unknown keywords be purely and simply ignored. "Recommended" only because the draft does not actually specify a policy to handle them. In essence, this means that:
+Therefore, it is recommended that unknown keywords be ignored. "Recommended" only because the draft does not actually specify a policy to handle them. In essence, this means that:
 
 ```json
 { "foo": "bar" }
