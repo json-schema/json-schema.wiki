@@ -41,7 +41,7 @@ The following keywords apply to numeric instances:
 The following keywords apply to string instances:
 
 * [<tt>maxLength</tt>](maxLength);
-* <tt>minLength</tt>;
+* [<tt>minLength</tt>](minLength);
 * <tt>pattern</tt>.
 
 ### Array instances
