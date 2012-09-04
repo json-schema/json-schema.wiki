@@ -19,7 +19,7 @@ In this case, all elements of the array instance MUST be valid against the <tt>i
 
 Again, see [items](items).
 
-If this is an array, then the schema which a particular array element must validate against depends on its index. There are two possibilities:
+If this is an array, then the schema tovalidate against depends on the index of the array element. There are two possibilities:
 
 ### The element index is less than, or equal to, the highest index in the <tt>items</tt> array
 
