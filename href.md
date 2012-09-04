@@ -54,6 +54,7 @@ In order to correctly insert values into the template to create a URI, the value
 
 ## User input
 
-If an instance does not have suitable values to insert into the template, then it can
+If an instance does not have suitable values to insert into the template, then it *might*:
 * prompt the user for input when they wish to follow the link
 * simply ignore the link
+* do something else entirely
