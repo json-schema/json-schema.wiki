@@ -18,12 +18,13 @@ Against this schema:
 
 the following instances are valid:
 
+* <tt>0</tt>.
 * <tt>10.8</tt>;
 * <tt>5.4</tt>;
-* <tt>108000000000000000000000000540</tt>.
+* <tt>-5.4</tt>;
+* <tt>108000000000000540</tt>.
 
 The following instances are invalid:
 
-* <tt>10.800000000000000000000000000000000000000000000000000000000000000000000000000001</tt>;
+* <tt>10.8000001</tt>;
 * <tt>5.5</tt>;
-* <tt>0</tt>.
