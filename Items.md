@@ -1,6 +1,6 @@
 ## Description
 
-An array instance is _always_ structurally valid with regards to this keyword; this keyword is meant to validate the _elements of an array instance.
+An array instance is _always_ structurally valid with regards to this keyword; this keyword is meant to validate the _elements_ of an array instance.
 
 ## Valid values
 
