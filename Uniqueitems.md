@@ -33,14 +33,15 @@ Given this schema:
 }
 ```
 
-the following instances are invalid (they contain duplicate items):
-
-* <tt>[ 0, 1, 1 ]</tt>;
-* <tt>[ null, null ]</tt>;
-* <tt>[ { "a": "b" }, { "a": "b" }, { "a": "b" }, { "a": "b" }, { "a": "b" } ]</tt>;
-
 the following instances are valid:
 
 * <tt>[]</tt>;
 * <tt>[ 1, 2 ]</tt>;
 * <tt>[ 1, "1" ]</tt>.
+
+and the following instances are invalid (they contain duplicate items):
+
+* <tt>[ 0, 1, 1 ]</tt>;
+* <tt>[ null, null ]</tt>;
+* <tt>[ { "a": "b", "c": "d"}, { "c": "d", "a": "b" } ]</tt> (the order of properties does not matter)
+* <tt>[ { "a": "b" }, { "a": "b" }, { "a": "b" }, { "a": "b" }, { "a": "b" } ]</tt>;
