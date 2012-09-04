@@ -28,7 +28,7 @@ If the type (as defined by JSON Schema) of the instance to validate is **not** o
 
 Some keywords also have no meaning in the absence of other keywords: in this case, both will be covered in the same section.
 
-Each page describes the valid values for a particular keyword. It should be noted that, with keywords related to arrays and objects, some keywords have no validation purpose at the _instance_ level but only for this instance's _children_ (array elements, object member values). This will be mentioned when appropriate.
+Each page describes the valid values for a particular keyword. **It should be noted that, with keywords related to arrays and objects, some keywords have no validation purpose at the _instance_ level but only for this instance's _children_ (array elements, object member values)**. This will be mentioned when appropriate.
 
 ### Numeric instances (<tt>number</tt> and <tt>integer</tt>)
 
@@ -75,7 +75,7 @@ The following keywords do not apply to any instance type in particular:
 * [<tt>format</tt>](format);
 * [<tt>type</tt>](type).
 
-## Validation of arrays and objects: determining what schema(s) an array element/object member should validate against
+## Validation of array elements/object member values
 
 This is an entire topic by itself, since the algorithm to determine these is not obvious.
 
@@ -84,3 +84,4 @@ It is easier for arrays, since an element will only have one schema to validate 
 Read on below:
 
 * <a href="https://github.com/json-schema/json-schema/wiki/Determining-what-schema-an-array-element-should-validate-against">how to determine which schema an array element should validate against</a>;
+* <a href="https://github.com/json-schema/json-schema/wiki/Determining-what-schemas-an-object-member-value-should-validate-against">how to determine which schemas an object member value should validate against</a>.
