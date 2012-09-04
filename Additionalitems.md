@@ -12,7 +12,7 @@ If <tt>additionalItems</tt> is an object, validation of the instance always succ
 
 ### If <tt>items</tt> is an object
 
-If <tt>items</tt> is an object, validation of the instance always succeeds.
+If <tt>items</tt> is an object, validation of the instance always succeeds, regardless of the value of <tt>additionalItems</tt>.
 
 ### If <tt>items</tt> is an array
 
