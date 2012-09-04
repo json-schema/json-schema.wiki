@@ -9,5 +9,5 @@ Here you will find mainly two types of contents:
 
 Contributions are welcome.
 
-* [Anatomy of a JSON Schema](Anatomy of a JSON Schema)
-* [Draft discussion](Draft discussion)
+* [Anatomy of a JSON Schema](Anatomy-of-a-JSON-Schema)
+* [Draft discussion](Draft-discussion)
