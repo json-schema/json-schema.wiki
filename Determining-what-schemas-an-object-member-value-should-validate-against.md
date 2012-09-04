@@ -116,7 +116,7 @@ And this object instance:
 []
 ```
 
-* the set being empty at this point, this time, the schema associated with <tt>additionalProperties</tt> must be added; the final set of schemas which the value of member <tt>p2</tt> must obey is therefore:
+* the set being empty at this point, this time, the schema associated with <tt>additionalProperties</tt> must be added; the final set of schemas which the value of member <tt>x</tt> must obey is therefore:
 
 ```json
 [ { "disallow": "boolean" } ]
