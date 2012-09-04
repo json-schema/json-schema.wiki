@@ -10,6 +10,7 @@ Say we have an object:
 {
     "postId": 101
 }
+```
 
 The schema describing the object looks like this:
 
