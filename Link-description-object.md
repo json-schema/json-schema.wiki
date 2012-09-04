@@ -14,4 +14,4 @@ These properties describe exactly what an agent needs to do to follow the hyperl
 * <tt>encType</tt> - how to encode any data you are providing when you request the link, as a MIME type
 * <tt>schema</tt> - a schema for the data that should be supplied along with the link.
 
-These three properties interact very closely, so they are all described on the same page: [schema, encType and method](schema, encType and method).
+These three properties interact very closely, so they are all described on the same page: [submission links](submission links).
