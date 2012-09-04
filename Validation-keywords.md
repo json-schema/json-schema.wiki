@@ -49,7 +49,7 @@ The following keywords apply to string instances:
 The following keywords apply to array instances:
 
 * [<tt>additionalItems</tt>](additionalItems);
-* <tt>items</tt>;
+* [<tt>items</tt>](items);
 * <tt>maxItems</tt>;
 * <tt>minItems</tt>;
 * <tt>uniqueItems</tt>.
