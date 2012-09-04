@@ -2,6 +2,10 @@
 
 The validity of an array instance with regards to this keyword depends on both the type of this keyword's value and the type of the <tt>items</tt> keyword's value.
 
+### If <tt>additionalItems</tt> is boolean value <tt>true</tt>
+
+If <tt>additionalItems</tt> is boolean value <tt>true</tt>, validation of the instance always succeeds.
+
 ### If <tt>additionalItems</tt> is an object
 
 If <tt>additionalItems</tt> is an object, validation of the instance always succeeds.
