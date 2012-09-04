@@ -63,7 +63,7 @@ The following keywords apply to object instances:
 * [<tt>additionalProperties</tt>](additionalProperties);
 * [<tt>dependencies</tt>](dependencies);
 * [<tt>patternProperties</tt>](patternProperties);
-* <tt>properties</tt> and <tt>required</tt>.
+* [<tt>properties</tt> and <tt>required</tt>](properties and required).
 
 ### Any instance type
 
