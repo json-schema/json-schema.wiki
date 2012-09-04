@@ -5,7 +5,7 @@ For an array instance, keywords (or their absence, thereof) implied into determi
 * <tt>items</tt>,
 * <tt>additionalItems</tt>.
 
-**NOTE**: at this point, the array instance itself **is already validated**, which means it has passed the validation process for all items related keywords.
+**NOTE**: at this point in the validation process, the array instance itself has **already been validated** by all the relevant keywords.
 
 ## If <tt>items</tt> is absent
 
