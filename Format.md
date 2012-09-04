@@ -18,7 +18,7 @@ Given this schema:
 
 ```json
 {
-    "format": "hostname"
+    "format": "host-name"
 }
 ```
 
