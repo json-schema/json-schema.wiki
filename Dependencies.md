@@ -8,7 +8,7 @@ The value of this keyword MUST be an object.
 
 An object value MUST be either a string, an array or an object.
 
-If the value is an array, then elements of this array MUST be string.
+If the value is an array, then elements of this array MUST be string values.
 
 If the value is an object, then this object MUST be a valid JSON Schema.
 
