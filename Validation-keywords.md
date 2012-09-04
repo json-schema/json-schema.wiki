@@ -73,7 +73,7 @@ The following keywords do not apply to any instance type in particular:
 * [<tt>enum</tt>](enum);
 * [<tt>extends</tt>](extends);
 * [<tt>format</tt>](format);
-* <tt>type</tt>.
+* [<tt>type</tt>](type).
 
 ## Validation of "container" instances: determining what schema(s) a child item should validate against
 
