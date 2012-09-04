@@ -16,7 +16,9 @@ If it is an object, this object MUST be a valid JSON Schema.
 
 If it is an array, elements of this array MUST be objects, and each of these objects MUST be a valid JSON Schema.
 
-## Examples
+## Example
+
+This example covers the case where <tt>additionalItems<tt> is false and <tt>items</tt> is an array of schemas, since this is the only case where validation of an array instance may fail.
 
 Given this schema:
 
