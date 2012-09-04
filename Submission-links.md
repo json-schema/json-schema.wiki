@@ -38,7 +38,8 @@ This link represents a URI for some kind of search service.  However, just makin
 So, to use the link properly, we assemble some data that follows the schema described in the <tt>schema</tt> property: *(note that the <tt>resultsPerPage</tt> property is optional)*
 
     {
-        "searchText": "foo bar"
+        "searchText": "foo bar".
+        "resultsPerPage": 30
     }
 
 Now we are ready to use our link, but how do we communicate this data to the server?  The answer lies in the <tt>encType</tt> property of the link description object.
@@ -47,8 +48,8 @@ Now we are ready to use our link, but how do we communicate this data to the ser
 
 The <tt>encType</tt> property determines the encoding scheme for our data.  In this case, it is <tt>application/x-www-form-urlencoded</tt> - this is the format used in query strings, such as <tt>?foo=bar&baz=qux</tt>.
 
-So the encoding of our submission data using this scheme is <tt>searchText=foo%20bar</tt>.
+So the encoding of our submission data using this scheme is <tt>searchText=foo%20bar&resultsPerPage=30</tt>.
 
-## Go!
+## Making the request
 
-Since our <tt>method</tt> is <tt>"GET"</tt>, the appropriate place for us to put this data is in the query string.  So to follow this link, using our custom-made data, we end up making a request to the URI: <tt>"http://example.com/search?searchText=foo%20bar"</tt>.
+Since our <tt>method</tt> is <tt>"GET"</tt>, the appropriate place for us to put this data is in the query string.  So to follow this link, using our custom-made data, we end up making a GET request to the URI: <tt>"http://example.com/search?searchText=foo%20bar&resultsPerPage=30"</tt>.
