@@ -26,5 +26,5 @@ the following instances are valid:
 
 The following instances are invalid:
 
-* <tt>10.8000001</tt>;
+* <tt>10.80000000000000000000000000000000000000001</tt>;
 * <tt>5.5</tt>;
