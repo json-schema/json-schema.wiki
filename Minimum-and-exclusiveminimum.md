@@ -19,6 +19,7 @@ Against this schema:
     "minimum": 4,
     "exclusiveMinimum": true
 }
+```
 
 the following instances are valid:
 
