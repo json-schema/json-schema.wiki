@@ -42,7 +42,7 @@ The following keywords apply to string instances:
 
 * [<tt>maxLength</tt>](maxLength);
 * [<tt>minLength</tt>](minLength);
-* <tt>pattern</tt>.
+* [<tt>pattern</tt>](pattern).
 
 ### Array instances
 
