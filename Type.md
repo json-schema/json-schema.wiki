@@ -25,12 +25,12 @@ Given this schema:
 
 the following instances are valid:
 
-<tt>""</tt>;
-<tt>null</tt>;
-<tt>64</tt>;
+* <tt>""</tt>;
+* <tt>null</tt>;
+* <tt>64</tt>;
 
 the following instances are not valid:
 
-<tt>1</tt>;
-<tt>false</tt>;
-<tt>[]</tt>.
+* <tt>1</tt>;
+* <tt>false</tt>;
+* <tt>[]</tt>.
