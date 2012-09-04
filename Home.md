@@ -9,5 +9,5 @@ Here you will find mainly two types of contents:
 
 Contributions are welcome.
 
-* [Anatomy of a JSON Schema](Anatomy-of-a-json-schema)
+* <a href="https://github.com/json-schema/json-schema/wiki/Anatomy-of-a-json-schema">Anatomy of a JSON Schema</a>
 * [Draft discussion](Draft-discussion)
