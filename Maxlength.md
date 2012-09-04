@@ -26,5 +26,5 @@ the following instances are valid:
 
 the following instances are invalid:
 
-* <tt>"hello world"</tt>
+* <tt>"hello world"</tt>;
 * <tt>"too long for you"</tt>.
