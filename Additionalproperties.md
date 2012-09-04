@@ -18,7 +18,7 @@ Boolean value <tt>true</tt> may be considered the same as an empty schema (ie, <
 This is an example algorithm to determine if the instance is valid:
 
 * construct the following sets:
-    * <tt>s</tt>: the set of members of the object instances;
+    * <tt>s</tt>: the set of members of the instance to validate;
     * <tt>p</tt>: the set of members of the <tt>properties</tt> keyword value (if any);
     * <tt>pp</tt>: the set of members of the <tt>patternProperties</tt> keyword value (if any);
 * remove from <tt>s</tt> all values in <tt>p</tt>;
