@@ -32,8 +32,8 @@ Some keywords also have no meaning in the absence of other keywords: in this cas
 
 The following keywords apply to numeric instances:
 
-* <tt>[divisibleBy](divisibleBy)</tt>
-* <tt>minimum</tt> and <tt>exclusiveMinimum</tt>;
+* [<tt>divisibleBy</tt>](divisibleBy);
+* [<tt>minimum</tt> and <tt>exclusiveMinimum</tt>](minimum and exclusiveMinimum);
 * <tt>maximum</tt> and <tt>exclusiveMaximum</tt>.
 
 ### String instances
