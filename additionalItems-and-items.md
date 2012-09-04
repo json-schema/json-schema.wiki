@@ -8,15 +8,13 @@ The validity of an array instance with regards to these keywords is determined a
 
 ## Valid values
 
+The value of <tt>additionalItems</tt> MUST be either a JSON boolean or a JSON object. If it is a JSON object, this object MUST be a valid JSON Schema. Boolean value <tt>true</tt> MAY be considered equivalent to an empty schema.
+
 The <tt>item</tt> keyword's value MUST be either an object or an array.
 
 If it is an object, this object MUST be a valid JSON Schema.
 
 If it is an array, elements of this array MUST be objects, and each of these objects MUST be a valid JSON Schema.
-
-The value of <tt>additionalItems</tt> MUST be either a JSON boolean or a JSON object. If it is a JSON object, this object MUST be a valid JSON Schema.
-
-Boolean value <tt>true</tt> can be considered equivalent to an empty schema.
 
 ## Examples
 
