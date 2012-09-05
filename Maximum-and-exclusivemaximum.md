@@ -8,7 +8,7 @@ The value of <tt>maximum</tt> MUST be a number. The value of <tt>exclusiveMaximu
 
 If <tt>exclusiveMaximum</tt> is present, then <tt>maximum</tt> MUST be present.
 
-If <tt>maximum</tt> is present but not <tt>exclusiveMaximum</tt>, then it can be considered that the value for this latter keyword is boolean value <tt>false</tt>.
+If <tt>maximum</tt> is present but not <tt>exclusiveMaximum</tt>, it MAY be considered that the <tt>exclusiveMaximum</tt> keyword value is boolean <tt>false</tt>.
 
 ## Examples
 
