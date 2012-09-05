@@ -18,7 +18,11 @@ Some keywords only apply to a defined set of primitive types, while other keywor
 
 ### The validation process
 
-An entire section is devoted to the validation process. More often than not, instances to be validated will be "containers", that is arrays or objects. For a given schema, this section will show how to determine which schema(s) a child instance will have to validate against.
+It is important to understand that the reasoning behind the validation process as described here is fundamentally different than the one described by draft v3.
+
+In the keywords as described below, **instance validation of container instances (arrays, objects) DO NOT account for children (array elements, object values)**. The validation of children instance is the purpose of a separate section entirely. This means that, for instance, an array instance is _always_ valid with regards to the <tt>items</tt> keyword since this keyword does not influence validation of the array instance _structure_, but validation of this array's _elements_.
+
+This is done for a reason: I strongly believe it is more simple to understand the validation process this way.
 
 ## Validating keywords sorted by instance type
 
@@ -28,9 +32,10 @@ If the type (as defined by JSON Schema) of the instance to validate is **not** o
 
 Some keywords also have no meaning in the absence of other keywords: in this case, both will be covered in the same section.
 
-Each page describes the valid values for a particular keyword, or set of keywords.
+Each page describes:
 
-**It should be noted that the validation process highlighted below for container instances (arrays, objects) only describes the STRUCTURAL validation aspects. Validation of a container's individual children (array elements, object values) is covered in the next section.**
+* the valid values for a particular keyword, or set of keywords;
+* how to determine if an instance is valid against that keyword, or set of keywords.
 
 ### Numeric instances (<tt>number</tt> and <tt>integer</tt>)
 
