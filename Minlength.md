@@ -2,7 +2,7 @@
 
 A string instance is valid against <tt>minLength</tt> if and only if its length is greater than, or equal to, this keyword's value.
 
-**NOTE:** see also [issue #9](https://github.com/json-schema/json-schema/issues/9)
+The length of a string instance is defined as the number of its characters as per the JSON RFC.
 
 ## Valid values
 
