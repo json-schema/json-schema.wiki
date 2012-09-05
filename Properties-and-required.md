@@ -6,9 +6,9 @@ An object instance is valid against these two keywords if and only if it contain
 
 The value of the <tt>properties</tt> keyword MUST be an object.
 
-A member value for this object MUST be an object. What is more, this object MUST be a valid JSON Schema.
+This object's values MUST be objects. Furthermore, these objects MUST be valid JSON Schemas.
 
-This JSON Schema MAY contain a <tt>required</tt> keyword. In this case, this keyword's value MUST be a boolean. If the schema does not contain this keyword, implementations MAY consider this keyword as being present with boolean value <tt>false</tt>.
+One or more of these schema values MAY contain a <tt>required</tt> keyword. In this case, this keyword's value MUST be a boolean. If the schema does not contain this keyword, implementations MAY consider this keyword as being present with boolean value <tt>false</tt>.
 
 ### Note
 
