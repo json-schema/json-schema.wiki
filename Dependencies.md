@@ -66,7 +66,7 @@ If a member's value of the <tt>dependencies</tt> keyword is an object, therefore
 }
 ```
 
-In the example schema above, if the instance to validate has a member named <tt>"a"</tt>, then it MUST also be valid against the associated schema (the member's value).
+In the example schema above, if the instance to validate has a member named <tt>"a"</tt>, then the instance MUST also be valid against the associated schema (the member's value).
 
 **Note that it is the INSTANCE ITSELF which must be valid against the schema, NOT the instance member's value (ie, not the value of <tt>"a"</tt> in this example).**
 
