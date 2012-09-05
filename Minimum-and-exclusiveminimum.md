@@ -8,7 +8,7 @@ The value of <tt>minimum</tt> MUST be a number. The value of <tt>exclusiveMinimu
 
 If <tt>exclusiveMinimum</tt> is present, then <tt>minimum</tt> MUST be present.
 
-If <tt>minimum</tt> is present but not <tt>exclusiveMinimum</tt>, then it can be considered that the value for this latter keyword is boolean value <tt>false</tt>.
+If <tt>minimum</tt> is present but not <tt>exclusiveMinimum</tt>, it MAY be considered that the <tt>exclusiveMinimum</tt> keyword value is boolean <tt>false</tt>.
 
 ## Examples
 
