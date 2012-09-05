@@ -2,7 +2,7 @@
 
 A string instance is valid against <tt>pattern</tt> if and only if this keyword's value, which is a regular expression, matches the instance successfully.
 
-**NOTE**: as per the actual definition, regular expression matching succeeds if it matches **anywhere in the input**. Many programming languages (Java, Python, others) have a misnamed <tt>.matches</tt> or <tt>.match</tt> function which anchor regexes (either at the beginning, at the end, or both).
+**NOTE**: as per the actual definition, regular expression matching succeeds if it matches **anywhere in the input**. Many programming languages (Java, Python, others) have misnamed <tt>.matches</tt> or <tt>.match</tt> functions/methods which anchor regexes (either at the beginning, at the end, or both).
 
 ## Valid values
 
@@ -12,7 +12,7 @@ See <a href="http://www.regular-expressions.info/javascript.html">here</a> for t
 
 ## Examples
 
-_(Note: this example is of course limited; regular expressions are an entire field of study by themselves which has spawn many books. If any, I'd recommend <a href="http://regex.info">this one</a>.)_
+_(Note: this example is of course limited; regular expressions are an entire field of study by themselves which has spawned many books. If any, I'd recommend <a href="http://regex.info">this one</a>.)_
 
 Given this schema:
 
