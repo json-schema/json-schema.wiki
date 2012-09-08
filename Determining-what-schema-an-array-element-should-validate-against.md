@@ -5,7 +5,7 @@ For an array instance, keywords (or their absence, thereof) implied into determi
 * <tt>items</tt>,
 * <tt>additionalItems</tt>.
 
-**NOTE**: at this point in the validation process, the array instance itself has **already been validated** by all the relevant keywords.
+**NOTE**: array indices start at 0.
 
 ## If <tt>items</tt> is absent
 
@@ -19,7 +19,7 @@ In this case, all elements of the array instance MUST be valid against the <tt>i
 
 Again, see [items](items).
 
-If this is an array, then the schema tovalidate against depends on the index of the array element. There are two possibilities:
+If this is an array, then the schema is determined by the index of the array element to validate. There are two possibilities:
 
 ### The element index is less than, or equal to, the highest index in the <tt>items</tt> array
 
