@@ -4,6 +4,12 @@ If you implement JSON Reference support in your JSON Schema implementation, all 
 
 Some of these points are already mentioned by the JSON Reference draft, so if you have read the draft already, this may not be news to you.
 
+## Unable to dereference a URI
+
+This can of course happen. For the most obvious protocol out there, <tt>http</tt>, you may encounter a 404, for instance.
+
+Or you may not support the URI scheme at all.
+
 ## JSON References can be multiple
 
 It can happen that you have this reference to resolve:
