@@ -38,3 +38,9 @@ which means, if you see such a schema:
 then you SHOULD NOT validate the current instance against the <tt>minimum</tt> keyword.
 
 Moreover, <a href="https://github.com/json-schema/json-schema/wiki/$ref-traps">there are traps which you must be aware of</a>.
+
+## <tt>id</tt>
+
+This keyword helps to identify a schema (even an enclosed schema) in a unique way.
+
+Unfortunately, this keyword's description in the current draft is surprisingly vague. Please see <a href="https://github.com/json-schema/json-schema/wiki/The-id-keyword">this page</a> for more information.
