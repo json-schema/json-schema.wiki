@@ -1,16 +1,19 @@
 ## Implied keywords
 
-Keywords implied into determining schemas which values of an object instance must obey are:
+Keywords implied into determining the set of schemas an object member value must be valid against are:
 
-* <tt>properties</tt> (default value: empty object),
-* <tt>patternProperties</tt> (default value: empty object),
-* <tt>additionalProperties</tt> (default value: empty schema -- note that boolean value <tt>true</tt> is equivalent to an empty schema as well).
+* <tt>properties</tt>,
+* <tt>patternProperties</tt>,
+* <tt>additionalProperties</tt>.
 
-**NOTE:** at this point in the validation process, the object instance itself has **already been validated** by all the relevant keywords.
+**NOTE:** the default value for these keywords is an empty object (which MUST be considered as an empty schema for <tt>additionalProperties</tt>).
 
-This page starts with the algorithm to determine the set of schemas which an object value must obey. The entire algorithm is based on the member with which this value is associated.
+**NOTE 2:** in the text below, the following terminology will be used:
 
-## Algorithm for one instance member and its associated value
+* the _member_ is the object instance member's name;
+* the _value_ is the value associated with that member.
+
+## Algorithm
 
 We start with an empty set of schemas, which we will call <tt>s</tt>.
 
@@ -62,7 +65,7 @@ And this object instance:
 }
 ```
 
-### For object member <tt>p1</tt>
+### For member <tt>p1</tt>
 
 * <tt>properties</tt> in the schema has a member by the same name. The associated schema is therefore added to the set which is now:
 
@@ -76,13 +79,13 @@ And this object instance:
 [ { "type": "string" }, { "minLength": 10 }, { "format": "host-name" } ]
 ```
 
-* the set is not empty at this point, therefore we don't need to add the schema associated with <tt>additionalProperties</tt>. The final set of schemas which the value of member <tt>p1</tt> must obey is therefore:
+* the set is not empty at this point, therefore we don't need to add the schema associated with <tt>additionalProperties</tt>. The final set of schemas which the value must validate against is therefore:
 
 ```json
 [ { "type": "string" }, { "minLength": 10 }, { "format": "host-name" } ]
 ```
 
-### For object member <tt>p2</tt>
+### For member <tt>p2</tt>
 
 * there is no member by the same name in <tt>properties</tt>. At this step, the set is therefore empty:
 
@@ -96,13 +99,13 @@ And this object instance:
 [ { "minLength": 10 } ]
 ```
 
-* as in the previous example, as the set is not empty at this point, <tt>additionalProperties</tt> needs not be considered; the final set of schemas which the value of member <tt>p2</tt> must obey is therefore:
+* as in the previous example, as the set is not empty at this point, <tt>additionalProperties</tt> needs not be considered; the final set of schemas which the value must validate against is therefore:
 
 ```json
 [ { "minLength": 10 } ]
 ```
 
-### For object member <tt>x</tt>
+### For member <tt>x</tt>
 
 * there is no member by the same name in <tt>properties</tt>. At this step, the set is therefore empty:
 
@@ -116,7 +119,7 @@ And this object instance:
 []
 ```
 
-* the set being empty at this point, this time, the schema associated with <tt>additionalProperties</tt> must be added; the final set of schemas which the value of member <tt>x</tt> must obey is therefore:
+* the set being empty at this point, this time, the schema associated with <tt>additionalProperties</tt> must be added; the final set of schemas which the value must validate against is therefore:
 
 ```json
 [ { "disallow": "boolean" } ]
