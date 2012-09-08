@@ -16,13 +16,18 @@ JSON Schema defines the following primitive types (in alphabetical order):
 
 Some keywords only apply to a defined set of primitive types, while other keywords apply to all instances. Sections below sort keywords according to this criterion.
 
-### The validation process
+### Validation algorithm
 
-It is important to understand that the reasoning behind the validation process as described here is fundamentally different than the one described by draft v3.
+The validation algorithm is as follows:
 
-In the keywords as described below, **instance validation of container instances (arrays, objects) DO NOT account for children (array elements, object values)**. The validation of children instance is the purpose of a separate section entirely. This means that, for instance, an array instance is _always_ valid with regards to the <tt>items</tt> keyword since this keyword does not influence validation of the array instance _structure_, but validation of this array's _elements_.
+* try and validate the current instance against all relevant keywords;
+* if the instance fails to validate against one of these keywords, validation is considered a failure and stops;
+* if the instance is not a _container instance_ (an array or an object), then validation stops;
+* otherwise, for each child of the instance (array element, or object member value):
+    * determine the set of schema(s) this child instance must validate against;
+    * restart the validation process from the first step for each child.
 
-This is done for a reason: I strongly believe it is more simple to understand the validation process this way.
+This has a particular influence on the description of keywords as you will see below. For example, this is why <tt>items</tt> and <tt>additionalItems</tt> are covered in the same section: <tt>items</tt> in and of itself _has no role into validating the array instance itself, only its elements_. However, <tt>additionalItems</tt> _does_ have an influence on validating an array, and this role depends on the value of <tt>items</tt>.
 
 ## Validating keywords sorted by instance type
 
