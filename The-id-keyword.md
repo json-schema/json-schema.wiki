@@ -43,7 +43,7 @@ Example:
 ```json
 {
     "description": "main schema",
-    "id": "an://absolute/uri/here.json"
+    "id": "an://absolute/uri/here.json",
     "subschema1": {
         "id": "card"
     },
