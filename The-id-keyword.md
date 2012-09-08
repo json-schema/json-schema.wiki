@@ -71,7 +71,7 @@ Some implementations choose to generate a URI for such schemas (more often than 
 
 ### A parent's schema id which is not absolute
 
-It just makes no sense at all. First, because you will not be able to use this id in a JSON reference to address this schema. Second, because some of these ids will lead to ambiguous situations. For instance:
+It just makes no sense at all. First, because you will not be able to use this id in a JSON reference to address this schema. Second, because you can always refer to the parent schema as <tt>#</tt> from within any subschema, no need to define an anchor. And third, because these ids are not addressable from outside the schema proper anyway. For instance:
 
 ```json
 {
@@ -100,4 +100,4 @@ You MUST NOT do that for a simple reason: JSON References, when a URI fragment s
 }
 ```
 
-JSON Reference <tt>#/main"</tt> will find subschema <tt>main</tt> and not <tt>schema1</tt>.
+JSON Reference <tt>#/main</tt> will find subschema <tt>main</tt> and not <tt>schema1</tt>.
