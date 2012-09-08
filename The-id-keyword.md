@@ -67,11 +67,11 @@ If you load a JSON schema from JSON directly and it has no id, then this schema 
 
 Some implementations choose to generate a URI for such schemas (more often than not a URN). That is all good and fine, but unneeded: this schema will, in any case, not be addressable from any other schema.
 
-## Examples of what not to do...
+## Examples of what not to do
 
 ### A parent's schema id which is not absolute
 
-It just makes no sense at all. First, because you will not be able to use this id in a JSON reference to address this schema. Second, because you can always refer to the parent schema as <tt>#</tt> from within any subschema, no need to define an anchor. And third, because these ids are not addressable from outside the schema proper anyway. For instance:
+It just makes no sense at all. First, because you will not be able to use this id to address this schema from outside of itself. Second, because you can always refer to the parent schema as <tt>#</tt> from within any subschema, no need to define an anchor. For instance:
 
 ```json
 {
