@@ -16,32 +16,88 @@ The current draft has this to say with regards to <tt>id</tt>:
    references such as for $ref.
 ```
 
-Unfortunately, this leaves a lot of ground undefined. This page shows examples of confusing usages of <tt>id</tt>, and why such usages should effectively be discouraged.
+Unfortunately, this leaves a lot of ground for confusion and possibilities for malformed, or nonsensical, IDs.
 
-## Examples of ill-defined ids
+This page will start by describing an unambiguous id scheme, followed by examples of not what to do -- and why.
 
-### A parent schema with a relative path id
+## Example scheme to define an unambiguous set of identifiers
 
-This, according to the draft, is valid:
+### The parent schema id: absolute, or none
 
-```json
-{
-    "id": "a/b.json"
-}
-```
-
-Now, let us imagine that you have originally downloaded this schema from, say, <tt>http://some.site/schemas/main.json</tt>. And let us imagine that within this schema, there is another contained schema which attempts to refer to this very schema like this:
+This is an example of an id which is fully addressable by a JSON Reference:
 
 ```json
 {
-    "id": "a/b.json",
-    "subschema": { "$ref": "a/b.json" }
+    "id": "http://some.site/my/schema.json"
 }
 ```
 
-There are two serious problems with that:
+If you load this schema from JSON directly, this ID should be considered the schema's URI. From any other schema you will potentially use, you will be able to address this schema, or parts of it (see below), using this URI as a base.
 
-* How do you interpret that sentence from the draft: "[...]If the URI is relative it is resolved against the current URI of the parent schema it is contained in."? Here, you have downloaded the schema from <tt>http://some.site/schemas/main.json</tt>, does that mean this schema's URI is <tt>http://some/site/schemas/a/b.json</tt>? That the schema should be accessible using _both_ of these URIs? If yes, this means you forbid yourself any access to an hypothetical schema by the second URI.
-* Should you choose the second solution, <tt>$ref</tt> would not resolve, since resolving <tt>a/b.json</tt> against <tt>http://some/site/schemas/a/b.json</tt> leads to... <tt>http://some/site/schemas/a/a/b.json</tt>!
+If, however, you have loaded this schema from a URI which _is not_ the one in <tt>id</tt>, while the spec doesn't really say so, you should probably consider that this URI is the schema's URI and not the one in <tt>id</tt>: chances are other schemas will use the URI you used yourself to download the schema -- and chances are equally non zero that the URI in <tt>id</tt> is stale anyway.
 
-Basically, such an id is nothing short of useless. Don't do that!
+### Subschema ids: anchors
+
+Example:
+
+```json
+{
+    "description": "main schema",
+    "id": "an://absolute/uri/here.json"
+    "subschema1": {
+        "id": "card"
+    },
+    "subschema2": {
+        "id": "person"
+    }
+}
+```
+
+This means you will be able to address, for instance, the person schema using:
+
+```json
+{
+    "$ref": "an://absolute/uri/here.json#person"
+}
+```
+
+### Note about parent schemas without an id
+
+If you load a JSON schema from JSON directly and it has no id, then this schema is, effectively, rootless. Its base URI is empty.
+
+Some implementations choose to generate a URI for such schemas (more often than not a URN). That is all good and fine, but unneeded: this schema will, in any case, not be addressable from any other schema.
+
+## Examples of what not to do...
+
+### A parent's schema id which is not absolute
+
+It just makes no sense at all. First, because you will not be able to use this id in a JSON reference to address this schema. Second, because some of these ids will lead to ambiguous situations. For instance:
+
+```json
+{
+    "description": "DON'T DO THAT",
+    "id": "a/schema.json",
+    "schema" {
+        "description": "you want to go here"
+    }
+}
+```
+
+This id can never be addressed.
+
+### A subschema id which is an absolute URI
+
+Same reason as above: it will never be addressable.
+
+### Subschema ids starting with /
+
+You MUST NOT do that for a simple reason: JSON References, when a URI fragment starts with a <tt>/</tt>, should treat that fragment as a JSON Pointer. Which means, in this scenario:
+
+```json
+{
+    "schema1": { "id": "/main" },
+    "main": {}
+}
+```
+
+JSON Reference <tt>#/main"</tt> will find subschema <tt>main</tt> and not <tt>schema1</tt>.
