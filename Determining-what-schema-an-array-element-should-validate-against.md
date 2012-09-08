@@ -13,11 +13,9 @@ If <tt>items</tt> is absent, its default value is the empty schema. Which means 
 
 ## If <tt>items</tt> is an object</tt>
 
-In this case, all elements of the array instance MUST be valid against the <tt>items</tt> keyword value, which is a JSON Schema (see [items](items)).
+In this case, all elements of the array instance MUST be valid against the <tt>items</tt> keyword value, which is a JSON Schema.
 
 ## Otherwise: <tt>items</tt> is an array
-
-Again, see [items](items).
 
 If this is an array, then the schema is determined by the index of the array element to validate. There are two possibilities:
 
@@ -35,4 +33,4 @@ This is equivalent to <tt>additionalItems</tt> being an empty schema, which mean
 
 #### If <tt>additionalItems</tt> is an object
 
-If it is an object, then by the rules, it is a valid JSON Schema (see [additionalItems](additionalItems)). In this case, the element MUST validate successfully against that schema.
+If it is an object, then by the rules, it is a valid JSON Schema. In this case, the element MUST validate successfully against that schema.
