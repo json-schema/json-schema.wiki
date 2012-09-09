@@ -4,7 +4,7 @@ Those are proposed keywords which will allow to get rid of the following complex
 
 * schemas in <tt>type</tt> and <tt>disallow</tt>;
 * schema dependencies in <tt>dependencies</tt>;
-* the whole <tt>extends</tt> keyword.
+* the whole <tt>extends</tt> keyword -- and <tt>disallow</tt> as well, ultimately.
 
 ## <tt>anyOf</tt>
 
