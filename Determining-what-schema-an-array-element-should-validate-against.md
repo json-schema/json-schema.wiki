@@ -1,6 +1,6 @@
 ## Implied keywords
 
-For an array instance, keywords (or their absence, thereof) implied into determining what schema an element of this array should validate against are:
+For one array element, the schema which this element must validate against depends on its index in the array and the following keywords:
 
 * <tt>items</tt>,
 * <tt>additionalItems</tt>.
