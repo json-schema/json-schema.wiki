@@ -9,7 +9,7 @@ For one array element, the schema which this element must validate against depen
 
 ## If <tt>items</tt> is absent
 
-If <tt>items</tt> is absent, its default value is the empty schema. Which means all items are valid. The end ;)
+If <tt>items</tt> is absent, its default value is the empty schema. Which means all elements are valid. The end ;)
 
 ## If <tt>items</tt> is an object</tt>
 
