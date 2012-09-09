@@ -1,6 +1,6 @@
 ## Implied keywords
 
-Keywords implied into determining the set of schemas an object member value must be valid against are:
+For one object member, the set of schemas which the associated value must be valid against depends on the member itself and the following keywords:
 
 * <tt>properties</tt>,
 * <tt>patternProperties</tt>,
