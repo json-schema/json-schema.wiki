@@ -10,4 +10,6 @@ More information about how the hyperlinks are calculated is on the [Link Descrip
 
 ## Link templating
 
-Link Description Objects don't explicitly describe links.  They actually describe link *templates*, so that the actual link for each instance is different.  For information on how this is done, see: [href](href).
+Link Description Objects don't explicitly describe links.  They actually describe link *templates*, so that the actual link for each instance is different.
+
+Almost all the properties of the link are defined directly in the Link Description Object (for example the `method` or `schema` properties).  However, the target URI for the link is assembled individually for each instance.  For information on how this is done, see: [href](href).
