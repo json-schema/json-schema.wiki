@@ -53,7 +53,7 @@ and our Link Description Object was as follows:
 ```json
 {
     "href": "http://example.com/strings/{@}",
-    "rel",
+    "rel": "example",
 }
 ```
 
