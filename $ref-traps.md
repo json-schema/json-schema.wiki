@@ -8,7 +8,9 @@ Some of these points are already mentioned by the JSON Reference draft, so if yo
 
 This can of course happen. For the most obvious protocol out there, <tt>http</tt>, you may encounter a 404, for instance. Or the URI scheme may not be supported.
 
-## JSON References can be multiple
+It should be noted that the draft _does not_ dictate a specific implementation behavior in this kind of situation. Some implementations may choose to fail, others may not.
+
+## JSON References can be chained
 
 It can happen that you have this reference to resolve:
 
@@ -52,24 +54,18 @@ Of course, this is a "single" ref loop, so here is a more involved example (and 
 
 This situation should of course be detected and acted upon appropriately!
 
-## A JSON Reference can resolve to anything:
+## A JSON Reference can resolve to anything
 
-### a JSON document which is not a JSON Schema...
+A JSON reference is only a URI, and if you happen to be able to dereference that URI, the content type is undefined.
 
-This is a perfectly legal content which a JSON Reference can lead to:
+Which means, you may get a valid JSON document which is not a schema. For instance:
 
 ```json
 3
 ```
 
-### or something else entirely, which is not JSON at all...
+Or you may get something which is not even JSON:
 
 ```
-{
-    "$ref": "https://github.com/json-schema/json-schema"
-}
+Hello!
 ```
-
-### which means...
-
-You must also handle these!
