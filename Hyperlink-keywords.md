@@ -17,7 +17,7 @@ For example, here is a simple schema that defines a single link:
         ]   
     }
 
-To determine the hyperlinks that an instance has, every Link Description Object in every applicable schema (including those linked by `extends` or `$ref`) should be considered.
+To determine the hyperlinks that an instance has, every Link Description Object in *every applicable schema* should be considered.  This includes schemas specified using `extends`, inferred from parent schemas using `properties` or `items` (and others), or linked to using `$ref`.
 
 ## Link templating
 
