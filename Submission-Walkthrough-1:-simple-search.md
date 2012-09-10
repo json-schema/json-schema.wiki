@@ -43,3 +43,5 @@ So the encoding of our submission data using this scheme is <tt>searchText=foo%2
 ## Making the request
 
 Since our <tt>method</tt> is <tt>"GET"</tt>, the appropriate place for us to put this data is in the query string.  So to follow this link, using our custom-made data, we end up making a GET request to the URI: <tt>"http://example.com/search?searchText=foo%20bar&resultsPerPage=30"</tt>.
+
+Making a request to this URI (including the query string) correctly communicates our search requirements to the server, so it can return an appropriate response.
