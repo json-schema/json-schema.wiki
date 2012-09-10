@@ -8,14 +8,14 @@ If an instance is described by a schema, then the Link Description Objects from 
 
 For example, here is a simple schema that defines a single link:
 
-{
-    "links": [
-        {   
-            "href": "http://example.com/",
-            "rel": "home"
-        }   
-    ]   
-}
+    {
+        "links": [
+            {   
+                "href": "http://example.com/",
+                "rel": "home"
+            }   
+        ]   
+    }
 
 To determine the hyperlinks that an instance has, every Link Description Object in every applicable schema (including those linked by `extends` or `$ref`) should be considered.
 
