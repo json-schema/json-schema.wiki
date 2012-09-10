@@ -5,7 +5,7 @@ The rules are: the `href` value in a Link Description Object can contain pairs o
 * `@` - this means that the string representation of the instance itself (if it is a string, number or boolean) should be used as a replacement.
 * Anything else - the value is interpreted as a key.  If the instance is an object, and the object contains a property corresponding to that key, then the string value of that property should be used as a replacement.
 
-## Walk-through 1:
+## Walk-through 1: Object properties
 
 Let's work through a simple example, to see how it works.
 
