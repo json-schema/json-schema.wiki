@@ -67,7 +67,7 @@ The raw request sent to the server should look like this:
 
 The POST body is simply a string, and the data it represents can use any encoding.
 
-However, a common encoding for POST request data is `application/x-www-form-urlencoded` (the same format used in HTTP query strings).  If the Link Description Object specifies an `encType` of `application/json`, **it is a mistake** to simply include the JSON string as a value in an HTML form.  If I submitted the JSON string representing my data as part of an HTML form, then the raw request would look something like this:
+However, a common encoding for POST request data (and the one used by default in HTML forms) is `application/x-www-form-urlencoded` (the same format used in HTTP query strings).  If the Link Description Object specifies an `encType` of `application/json`, **it is a mistake** to simply include the JSON string as a value in an HTML form.  If I submitted the JSON string representing my data as part of an HTML form, then the raw request would look something like this:
 
     POST /items HTTP/1.1
     Host: example.com
