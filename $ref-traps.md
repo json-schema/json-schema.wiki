@@ -6,9 +6,7 @@ Some of these points are already mentioned by the JSON Reference draft, so if yo
 
 ## Unable to dereference a URI
 
-This can of course happen. For the most obvious protocol out there, <tt>http</tt>, you may encounter a 404, for instance.
-
-Or you may not support the URI scheme at all.
+This can of course happen. For the most obvious protocol out there, <tt>http</tt>, you may encounter a 404, for instance. Or the URI scheme may not be supported.
 
 ## JSON References can be multiple
 
