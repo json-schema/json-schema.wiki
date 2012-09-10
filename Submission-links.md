@@ -3,10 +3,10 @@ Hyper-links can be completely static - all information is pre-defined, and an ag
 But some hyper-links can include data, submitted as part of the request.
 
 * <tt>method</tt> - the method used to follow the hyperlink.  For HTTP (or HTTPS), this could be "GET" or "POST"
-* <tt>encType</tt> - how to encode any data you are providing when you request the link, described as a MIME type
+* <tt>encType</tt> - how to encode any data you are providing when you request the link, described as a media type (for example `application/json`)
 * <tt>schema</tt> - describes the format of any data that should be submitted as part of the request when following the link.
 
-Walk-throughs:
+## Walk-throughs:
 
 1. [Simple search](Submission-Walkthrough-1%3A-simple-search)
 2. [Creating an item with POST](Submission-Walkthrough-2%3A-Creating-an-item-with-POST)
