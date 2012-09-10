@@ -6,10 +6,21 @@ The <tt>links</tt> keyword in a schema defines a set of links *for instances*.  
 
 If an instance is described by a schema, then the Link Description Objects from that schema are used to define hyper-links for an item.  The hyper-links are not the same for all instances, because they depend on information from the instances themselves to calculate all their parameters.
 
-More information about how the hyperlinks are calculated is on the [Link Description Object](link description object) page.
+For example, here is a simple schema that defines a single link:
+
+{
+    "links": [
+        {   
+            "href": "http://example.com/",
+            "rel": "home"
+        }   
+    ]   
+}
+
+To determine the hyperlinks that an instance has, every Link Description Object in every applicable schema (including those linked by `extends` or `$ref`) should be considered.
 
 ## Link templating
 
 Link Description Objects don't explicitly describe links.  They actually describe link *templates*, so that the actual link for each instance is different.
 
-Almost all the properties of the link are defined directly in the Link Description Object (for example the `method` or `schema` properties).  However, the target URI for the link is assembled individually for each instance.  For information on how this is done, see: [href](href).
+More information about how the hyperlinks are calculated is on the [Link Description Object](link description object) page (in particular [href](href)).
