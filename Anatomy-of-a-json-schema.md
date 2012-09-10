@@ -16,14 +16,14 @@ Schemas _can_ be nested. For instance, this is a legal JSON Schema:
 
 ```json
 {
-    "name": "parent"
+    "title": "Parent",
     "properties": {
         "p": { "type": "string" }
     }
 }
 ```
 
-A _parent schema_ is a schema which _enclosing schema_ is itself. In the example above, the schema with name <tt>parent</tt> is a parent schema. <tt>{ "foo": "bar" }</tt>, however, is not: its enclosing schema is the schema with name <tt>parent</tt>.
+A _parent schema_ is a schema which _enclosing schema_ is itself. In the example above, the schema with name <tt>parent</tt> is a parent schema. <tt>{ "type": "string" }</tt>, however, is not: its enclosing schema is the schema with name <tt>parent</tt>.
 
 ### Instance
 
