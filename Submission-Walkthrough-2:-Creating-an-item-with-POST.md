@@ -48,7 +48,7 @@ So the encoding of our submission data using this scheme is exactly what we had 
 
 ## Making the request
 
-Since our <tt>method</tt> is <tt>"POST"</tt>, the appropriate place for us to put this data is in the POST body of the request.  So to follow this link, we make an HTTP POST request to <tt>"http://example.com/items"</tt>.  The POST data submitted will be the raw JSON representation listed above, and the `Content-Type` header of our HTTP *request* will have the value of `application/json`, to reflect the format we have used to encode the data.
+Since our <tt>method</tt> is <tt>"POST"</tt>, the appropriate place for us to put this data is in the POST body of the request.  So to follow this link, we make an HTTP POST request to <tt>"http://example.com/items"</tt>.  The POST data submitted will be the *JSON representation listed above*, and the `Content-Type` header of our HTTP *request* will have the value of `application/json`, to reflect the format we have used to encode the data.
 
 ## A word of caution
 
