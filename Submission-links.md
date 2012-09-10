@@ -8,5 +8,5 @@ But some hyper-links can include data, submitted as part of the request.
 
 Walk-throughs:
 
-1. [Simple search](Submission-Walkthrough-1:-simple-search)
-2. [Creating an item with POST](Submission-Walkthrough-2:-Creating-an-item-with-POST)
+1. [Simple search](Submission-Walkthrough-1%3A-simple-search)
+2. [Creating an item with POST](Submission-Walkthrough-2%3A-Creating-an-item-with-POST)
