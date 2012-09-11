@@ -28,3 +28,24 @@ This object MAY have a member named `mediaType`. If this member is present, its 
     }
 }
 ```
+
+### Schema validation
+
+This is the proposed schema validation entry:
+
+```json
+{
+    "type": "object",
+    "properties": {
+        "contentEncoding": {
+            "type": "string"
+        },
+        "mediaType": {
+            "type": "string"
+        }
+    },
+    "required": [ "contentEncoding" ]
+}
+```
+
+_Ideally, there could also be `mimeType` and `contentEncoding` format attributes, but that is probably too far fetched_
