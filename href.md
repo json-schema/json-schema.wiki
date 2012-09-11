@@ -13,7 +13,10 @@ In order to correctly insert values into the template to create a URI, the value
 
 ## Missing values and incorrect types
 
-In the case where a suitable value cannot be extracted from the instance, such as a referenced property not existing, or the value not being a string, number or boolean, then a user agent MAY prompt the user for input when they wish to follow the link, ignore the hyperlink definition, or take any other action to obtain a suitable value relating to the instance.
+In the case where a suitable value cannot be extracted from the instance, such as a referenced property not existing, or the value not being a string, number or boolean, then a user agent MAY take one of the following actions:
+* prompt the user for input when they wish to follow the link, or at any other appropriate time
+* ignore the hyperlink definition, or
+* take any other action to obtain a suitable value relating to the instance.
 
 ## Walk-through 1: Object properties
 
