@@ -10,7 +10,7 @@ The value for this keyword MUST be an object.
 
 This object MUST have at least one member named `contentEncoding`. The value of `contentEncoding` MUST be a JSON string value, and this string value MUST be the description of a binary encoding format, as specified in `RFC 2045, Sec 6.1`.
 
-This object MAY have a member named `mediaType`. If this member is present, its value MUST be a JSON string value, and this string value MUST be a valid `type / subtype` pair, as specified in `RFC 2045, sec 5.1`.
+This object MAY have a member named `mediaType`. If this member is present, its value MUST be a JSON string value, and this string value MUST be a valid `type "/" subtype` pair, as specified in `RFC 2045, sec 5.1`.
 
 ### Example
 
