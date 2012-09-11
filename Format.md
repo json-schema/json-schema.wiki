@@ -6,11 +6,15 @@ If the type of the instance to validate is not within this set, then validation 
 
 The list of format attributes defined by the draft can be found <a href="http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23">here</tt>.
 
+### Note
+
+Implementations MAY choose to, but are not required to, validate instances against this keyword.
+
+Implementations MAY choose to add additional attributes.
+
 ## Valid values
 
 The value for this keyword MUST be a string.
-
-Implementations MAY choose to add additional attributes.
 
 ## Example
 
