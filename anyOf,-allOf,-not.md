@@ -88,7 +88,7 @@ After:
 }
 ```
 
-### Replacing "extends"
+### Replacing <tt>extends</tt>
 
 Before:
 
@@ -133,3 +133,22 @@ After (**note**: <tt>required</tt> is here written as it will be in draft v4)
     ]
 }
 ```
+
+<b>BROKEN!</b> As was pointed out, this fails to require that an LDO be tied to the presence of a given property, as in:
+
+```json
+{
+    "dependencies" : {
+        "p": {
+            "links": [
+                {
+                    "href": "http://example.com/",
+                    "rel": "home"
+                }
+            ]
+        }
+    }
+}
+```
+
+It therefore looks as if schema dependencies are here to stay... Unless an alternative is proposed, but I just fail to find one at the moment.
