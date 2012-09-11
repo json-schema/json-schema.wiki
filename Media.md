@@ -6,7 +6,7 @@ Those two keywords are right now part of the hyper schema definition. The propos
 
 ### <tt>media</tt> and validation
 
-Implementations MAY, but are not required to, validate a JSON instance against this keyword.
+Implementations MAY, but are not required to, validate a JSON instance against this keyword.  If `contentEncoding` is being used for validation, the instance SHOULD be considered valid if its value can be correctly decoded into binary data using the specified encoding method.
 
 Implementations MAY add further attributes to this keyword's object value for a more refined analysis of the instance. If they do so, they SHOULD NOT expect that these attributes be handled by a peer implementation.
 
