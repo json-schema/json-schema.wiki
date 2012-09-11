@@ -63,11 +63,11 @@ then the value of our instance should be inserted into <tt>href</tt>, resulting 
 
 In order to correctly find the pairs of curly brackets, the remainder of the URI must not contain <tt>{</tt> or <tt>}</tt>, and the value inside must not contain <tt>{</tt> or <tt>}</tt> either, or it will be ambiguous which brackets should be used.  The value inside the brackets must not be <tt>@</tt> either, or that will be interpreted as using the link value itself.
 
-In order to correctly insert values into the template to create a URI, the values cannot be objects or arrays.  See "user input" for what agents might do about this.
+In order to correctly insert values into the template to create a URI, the values cannot be objects or arrays.  See below for what agents might do about this.
 
-## User input
+## Missing values and incorrect types
 
-If an instance does not have suitable values to insert into the template, then a user agent can (but does not have to):
+If an instance does not have suitable values to insert into the template (the value is either missing, or it is not a string, number or boolean), then a user agent *can* (but does not have to):
 * prompt the user for input when they wish to follow the link
 * simply give up and ignore the link
 * do something else entirely
