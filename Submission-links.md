@@ -4,7 +4,7 @@ But some hyper-links can include data, submitted as part of the request.
 
 * <tt>method</tt> - the method used to follow the hyperlink.  For HTTP (or HTTPS), this could be "GET" or "POST"
 * <tt>encType</tt> - the media type (RFC 2045, Sec 6.1) being used to encode any data you are providing when you send a request for the link (for example `application/json`)
-* <tt>schema</tt> - describes the format of any data that should be submitted as part of the request when following the link.
+* <tt>schema</tt> - a JSON Schema.  Any data submitted along with the request SHOULD be valid with regards to this schema.
 
 ## Walk-throughs:
 
