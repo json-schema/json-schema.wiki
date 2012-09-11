@@ -12,8 +12,6 @@ This object MUST have at least one member named `contentEncoding`. The value of 
 
 This object MAY have a member named `mediaType`. If this member is present, its value MUST be a JSON string value, and this string value MUST be a valid MIME type as defined by **FIXME**.
 
-This object MUST NOT have any other properties than the two properties defined above.
-
 ### Example
 
 ```json
