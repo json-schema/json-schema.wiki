@@ -1,10 +1,10 @@
-## What are these
+## Purpose
 
-Those are proposed keywords which will allow to get rid of the following complexities:
+Those four keywords intend to bring logical processing primitives to JSON Schema validation. They would allow to get rid of:
 
-* schemas in <tt>type</tt> and <tt>disallow</tt>;
-* schema dependencies in <tt>dependencies</tt>;
-* the whole <tt>extends</tt> keyword -- and <tt>disallow</tt> as well, ultimately.
+* schemas in <tt>type</tt>;
+* the <tt>disallow</tt> keyword;
+* the <tt>extends</tt> keyword.
 
 ## <tt>anyOf</tt>
 
@@ -23,6 +23,18 @@ Each element of this array MUST be an object, and each object MUST be a valid JS
 ### Description
 
 An instance is valid against this keyword if and only if it is valid against all the schemas in this keyword's value.
+
+### Valid values
+
+The value of this keyword MUST be an array. This array MUST have at least one element.
+
+Each element of this array MUST be an object, and each object MUST be a valid JSON Schema.
+
+## <tt>oneOf</tt>
+
+### Description
+
+An instance is valid against this keyword if and only if it is valid against _exactly one_ schema in this keyword's value.
 
 ### Valid values
 
@@ -111,44 +123,16 @@ After:
 }
 ```
 
-### Replacing schema dependencies in <tt>dependencies</tt>
-
-Before:
+### What <tt>oneOf</tt> can do
 
 ```json
 {
-    "dependencies" : {
-        "p": { "schema": "here" }
-    }
-}
-```
-
-After (**note**: <tt>required</tt> is here written as it will be in draft v4)
-
-```json
-{
-    "anyOf": [
-        { "not": { "required": [ "p" ] } },
-        { "schema": "here" }
+    "oneOf": [
+        { "schema1": "here" },
+        { "schema2": "here" },
+        { "etc": "etc" }
     ]
 }
 ```
 
-<b>BROKEN!</b> As was pointed out, this fails to require that an LDO be tied to the presence of a given property, as in:
-
-```json
-{
-    "dependencies" : {
-        "p": {
-            "links": [
-                {
-                    "href": "http://example.com/",
-                    "rel": "home"
-                }
-            ]
-        }
-    }
-}
-```
-
-It therefore looks as if schema dependencies are here to stay... Unless an alternative is proposed, but I just fail to find one at the moment.
+Draft v3 has no mechanism for that, save for a very complication of "extends" and "disallow" ;)
