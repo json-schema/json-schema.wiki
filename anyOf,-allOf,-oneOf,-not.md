@@ -135,4 +135,6 @@ After:
 }
 ```
 
-Draft v3 has no mechanism for that, save for a very complication of "extends" and "disallow" ;)
+That is, the instance is valid if and only if it matches _exactly one_ schema among all listed schemas.
+
+Draft v3 has no mechanism for that, or not as terse. 
