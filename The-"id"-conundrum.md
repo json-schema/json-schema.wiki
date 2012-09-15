@@ -118,7 +118,7 @@ What you have effectively done here is jeopardize schema validation itself. Cong
 
 ### Unreachable content
 
-Yes, `id` allows for this too. Witness:
+Yes, `id` can do that for you. Witness:
 
 ```json
 {
