@@ -22,7 +22,9 @@ In layman's terms: if you encounter an `id` keyword, wherever it may be in the s
 
 ## What this keyword influences
 
-OK, it influences many things, not only validation, which is my primary concern. But when it comes to validation, you may have to refer to other schemas if you encounter a <a href="http://tools.ietf.org/html/draft-pbryan-zyp-json-ref-02">JSON Reference</a>. And I am adamant that JSON Reference processing, when it comes to validation, must be, to quote Eben Moglen in <a href="http://archive.org/details/EbenMoglenLectureEdinburghJune2007StreamingVideo384kbits">this speech</a> (_personal recommendation: watch that video, it is really worth it_), "reliable, reproducible and certain".
+OK, it influences many things, not only validation, which is my primary concern. But when it comes to validation, you may have to address other schemas if you encounter a <a href="http://tools.ietf.org/html/draft-pbryan-zyp-json-ref-02">JSON Reference</a>.
+
+And I am adamant that JSON Reference processing, when it comes to validation, must be, to quote Eben Moglen in <a href="http://archive.org/details/EbenMoglenLectureEdinburghJune2007StreamingVideo384kbits">this speech</a> (_personal recommendation: watch that video, it is really worth it_), **"reliable, reproducible and certain"**.
 
 And `id` _does not_ make that guarantee. At all.
 
