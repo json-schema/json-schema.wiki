@@ -2,9 +2,9 @@
 
 _this page is meant to be extended, right now it is but a collection of thoughts, not even sorted correctly_
 
-### Does validating object keys (not just the values) present an interest?
+### <a href="https://github.com/json-schema/json-schema/wiki/The-%22id%22-conundrum">The problems with `id`</a>
 
-Right now, the validating aspect of JSON Schema does not cover that. It means that, for instance, a schema can not be _totally_ validated (see issue #12).
+This page discusses what some people consider is wrong with `id` as it is defined in draft v3, and how they can be fixed.
 
 ### Proposed keywords
 
