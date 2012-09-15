@@ -18,7 +18,7 @@ Yes, conundrum. This keyword, defined in draft v3 (see below), is a major source
    references such as for $ref.
 ```
 
-In layman's terms: if you encounter an `id` keyword, wherever it may be in the schema, then you MAY consider that the URI for that particular subschema is the value of `id` resolved against the current schema's URI.
+In layman's terms: if you encounter an `id` keyword, wherever it may be in the schema, then you MAY consider that the URI for that particular subschema is the value of `id` resolved against the current root schema's URI.
 
 ## What this keyword influences
 
