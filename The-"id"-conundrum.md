@@ -127,7 +127,7 @@ Yes, `id` allows for this too. Witness:
 }
 ```
 
-You load this schema. You take for granted that the `id` at the root of the schema is the effective URI of this schema. And **you cannot access `subschema` \_AT\_ \_ALL\_**.
+You load this schema. You take for granted that the `id` at the root of the schema is the effective URI of this schema. **And you cannot access `subschema` \_AT\_ \_ALL\_**.
 
 ## How to fix that
 
