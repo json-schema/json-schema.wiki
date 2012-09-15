@@ -34,7 +34,7 @@ Yes indeed. It would require additional provisions to the draft to get rid of al
 
 ## Is `id` used today?
 
-Well, that is a good question indeed. I know of no implementation which uses `id` by the spec. NOT ONE. `id` is mostly used as a string identifier for schemas. Which was not its intended usage. I have requested testimonies on the JSON Schema google group but have had none so far :(
+Well, that is a good question indeed. I know of no implementation which uses `id` by the spec. NOT ONE. `id` is mostly used as a string identifier for schemas. Which was not its intended usage.
 
 In fact, most schemas I have seen written so far don't use `id` for addressing but <a href="http://tools.ietf.org/html/draft-ietf-appsawg-json-pointer-04">JSON Pointer</a> (with reason: JSON Pointer _is_ unambiguous).
 
