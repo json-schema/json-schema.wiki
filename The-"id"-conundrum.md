@@ -131,6 +131,30 @@ Yes, `id` can do that for you. Witness:
 
 You load this schema. You take for granted that the `id` at the root of the schema is the effective URI of this schema. **And you cannot access `subschema` \_AT ALL\_**.
 
+Oh, and there is this situation too:
+
+```json
+{
+    "id": "http://foo.bar/schema.json",
+    "subschema": {
+        "id": "children/otherschema.json"
+    }
+}
+```
+
+Now, let us say that you have this JSON Reference to resolve:
+
+```json
+{
+    "$ref": "http://foo.bar/children/otherschema.json"
+}
+```
+
+but there is no content at that absolute URI. That means:
+
+* if you _are_ currently "in" `http://foo.bar/schema.json`, the reference resolves successfully;
+* if you are outside of it, it fails to resolve at all...
+
 ## How to fix that
 
 Here are the suggested rules for fixing this mess:
