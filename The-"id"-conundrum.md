@@ -26,6 +26,10 @@ OK, it influenc es many things, not only validation, which is my primary concern
 
 And `id` _does not_ make that guarantee. At all.
 
+## Can this be fixed?
+
+Yes indeed. It would require additional provisions to the draft to get rid of all problems completely. See the bottom of the page.
+
 ## Is `id` used today?
 
 Well, that is a good question indeed. I know of no implementation which uses `id` by the spec. NOT ONE. `id` is mostly used as a string identifier for schemas. Which was not its intended usage. I have requested testimonies on the JSON Schema google group but have had none so far :(
@@ -124,3 +128,16 @@ Yes, `id` allows for this too. Witness:
 ```
 
 You load this schema. You take for granted that the `id` at the root of the schema is the effective URI of this schema. And **you cannot access `subschema` \_AT\_ \_ALL\_**.
+
+## How to fix that
+
+Here are the suggested rules for fixing this mess:
+
+### `id` in root schemas
+
+* In root schemas, `id` MUST be absolute. It MUST have no, or an empty, fragment part.
+* If the schema has been loaded from another URI than the one mentioned in `id`, implementations SHOULD consider that the schema URI is the loading URI, not the one in `id`.
+
+### `id` in subschemas
+
+* In subschemas, `id` MUST be a fragment only URI. The fragment MUST NOT be empty.
