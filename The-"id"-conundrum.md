@@ -138,9 +138,11 @@ Here are the suggested rules for fixing this mess:
 ### `id` in root schemas
 
 * In root schemas, `id` MUST be absolute. It MUST have no, or an empty, fragment part.
+* Implementations SHOULD ignore the value of `id` if the rules above are not met.
 * If the schema has been loaded from another URI than the one mentioned in `id`, implementations SHOULD consider that the schema URI is the loading URI, not the one in `id`.
 
 ### `id` in subschemas
 
 * In subschemas, `id` MUST be a fragment only URI. The fragment MUST NOT be empty, and MUST NOT start with a solidus (`/`) _[this is to avoid conflicts with JSON Pointer]_.
 * The same `id` MUST NOT be used twice in a same schema.
+* Implementations SHOULD ignore the value of `id` if the rules above are not met.
