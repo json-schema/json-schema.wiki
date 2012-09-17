@@ -1,3 +1,7 @@
+## Note
+
+The situation has evolved since this writeup. It remains a "fun" read, however ;)
+
 ## What? Conundrum?
 
 Yes, conundrum. This keyword, defined in draft v3 (see below), is a major source of disagreement even between members of the GitHub organization. I (the author of this page) say it must go in its current form, or be re(de)fined, so as to avoid its innumerable number of traps, while other members say it is OK as it is.
