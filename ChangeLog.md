@@ -26,8 +26,8 @@ Links:
 
 ### Keyword differences
 
-* New keywords: `anyof`, `allOf`, `oneOf`, `not`.
-* Removed keywords: `disallow`, `extends`.
+* New keywords: `anyof`, `allOf`, `oneOf`, `not`, `divisibleBy`.
+* Removed keywords: `disallow`, `extends`, `multipleOf`.
 * Changes to existing keywords:
     * `type` now only accepts a single string as an argument, which is one of the seven JSON Schema primitive types (`any` is no longer possible -- `number` still includes `integer`);
     * `dependencies` now only accepts schema dependencies (<b>under discussion</b>, see https://github.com/json-schema/json-schema/issues/37).
