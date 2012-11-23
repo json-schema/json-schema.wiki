@@ -15,7 +15,7 @@ Links:
 ## Core specification
 
 * Mandate JSON Reference support.
-* Define canonical/inline schema addressing; explain "id".
+* Define canonical/inline addressing; add example for inline addressing.
 * Define JSON equality, root schema, subschema, instance, keyword.
 * Define schema/instance correlation using existing protocol headers.
 
