@@ -8,25 +8,24 @@ This page lists differences with draft v3.
 
 ## Core specification
 
-* Mandate JSON Reference support
-* Define canonical/inner schema addressing, explain "id"
-* Define JSON equality, root schema, subschema, instance
-* Define schema/instance correlation using existing protocol headers
+* Mandate JSON Reference support.
+* Define canonical/inline schema addressing; explain "id".
+* Define JSON equality, root schema, subschema, instance, keyword.
+* Define schema/instance correlation using existing protocol headers.
 
 ## Validation specification
 
-* Highlight interoperability concerns: numeric instances, regular expressions
-* Reword keyword section completely; separate instance validation from children validation
-* New keywords: `minProperties`, `maxProperties`, `anyOf`, `allOf`, `oneOf`, `not`
-* Removed keywords: `extends`, `disallow`
-* `type` now only accepts primitive types as values
-* What was called "schema" is now called "schema-core.json", you can see it <a href="https://github.com/json-schema/json-schema/blob/next/proposals/schema-core.json">here</a>.
+* Highlight interoperability concerns: numeric instances, regular expressions.
+* Reword keyword section completely; separate instance validation from children validation.
 
-## TODO
+### Keyword differences
 
-Many things, including:
+* New keywords: `anyof`, `allOf`, `oneOf`, `not`.
+* Removed keywords: `disallow`, `extends`.
+* Changes to existing keywords:
+    * `type` now only accepts a single string as an argument, which is one of the seven JSON Schema primitive types (`any` is no longer possible -- `number` still includes `integer`);
+    * `dependencies` now only accepts schema dependencies (<b>under discussion</b>, see https://github.com/json-schema/json-schema/issues/37).
 
-* `format`. Split semantic validation to another draft?
-* `$schema`, and associated files
-* `links`
-* `default`, `title`, `description`: in validation proper; word interactive validation processing appropriately (easier said than done, that...)
+## Hyperschema
+
+TODO
