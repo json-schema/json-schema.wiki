@@ -2,9 +2,15 @@
 
 This page lists differences with draft v3.
 
+Links:
+
+* core: https://github.com/json-schema/json-schema/blob/next/proposals/json-schema-core.txt
+* validation: https://github.com/json-schema/json-schema/blob/next/proposals/json-schema-validation.txt
+* hyperschema: https://github.com/json-schema/json-schema/blob/next/proposals/json-schema-hypermedia.txt
+
 ## General
 
-* Specification is split: core (in progress), validation (in progress), others (todo)
+* Specification is split: core, validation, hyperschema, others?
 
 ## Core specification
 
