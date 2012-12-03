@@ -30,8 +30,8 @@ Links:
 * Removed keywords: `disallow`, `extends`
 * Changes to existing keywords:
     * `required` is now an array in the parent object schema (instead of a boolean in the child schemas)
-    * `type` now only accepts a single string as an argument (<b>under discussion</b>), which is one of the seven JSON Schema primitive types (`any` is no longer possible -- `number` still includes `integer`);
-    * `dependencies` now only accepts schema dependencies (<b>under discussion</b>, see https://github.com/json-schema/json-schema/issues/37).
+    * `type` now only accepts a single string as an argument (<b>under [discussion](https://github.com/json-schema/json-schema/issues/39)</b>), which is one of the seven JSON Schema primitive types (`any` is no longer possible -- `number` still includes `integer`);
+    * `dependencies` now only accepts schema dependencies (<b>under [discussion](https://github.com/json-schema/json-schema/issues/37)</b>).
 
 ## Hyperschema
 
