@@ -16,7 +16,7 @@ Links:
 
 * Mandate JSON Reference support.
 * Define canonical/inline addressing; add example for inline addressing.
-* Define JSON equality, root schema, subschema, instance, keyword.
+* Define root schema, subschema, instance, keyword, reworded JSON equality
 * Define schema/instance correlation using existing protocol headers.
 
 ## Validation specification
