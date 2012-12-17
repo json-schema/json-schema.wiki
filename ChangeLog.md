@@ -175,7 +175,7 @@ Now:
 }
 ```
 
-#### disibileBy
+#### divisibleBy
 
 Replaced with `multipleOf`.
 
