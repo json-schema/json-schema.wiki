@@ -148,6 +148,7 @@ Now:
         { "other": "schema" }
     ]
 }
+```
 
 #### extends
 
@@ -170,6 +171,26 @@ Now:
         { "a": "b" },
         { "c": "d" }
     ]
+}
+```
+
+#### disibileBy
+
+Replaced with `multipleOf`.
+
+Before:
+
+```json
+{
+    "divisibleBy": 3.2981
+}
+```
+
+Now:
+
+```json
+{
+    "mutipleOf": 3.2981
 }
 ```
 
