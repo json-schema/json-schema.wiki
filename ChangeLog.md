@@ -109,6 +109,7 @@ Now:
     },
     "required": [ "p", "q" ]
 }
+```
 
 ### Removed keywords
 
