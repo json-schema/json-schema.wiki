@@ -14,7 +14,7 @@ Links:
 
 ## Core specification
 
-* Mandate JSON Reference support.
+* Mandate JSON Reference (and, therefore, JSON Pointer) support.
 * Define canonical/inline addressing; add example for inline addressing.
 * Define JSON equality, root schema, subschema, instance, keyword.
 * Define schema/instance correlation using existing protocol headers.
@@ -24,14 +24,154 @@ Links:
 * Highlight interoperability concerns: numeric instances, regular expressions.
 * Reword keyword section completely; separate instance validation from children validation.
 
+### New keywords
+
+The following new keywords have been introduced:
+
+* `anyOf` (match at least one schema in the schema array),
+* `allOf` (match all schemas in the schema array),
+* `oneOf` (match exactly one schema in the schema array),
+* `not` (do not match the schema),
+* `multipleOf` (replaces `divisibleBy`).
+
 ### Keyword differences
 
-* New keywords: `anyof`, `allOf`, `oneOf`, `not`
-* Removed keywords: `disallow`, `extends`
-* Changes to existing keywords:
-    * `required` is now an array in the parent object schema (instead of a boolean in the child schemas)
-    * `type` now only accepts a single string as an argument (<b>under [discussion](https://github.com/json-schema/json-schema/issues/39)</b>), which is one of the seven JSON Schema primitive types (`any` is no longer possible -- `number` still includes `integer`);
-    * `dependencies` now only accepts schema dependencies (<b>under [discussion](https://github.com/json-schema/json-schema/issues/37)</b>).
+#### type
+
+When the value is an array, schemas are no longer allowed as elements. Also, the array must have at least one element.
+
+Before:
+
+```json
+{
+    "type": [ "string", { "other": "schema" } ]
+}
+```
+
+Now:
+```json
+{
+   "anyOf": [
+       { "type": "string" },
+       { "other": "schema" }
+    ]
+}
+```
+
+#### dependencies
+
+A single string in a property dependency is no longer allowed, only arrays are allowed.
+
+Before:
+
+```json
+{
+    "dependencies": { "a": "b" }
+}
+```
+
+Now:
+
+```json
+{
+    "dependencies": { "a": [ "b" ] }
+}
+```
+
+#### required
+
+Before, it was an attribute of subschemas in `properties`. It is now a first level keyword playing the same role, and has a string array as an argument.
+
+Before:
+
+```json
+{
+    "properties": {
+        "p": {
+            "type": "string",
+            "required": true
+        },
+        "q": {
+            "type": "string",
+            "required": true
+        }
+    }
+}
+```
+
+Now:
+
+```json
+{
+    "properties": {
+        "p": { "type": "string" },
+        "q": { "type": "string" }
+    },
+    "required": [ "p", "q" ]
+}
+
+### Removed keywords
+
+#### disallow
+
+Use either `not` or `noneOf` according to the situation.
+
+Before:
+
+```json
+{
+    "disallow": [ "string", "boolean" ]
+}
+```
+
+Now:
+
+```json
+{
+    "not": { "type": [ "string", "boolean" ] }
+}
+```
+
+Before:
+
+```json
+{
+    "disallow": [ "string", { "other": "schema" } ]
+}
+```
+
+Now:
+```json
+{
+    "noneOf": [
+        { "type": "string" },
+        { "other": "schema" }
+    ]
+}
+
+#### extends
+
+Use `allOf`.
+
+Before:
+
+```json
+{
+    "a": "b",
+    "extends": { "c": "d" }
+}
+```
+
+Now:
+
+```json
+{
+    "allOf": [
+        { "a": "b" },
+        { "c": "d" }
+    ]
+}
+```
 
 ## Hyperschema
 
