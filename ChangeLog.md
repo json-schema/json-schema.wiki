@@ -115,7 +115,7 @@ Now:
 
 #### disallow
 
-Use either `not` or `noneOf` according to the situation.
+Use a combination of `not` and `anyOf` according to the situation.
 
 Before:
 
@@ -144,10 +144,12 @@ Before:
 Now:
 ```json
 {
-    "noneOf": [
-        { "type": "string" },
-        { "other": "schema" }
-    ]
+    "not": {
+        "anyOf": [
+            { "type": "string" },
+            { "other": "schema" }
+        ]
+    }
 }
 ```
 
