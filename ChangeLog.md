@@ -200,4 +200,47 @@ Now:
 
 ## Hyperschema
 
-TODO
+### Added
+
+#### Link Description Objects: `mediaType`
+
+This is an "advisory content type" for the link, modeled on the ["type" attribute in HTML's `<a>` elements](http://www.w3.org/TR/html401/struct/links.html#h-12.2) and a similar parameter in the "Link" HTTP Header
+
+### Changed
+
+#### Link Description Objects: `href`
+
+It now uses [RFC 6570](http://tools.ietf.org/html/rfc6570), the URI Templating standard.
+
+Knock-on effects:
+* In order to be able to specify variable names with a wider range of characters than RFC 6570 allows (alpha-numeric + percent-encoded), there are now some pre-processing rules.  Essentially, all variable names should be percent-encoded, but you can use brackets (`(`/`)`) to escape them, e.g. `/some/url/{(Hello, world!)}` -> `/some/url/{Hello%20world%21}`
+* The templating language is much more powerful - however, you now have to specify whether you want the values to be percent-encoded or not.  For example, `/browse/{path}` might end up as `/browse/dir%2FsubDir`, but `/browse/{+path}` would end up as `/browse/dir/subDir`.
+
+### Removed
+
+* `readOnly`
+
+### Moved
+
+#### `mediaType` and `contentEncoding` -> `media`
+
+Before:
+```json
+{
+    "title": "A base64-encoded PNG file",
+    "type": "string",
+    "contentEncoding": "base64",
+    "mediaType": "image/png"
+}
+```
+Now:
+```json
+{
+    "title": "A base64-encoded PNG file",
+    "type": "string",
+    "media": {
+        "contentEncoding": "base64",
+        "type": "image/png"
+    }
+}
+```
