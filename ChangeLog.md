@@ -244,3 +244,7 @@ Now:
     }
 }
 ```
+
+#### Link Description Objects: `enctype` -> `encType`
+
+BecauseEverythingElseUsesCamelCase
