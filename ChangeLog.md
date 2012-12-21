@@ -33,7 +33,8 @@ The following new keywords have been introduced:
 * `oneOf` (match exactly one schema in the schema array),
 * `not` (do not match the schema),
 * `multipleOf` (replaces `divisibleBy`),
-* `minProperties` and `maxProperties` (the minimum and maximum number of members in an object instance).
+* `minProperties` and `maxProperties` (the minimum and maximum number of members in an object instance),
+* `definitions` (standardized container for inlined subschemas).
 
 ### Keyword differences
 
