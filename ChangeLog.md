@@ -239,7 +239,7 @@ Now:
     "title": "A base64-encoded PNG file",
     "type": "string",
     "media": {
-        "contentEncoding": "base64",
+        "binaryEncoding": "base64",
         "type": "image/png"
     }
 }
