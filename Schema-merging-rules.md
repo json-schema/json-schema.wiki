@@ -226,3 +226,53 @@ Result:
 {
     "required": [ "a", "b", "c", "d" ]
 }
+
+## `uniqueItems`
+
+### Rule
+
+The value of the keyword in the merged schema is `true` if and only if one of `schema1` or `schema2` has `true` as a value.
+
+## `enum`
+
+### Rule
+
+The value of the keyword in the merged schema is the union of all elements in this keyword's value in both schemas, with all duplicates removed.
+
+### Example
+
+`schema1`:
+
+```json
+{
+    "enum": [ 1, 2, 3, null, true, "hello" ]
+}
+```
+
+`schema2`:
+
+```json
+{
+    "enum": [ 1, "world", null, false ]
+}
+```
+
+Result:
+
+```json
+{
+    "enum": [ 1, 2, 3, null, true, false, "hello", "world" ]
+}
+```
+
+## `additionalItems`
+
+### Rule
+
+The resulting value of the merged keyword will be, in order of preference:
+
+* `false`;
+* a schema;
+* `true`.
+
+If both values of this keyword in `schema1` and `schema2` are schemas, then the result is a merged schema as resulting from a normal schema merging.
