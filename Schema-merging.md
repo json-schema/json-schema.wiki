@@ -43,7 +43,7 @@ The proposed keyword is `$include`. Its valid value would be any JSON Schema.
 
 ## Related pages
 
-[Schema merging rules]
+[Schema merging rules](Schema merging rules)
 
 ## Open problems
 
