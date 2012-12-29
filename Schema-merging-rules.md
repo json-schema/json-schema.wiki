@@ -325,6 +325,7 @@ Result:
 {
    "additionalItems": false
 }
+```
 
 ## `items`
 
