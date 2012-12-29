@@ -277,3 +277,64 @@ The resulting value of the merged keyword will be, in order of preference:
 * `true`.
 
 If both values of this keyword in `schema1` and `schema2` are schemas, then the result is a merged schema as resulting from a normal schema merging.
+
+### Example
+
+`schema1`:
+
+```json
+{
+    "additionalItems": { "minimum": 3 }
+}
+```
+
+`schema2`:
+
+```json
+{
+    "additionalItems": true
+}
+```
+
+Result:
+
+```json
+{
+   "additionalItems": { "minimum": 3 }
+}
+
+`schema1`:
+
+```json
+{
+    "additionalItems": { "minimum": 3 }
+}
+```
+
+`schema2`:
+
+```json
+{
+    "additionalItems": false
+}
+```
+
+Result:
+
+```json
+{
+   "additionalItems": false
+}
+
+## `items`
+
+### Rule
+
+If the value of this keyword in both schemas is a schema, then the resulting value is a merged schema as resulting from a normal schema merging.
+
+If the value of this keyword in both schemas is an array, then the result is also a schema array with a length equal to the maximum length of both arrays, and for any given array index:
+
+* if both schemas have a schema at the given index, the result for the index in the resulting schema is the merge of both schemas at this index;
+* otherwise, the resulting schema is the one at the index for the only schema having a value.
+
+**It is an error to merge two values of `items` if one value is a schema and another value is a schema array.**
