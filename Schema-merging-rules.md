@@ -302,6 +302,7 @@ Result:
 {
    "additionalItems": { "minimum": 3 }
 }
+```
 
 `schema1`:
 
