@@ -196,3 +196,33 @@ Result:
 }
 ```
 
+## `required`
+
+### Rule
+
+The resulting value of this keyword will be the union of the two sets of strings in each of the schema's values, with duplicates removed.
+
+### Example
+
+`schema1`:
+
+```json
+{
+    "required": [ "a", "b" ]
+}
+```
+
+`schema2`:
+
+```json
+{
+   "required": [ "b", "c", "d" ]
+}
+```
+
+Result:
+
+```json
+{
+    "required": [ "a", "b", "c", "d" ]
+}
