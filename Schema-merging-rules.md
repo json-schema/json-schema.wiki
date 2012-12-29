@@ -1,0 +1,198 @@
+## What this page is
+
+This page defines, keyword by keyword, possible merging rules, starting from the most simple keywords up to the most complex ones.
+
+The two schemas being merged will be referred to as `schema1` and `schema2`.
+
+## General rules
+
+The result of merging `schema1` and `schema2` **must** be the same as merging `schema2` and `schema1`.
+
+If a keyword is present in `schema1` and not in `schema2` (or the reverse), then the value of this keyword in the resulting schema will be the same as the value of this keyword in the schema where it is defined.
+
+## `minItems`, `minLength`, `minProperties`
+
+### Rule
+
+The value of this keyword in the merged schema will be the greater value of both schemas.
+
+### Example
+
+`schema1`:
+
+```json
+{
+    "minItems": 2
+}
+```
+
+`schema2`:
+
+```json
+{
+    "minItems": 4
+}
+```
+
+Result:
+
+```json
+{
+    "minItems": 4
+}
+```
+
+## `maxItems`, `maxLength`, `maxProperties`
+
+### Rule
+
+The value of this keyword in the merged schema will be the lower value of both schemas.
+
+### Example
+
+`schema1`:
+
+```json
+{
+    "maxItems": 2
+}
+```
+
+`schema2`:
+
+```json
+{
+    "maxItems": 4
+}
+```
+
+Result:
+
+```json
+{
+    "maxItems": 2
+}
+```
+
+## `minimum` and `exclusiveMinimum`
+
+### Rule
+
+The resulting value of the `minimum` keyword in the merged schema will be the greater value of this keyword in both schemas.
+
+The resulting value of `exclusiveMinimum` will be the value of this keyword in whichever schema has the greater value. If both schemas to be merged have the same value for `minimum`, then the resulting value will be `true` if either of the schemas has `true` as the value for this keyword.
+
+### Example
+
+`schema1`:
+
+```json
+{
+    "minimum": 1.31,
+    "exclusiveMinimum": true
+}
+```
+
+`schema2`:
+
+```json
+{
+    "minimum": 2
+}
+```
+
+Result:
+
+```json
+{
+    "minimum": 2
+}
+```
+
+`schema1`:
+
+```json
+{
+    "minimum": 2,
+    "exclusiveMinimum": true
+}
+```
+
+`schema2`:
+
+```json
+{
+    "minimum": 2
+}
+```
+
+Result:
+
+```json
+{
+    "minimum": 2,
+    "exclusiveMinimum": true
+}
+```
+
+## `maximum` and `exclusiveMaximum`
+
+### Rule
+
+The resulting value of the `maximum` keyword in the merged schema will be the lower value of this keyword in both schemas.
+
+The resulting value of `exclusiveMaximum` will be the value of this keyword in whichever schema has the lower value. If both schemas to be merged have the same value for `maximum`, then the resulting value will be `true` if either of the schemas has `true` as the value for this keyword.
+
+### Example
+
+`schema1`:
+
+```json
+{
+    "maximum": 3,
+    "exclusiveMaximum": true
+}
+```
+
+`schema2`:
+
+```json
+{
+    "maximum": 2
+}
+```
+
+Result:
+
+```json
+{
+    "maximum": 2
+}
+```
+
+`schema1`:
+
+```json
+{
+    "maximum": 2,
+    "exclusiveMaximum": true
+}
+```
+
+`schema2`:
+
+```json
+{
+    "maximum": 2
+}
+```
+
+Result:
+
+```json
+{
+    "maximum": 2,
+    "exclusiveMaximum": true
+}
+```
+
