@@ -1,4 +1,4 @@
-== The problem ==
+** The problem **
 
 A lot of questions are asked about how to "extend" a schema by refering to another. For instance, extending:
 
@@ -41,10 +41,10 @@ This page is an attempt at defining both a keyword and rules for merging.
 
 The proposed keyword is `$include`. Its valid value would be any JSON Schema.
 
-== Related pages ==
+** Related pages **
 
-== Open problems ==
+** Open problems **
 
-=== Merging of `$schema` and `id` ===
+*** Merging of `$schema` and `id` ***
 
 Currently, I see no solution for that...
