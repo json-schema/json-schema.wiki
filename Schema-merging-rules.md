@@ -226,6 +226,7 @@ Result:
 {
     "required": [ "a", "b", "c", "d" ]
 }
+```
 
 ## `uniqueItems`
 
