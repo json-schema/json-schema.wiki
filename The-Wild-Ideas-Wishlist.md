@@ -1,0 +1,11 @@
+Version 4 isn't taking any more features in, so this page exists to hold any and all suggestions for the next version.
+
+This is **not** a list of features that are expected to be in a future version.  It's a place to put these ideas until version 4 is out the door, to come back to and think about later.
+
+## Referencing
+
+* Schema templating ([discussion](https://github.com/json-schema/json-schema/issues/51))
+
+## Validation features
+
+## Hyper-schema/-media features
