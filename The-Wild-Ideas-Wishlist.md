@@ -13,4 +13,3 @@ This is **not** a list of features that are expected to be in a future version. 
 ## Hyper-schema/-media features
 
 * `"invalidates"` keyword
-* `"title"`
