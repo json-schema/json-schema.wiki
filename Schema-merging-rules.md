@@ -2,7 +2,7 @@
 
 First things first: at this moment, **JSON Schema has no schema merging support**.
 
-This page is just a list of rules which **could** be what JSON Schema merging, **if it happens one day**, could be. And it is not complete.
+This page is just a list of rules of what JSON Schema merging could be, **if it happens one day**. And it is not complete.
 
 ## What this page is
 
