@@ -16,13 +16,7 @@ Support for these two keywords vary quite a lot between implementations. This pa
 
 ### Inline schema reference using JSON Pointer
 
-Data:
-
-```json
-"foo"
-```
-
-Schema:
+#### Schema
 
 ```json
 {
@@ -33,7 +27,23 @@ Schema:
 }
 ```
 
-Expected result: validates successfully.
+#### Expected results
+
+This:
+
+```json
+"foo"
+```
+
+validates sucessfully.
+
+This:
+
+```json
+3
+```
+
+fails to validate.
 
 ## Implementation support
 
