@@ -1,3 +1,9 @@
+## What this page IS NOT
+
+First things first: at this moment, **JSON Schema has no schema merging support**.
+
+This page is just a list of rules which **could** be what JSON Schema merging, **if it happens one day**, could be. And it is not complete.
+
 ## What this page is
 
 This page defines, keyword by keyword, possible merging rules, starting from the most simple keywords up to the most complex ones.
