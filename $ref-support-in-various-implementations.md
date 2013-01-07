@@ -14,7 +14,26 @@ Support for these two keywords vary quite a lot between implementations. This pa
 
 ## Usage scenarios
 
-_TODO_
+### Inline schema reference using JSON Pointer
+
+Data:
+
+```json
+"foo"
+```
+
+Schema:
+
+```json
+{
+    "$ref": "#/definitions/sub",
+    "definitions": {
+        "sub": { "type": "string" }
+    }
+}
+```
+
+Expected result: validates successfully.
 
 ## Implementation support
 
