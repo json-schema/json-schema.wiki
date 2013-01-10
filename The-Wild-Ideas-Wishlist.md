@@ -8,7 +8,7 @@ This is **not** a list of features that are expected to be in a future version. 
 
 ## Validation features
 
-* Schema merging (e.g. extending `"enum"` options, overriding `"additionalProperties"`, etc)
+* [Schema merging](Schema-merging) (e.g. extending `"enum"` options, overriding `"additionalProperties"`, etc)
 
 ## Hyper-schema/-media features
 
