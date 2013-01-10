@@ -6,7 +6,7 @@ This is **not** a list of features that are expected to be in a future version. 
 
 * Schema templating ([discussion](https://github.com/json-schema/json-schema/issues/51))
 * Internationalisation (specifying language of current resource, linked resources)
-* Accessibility
+* Accessibility (what issues might there be?)
 
 ## Validation features
 
