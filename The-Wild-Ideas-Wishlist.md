@@ -2,9 +2,10 @@ Version 4 isn't taking any more features in, so this page exists to hold any and
 
 This is **not** a list of features that are expected to be in a future version.  It's a place to put these ideas until version 4 is out the door, to come back to and think about later.
 
-## Referencing
+## General
 
 * Schema templating ([discussion](https://github.com/json-schema/json-schema/issues/51))
+* Internationalisation (specifying language of current resource, linked resources)
 
 ## Validation features
 
