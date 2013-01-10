@@ -1,3 +1,5 @@
+**This page is entirely speculative.  It does not represent behaviour in any existing specification.**
+
 ## The problem
 
 A lot of questions are asked about how to "extend" a schema by refering to another. For instance, extending:
