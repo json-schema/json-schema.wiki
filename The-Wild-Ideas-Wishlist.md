@@ -11,6 +11,7 @@ This is **not** a list of features that are expected to be in a future version. 
 ## Validation features
 
 * [Schema merging](Schema-merging) (e.g. extending `"enum"` options, overriding `"additionalProperties"`, etc)
+* Storage-specific number types (e.g. `uint32`, `long`, `byte`)
 
 ## Hyper-schema/-media features
 
