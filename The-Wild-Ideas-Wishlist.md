@@ -16,5 +16,5 @@ This is **not** a list of features that are expected to be in a future version. 
 ## Hyper-schema/-media features
 
 * Separate map for template variables (more flexibility, including JSON Pointer support)
-* Templating of `"rel"`, `"mediaType"` or others (possible syntax: `{"rel": {"template": "{rel}"}}` - would allow fully-functional meta-schema for link format, as well as allowing us to fully describe other linking formats such as HAL.
+* Templating of `"rel"`, `"mediaType"` or others (possible syntax: `{"rel": {"template": "{relVar}"}}` - would allow fully-functional meta-schema for link format, as well as allowing us to fully describe other linking formats such as HAL.
 * `"invalidates"` keyword in LDOs
