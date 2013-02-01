@@ -11,8 +11,10 @@ This is **not** a list of features that are expected to be in a future version. 
 ## Validation features
 
 * [Schema merging](Schema-merging) (e.g. extending `"enum"` options, overriding `"additionalProperties"`, etc)
-* Storage-specific number types (e.g. `uint32`, `long`, `byte`)
+* Storage-specific number types (e.g. `uint32`, `long`, `byte`) - define as `"type"` or `"format"`?
 
 ## Hyper-schema/-media features
 
-* `"invalidates"` keyword
+* Separate map for template variables (more flexibility, including JSON Pointer support)
+* Templating of `"rel"`, `"mediaType"` or others (possible syntax: `{"rel": {"template": "{rel}"}}` - would allow fully-functional meta-schema for link format, as well as allowing us to fully describe other linking formats such as HAL.
+* `"invalidates"` keyword in LDOs
