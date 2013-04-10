@@ -7,6 +7,8 @@ This is **not** a list of features that are expected to be in a future version. 
 * Schema templating ([discussion](https://github.com/json-schema/json-schema/issues/51))
 * Internationalisation (specifying language of current resource, linked resources)
 * Accessibility (what issues might there be?)
+* "Informative" keywords (a bit like `format` - non-validation, but informative for processing) ([issue](https://github.com/json-schema/json-schema/issues/87))
+* `patternGroups` - replaces `patternProperties`, enabling min/max, etc.
 
 ## Validation features
 
