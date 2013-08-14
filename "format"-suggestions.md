@@ -7,3 +7,19 @@ These values may or may not make it into the specification - in fact, they may e
 Suggested [here](https://github.com/json-schema/json-schema/issues/101).
 
 Referenced spec: [RFC 4122](https://github.com/json-schema/json-schema/issues/tools.ietf.org/html/rfc4122)
+
+### `date`
+
+It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.  I believe this is also defined in ISO 8601, the same as `date-time`
+
+### `time`
+
+It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.
+
+### `utc-millisec`
+
+It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.
+
+### `regex`
+
+It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.
