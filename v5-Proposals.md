@@ -2,7 +2,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 
 #### General features
 
-* `$data` - allow schemas to use values from the data, specified using Relative JSON Pointers
+* [`$data`](\$data-(v5-proposal\)) - allow schemas to use values from the data, specified using Relative JSON Pointers
 
 #### Validation/structural features
 
@@ -10,8 +10,8 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 
 #### Hyper-schema features
 
-* [Extended templating syntax] - allow templating using data outside the immediate properties, and more
-* [Templating for `rel`/`mediaType`/etc.] - allow extraction of more than just target URIs for links
+* [Extended templating syntax](Extended-templating-syntax-(v5-proposal\)) - allow templating using data outside the immediate properties, and more
+* [Templating for `rel`/`mediaType`/etc.](More-templating-(v5-proposal\)) - allow extraction of more than just target URIs for links
 
 #### Semantic: `format`-related (optional)
 
