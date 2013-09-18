@@ -13,4 +13,4 @@ Contributions are welcome.
 
 ## Proposals for v5
 
-[This page](v5-proposals) documents potential new features for v5.
+[This page](v5-Proposals) documents potential new features for v5.
