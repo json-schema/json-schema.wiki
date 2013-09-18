@@ -3,7 +3,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 #### General features
 
 * [`$data`](\$data-(v5-proposal\)) - allow schemas to use values from the data, specified using Relative JSON Pointers
-* [Multilingual meta-data](multilingual-meta-data) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
+* [Multilingual meta-data](multilingual-meta-data-(v5-proposal\)) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
 * [`enumTitles`](enumTitles-(v5-proposal\)) - allow annotations for enum values
 
 #### Validation/structural features
