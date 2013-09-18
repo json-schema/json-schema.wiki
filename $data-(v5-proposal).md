@@ -1,0 +1,1 @@
+Allow schemas to use values from the data, specified using Relative JSON Pointers.
