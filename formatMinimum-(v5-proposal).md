@@ -1,17 +1,23 @@
-## Proposed keywords
+### Proposed keywords
 
 * `formatMinimum`
 * `formatMaximum`
-* `formatMinimumExclusive`
-* `formatMaximumExclusive`
+* `formatExclusiveMinimum`
+* `formatExclusiveMaximum`
 
-## Purpose
+### Purpose
 
 Currently, numeric values can be constrained using `minimum`/`maximum`.
 
 However, non-numeric formatted data cannot have such constraints, even when the format has a clear ordering.  These additional keywords would allow for minimum/maximum constraints on such data.
 
-## Validation
+### Values
+
+The values of `formatMinimum`/`formatMaximum` may be any JSON value.  Particular values of `format` may imply a particular shape of data.
+
+The values of `formatExclusiveMinimum`/`formatExclusiveMaximum` are booleans.
+
+### Validation
 
 Validation is very similar to `minimum`/`maximum`/`exclusiveMinimum`/`exclusiveMaximum`.  The only differences are:
 
@@ -19,7 +25,7 @@ Validation is very similar to `minimum`/`maximum`/`exclusiveMinimum`/`exclusiveM
 * Instead of numerical ordering, an alternative ordering is used, selected based on the value of `format`.
 * Validation of these keywords is **completely optional**, exactly like `format`.  Support for one of these keywords does not imply partial or complete support for any of the others.
 
-## Example
+### Example
 
 ```json
 {
@@ -33,7 +39,7 @@ In this example, the schema specifies that the string should be an ISO 8601 date
 
 Note that because ISO 8601 date-times can specify a timezone (and timezone differences should be accounted for in comparisons), there is *no dictionary-ordering of strings* that would correctly enforce this constraint - this constraint can only be expressed in a `format`-aware way.
 
-## Concerns
+### Concerns
 
 Using format-specific ordering is deliberately designed to avoid the localisation/"collation" issues that would be presented by string orderings, so we dodge a bullet there.
 
