@@ -44,3 +44,5 @@ Note that because ISO 8601 date-times can specify a timezone (and timezone diffe
 Using format-specific ordering is deliberately designed to avoid the localisation/"collation" issues that would be presented by string orderings, so we dodge a bullet there.
 
 `format` values mentioned in the spec should also mention an expected ordering, if applicable.
+
+This still does not provide a canonical way to specify localised dictionary orderings for strings.  A format pattern like `"text-de"` might help, but should we specify that, or leave it up to schema authors/consumers to agree on something?
