@@ -22,7 +22,7 @@ For each object in the `switch` array:
 * if `if` is specified:
   * if data is not valid against the schema in `if`, then continue to the next item in `switch`
 * if the value of `then` is a boolean:
-  * if the value of `then` is `false, then validation fails
+  * if the value of `then` is `false`, then validation fails
 * if the value of `then` is a schema:
   * if the data is not valid against the schema in `then`, then validation fails
 * if `continue` is set to boolean `true`, then:
