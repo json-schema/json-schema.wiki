@@ -4,15 +4,13 @@ _under construction_
 
 Here you will find mainly two types of contents:
 
-* a description of JSON Schema;
+* a description of JSON Schema (OUTDATED - see spec for up-to-date version);
 * discussions on the next version of the draft.
 
 Contributions are welcome.
 
-* <a href="https://github.com/json-schema/json-schema/wiki/Anatomy-of-a-json-schema">Anatomy of a JSON Schema</a> **(NOTE: documents draft v3)**
+* <a href="https://github.com/json-schema/json-schema/wiki/Anatomy-of-a-json-schema">Anatomy of a JSON Schema</a> **(OUT OF DATE: documents draft v3)**
 
-## New specifications
+## Proposals for v5
 
-They are on branch `next`, in directory `proposals`.
-
-ChangeLog <a href="https://github.com/json-schema/json-schema/wiki/ChangeLog">here</a>. Contributions appreciated!
+[This page](v5-proposals) documents potential new features for v5.
