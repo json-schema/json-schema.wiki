@@ -1,1 +1,69 @@
-Allow schemas to use values from the data, specified using Relative JSON Pointers.
+### Proposed keywords
+
+* `$data`
+
+This keyword would be available:
+
+* inside any schema
+* contained in an object (`{"$data": ...}`) for the following schema properties:
+  * `minimum`/`maximum`
+  * `exclusiveMinimum`/`exclusiveMaximum`
+  * `minItems`/`maxItems`,
+  * more...
+* contained in an object (`{"$data": ...}`) for the following LDO properties:
+  * `href`
+  * `rel`
+  * `title`
+  * `mediaType`
+  * more...
+
+### Purpose
+
+This keyword would allow schemas to use values from the data, specified using [Relative JSON Pointers](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
+
+This allows more complex behaviour, including interaction between different parts of the data.
+
+When used inside LDOs, this allows extraction of many more link attributes/parameters from the data.
+
+### Values
+
+Wherever it is used, the value of `$data` is a [Relative JSON Pointer](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
+
+### Behaviour
+
+If the `$data` keyword is defined in a schema, then *before any further processing of the schema*:
+
+* The value of `$data` is interpreted as Relative JSON Pointer.
+* This pointer is resolved relative to the current instance being validated/processed/etc.
+* The resolved value is taken to be the value of the schema for all further processing.
+
+When used in one of the permitted schema/LDO properties, then *before any further processing of the schema/LDO*:
+
+* The value of `$data` is interpreted as Relative JSON Pointer.
+* This pointer is resolved relative to the current instance being validated/processed/etc.
+* The resolved value is substituted as the property value
+
+### Example
+
+```json
+{
+    "type": "object",
+    "properties": {
+        "smaller": {"type": "number"},
+        "larger": {
+            "type": "number",
+            "minimum": {"$data": "1/smaller"},
+            "exclusiveMinimum": true
+        }
+    },
+    "required": ["larger", "smaller"]
+}
+```
+
+In the above example, the `"larger"` property must be strictly greater than the `"smaller"` property.
+
+### Concerns
+
+The use of `$data` does (in some cases) limit the amount of static analysis that can be done on schemas, because their behaviour becomes much more data-dependent.  However, the expressive power it opens up is quite substantial.
+
+It's also tempting to allow its use for *all* schema keywords - however, not only is that a bad idea for keywords such as `properties`, but it also might present an obstacle to anybody extending the standard.
