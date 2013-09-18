@@ -9,6 +9,7 @@ This keyword would be available:
   * `minimum`/`maximum`
   * `exclusiveMinimum`/`exclusiveMaximum`
   * `minItems`/`maxItems`,
+  * `enum`
   * more...
 * contained in an object (`{"$data": ...}`) for the following LDO properties:
   * `href`
@@ -67,3 +68,7 @@ In the above example, the `"larger"` property must be strictly greater than the 
 The use of `$data` does (in some cases) limit the amount of static analysis that can be done on schemas, because their behaviour becomes much more data-dependent.  However, the expressive power it opens up is quite substantial.
 
 It's also tempting to allow its use for *all* schema keywords - however, not only is that a bad idea for keywords such as `properties`/`id`, but it also might present an obstacle to anybody extending the standard.
+
+It should be noted that while `{"enum": {"$data":...}}` would extract a list of possible values from the data, `{"enum": [{"$data":...}]}` *would not* - it would in fact specify that there is only one valid, value: `{"$data":...}`.
+
+Do we need a way to wrap our data in a single-item array, for use in `"enum"`?  It would be a bit of a hack, but it would enable us to specify that two properties had to be equal.
