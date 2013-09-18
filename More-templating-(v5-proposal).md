@@ -23,3 +23,5 @@ To obtain the value for the link relation, the value of `rel` is interpreted in 
 The use of `{` and `}` characters in URIs is very rare, and highly unwise - this includes values for `rel`.
 
 As such, it is probably safe to allow `rel` to have the same behaviour as `href`, and this is unlikely to cause incompatability with existing v4 schemas.
+
+If `$data` makes it into the standard, then we probably don't need to enable templating for anything apart from `href` and `rel` - everything else can be referenced wholesale from the data.
