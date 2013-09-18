@@ -4,9 +4,13 @@ Uses existing keyword - proposes extension of [`href`](href) in [LDOs](Link-desc
 
 ### Purpose
 
-Currently, the only property of links that is templated is "href".  The template variables must all be immediate children of the object, and they must be referred to by exact name.
+Currently, the only values available for templating in `href` are the object itself, and the immediate children of the object (which must be referred to by their exact name).
 
 This proposed new syntax would allow more powerful templating, specifying values from the data using [Relative JSON Pointer](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
+
+It would also allow the re-naming of template variables.  This is useful because in some templates, the variable name is actually included in the results, e.g.
+
+* `/prefix/{?foo,bar,baz}` -> `/prefix/?foo=1&bar=2&baz=3`
 
 ### Values
 
