@@ -6,6 +6,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 
 #### Validation/structural features
 
+* Allow alternative values for `type` (reverting to v3 behaviour)
 * [`switch`](switch-(v5-proposal\)) - allow conditional schemas ("when X, then Y") in a sequence of fallbacks
 
 #### Hyper-schema features
