@@ -66,4 +66,4 @@ In the above example, the `"larger"` property must be strictly greater than the 
 
 The use of `$data` does (in some cases) limit the amount of static analysis that can be done on schemas, because their behaviour becomes much more data-dependent.  However, the expressive power it opens up is quite substantial.
 
-It's also tempting to allow its use for *all* schema keywords - however, not only is that a bad idea for keywords such as `properties`, but it also might present an obstacle to anybody extending the standard.
+It's also tempting to allow its use for *all* schema keywords - however, not only is that a bad idea for keywords such as `properties`/`id`, but it also might present an obstacle to anybody extending the standard.
