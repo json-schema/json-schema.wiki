@@ -9,4 +9,4 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 Any new keywords would be totally non-compulsory, in exactly the same way as `format`.
 
 * [`formatMinimum`/`formatMaximum`](formatMinimum-(v5-proposal\)) - allow format-specific min/max.
-* Re-introduction of some v3 `format` values: "date", "time", "utc-millisec", "regex"
+* Re-introduction of some v3 `format` values: `"date"`, `"time"`, `"utc-millisec"` and `"regex"`
