@@ -12,7 +12,7 @@ This can currently only be specified using repetition, or some rather horrible n
 
 The value of `switch` is an array.  The entries in the array must be objects, each containing:
 
-* `then`: a schema
+* `then`: a schema or a boolean
 * *optional* `if`: a schema
 * *optional* `continue`: a boolean
 
@@ -21,7 +21,10 @@ The value of `switch` is an array.  The entries in the array must be objects, ea
 For each object in the `switch` array:
 * if `if` is specified:
   * if data is not valid against the schema in `if`, then continue to the next item in `switch`
-* the data MUST be valid against the schema in `then`, or validation will fail
+* if the value of `then` is a boolean:
+  * if the value of `then` is `false, then validation fails
+* if the value of `then` is a schema:
+  * if the data is not valid against the schema in `then`, then validation fails
 * if `continue` is set to boolean `true`, then:
   * continue to the next item in `switch`
 
@@ -67,3 +70,14 @@ It's a little verbose for the single case:
 ```
 
 ... although it could be worse.  The alternative (a plain `if`/`then`/`else` structure) would end up with increasingly nested schemas if you want a series of options.
+
+The point of allowing `then` to be a boolean is to provide a concise expression to say that the data *must* be one of the supplied options, e.g.:
+```json
+{
+    "switch": [
+        {"if": ..., "then": ...},
+        {"if": ..., "then": ...},
+        {"then": false}
+    ]
+}
+```
