@@ -1,10 +1,19 @@
 This is a list of proposed new features for v5.  They might not all make it in, and other features might be added.
 
+#### General features
+
+* `$data` - allow schemas to use values from the data, specified using Relative JSON Pointers
+
 #### Validation/structural features
 
 * [`switch`](switch-(v5-proposal\)) - allow conditional schemas ("when X, then Y") in a sequence of fallbacks
 
-#### Non-compulsory: `format`-related
+#### Hyper-schema features
+
+* [Extended templating syntax] - allow templating using data outside the immediate properties, and more
+* [Templating for `rel`/`mediaType`/etc.] - allow extraction of more than just target URIs for links
+
+#### Semantic: `format`-related (optional)
 
 Any new keywords would be totally non-compulsory, in exactly the same way as `format`.
 
