@@ -11,7 +11,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 #### Hyper-schema features
 
 * [Extended templating syntax](Extended-templating-syntax-(v5-proposal\)) - allow templating using data outside the immediate properties, and more
-* [Templating for `rel`/`mediaType`/etc.](More-templating-(v5-proposal\)) - allow extraction of more than just target URIs for links
+* [Templating for `rel` and maybe others](More-templating-(v5-proposal\)) - allow extraction of more than just target URIs for links
 
 #### Semantic: `format`-related (optional)
 
