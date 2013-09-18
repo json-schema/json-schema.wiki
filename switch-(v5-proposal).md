@@ -6,7 +6,7 @@
 
 The purpose of the `switch` keyword is to express a series of conditional relations: "If A1 then B1, else if A2 then B2, else ...".
 
-This can currently only be specified using repetition, or some rather horrible nested structure based on predicate logic.  This allows schemas to be expressive and concise.
+This can currently only be specified using repetition, or some rather horrible nested structure based on predicate logic.  This keyword would allow schemas to be expressive and concise.
 
 ### Values
 
