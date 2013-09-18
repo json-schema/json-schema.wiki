@@ -1,0 +1,62 @@
+### Proposed keywords
+
+Uses existing keyword - proposes extension of [`href`](href) in [LDOs](Link-description-object).
+
+### Purpose
+
+Currently, the only property of links that is templated is "href".  The template variables must all be immediate children of the object, and they must be referred to by exact name.
+
+This proposed new syntax would allow more powerful templating, specifying values from the data using [Relative JSON Pointer](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
+
+### Values
+
+In addition to the existing string values/behaviour for `href`, the following is proposed:
+
+The value of `href` may be an object, containing the following properties:
+
+* `template` - containing a URI template
+* `vars` - an object, where all the values are [Relative JSON Pointers](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00)
+
+### Behaviour
+
+To obtain the URI for the link, the URI template in `template` is expanded.  When a variable is referenced by the template, its value is obtained like so:
+
+* if the variable name is a defined property in `vars`, then:
+  * the corresponding value in `vars` is interpreted as a Relative JSON Pointer, and resolved relative to the current data instance.
+  * the result of resolving the relative pointer is used as the value for the variable in the template
+* otherwise, the variable name is percent-decoded and taken as the name of an immediate property.
+
+(Note the complete lack of pre-processing rules - they are not needed here, due to the expressive power of Relative JSON Pointers.)
+
+### Example
+
+Data:
+```json
+{
+    "author": {"id": 241, "name": "Jenny"},
+    ...
+}
+```
+
+Schema:
+```json
+{
+    "links": [
+        {
+            "rel": "author",
+            "href": {
+                "template": "/users/{authorId}",
+                "vars": {
+                    "authorId": "0/author/id"
+                }
+            }
+        }
+    ]
+}
+```
+
+### Concerns
+
+This syntax is in many ways *much simpler* than the existing syntax, because there is no need for escaping rules.  (The current syntax does pre-processing using `(`, `)` and `$`.)
+
+We are faced with a choice, then - to make the new syntax equally complex, or to have complex pre-processing rules for URI Templates in some situations but not others.  (Or, of course, remove the old plain-string syntax, which will impact brevity as well as backwards-compatability.)
