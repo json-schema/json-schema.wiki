@@ -2,6 +2,8 @@
 
 Uses existing keyword - proposes extension of [`href`](href) in [LDOs](Link-description-object).
 
+Should this syntax also be allowed inside `"$ref"` to allow templating of references?
+
 ### Purpose
 
 Currently, the only values available for templating in `href` are the object itself, and the immediate children of the object (which must be referred to by their exact name).
