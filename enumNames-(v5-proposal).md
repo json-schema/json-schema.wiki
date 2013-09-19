@@ -35,4 +35,4 @@ The names should be matched up to the enum options according to their positions 
 
 ### Concerns
 
-It seems a bit clunky to have this as a separate keyword, but this method does not complicate the syntax for `enum`.
+It seems a bit clunky to have this as a separate keyword, but it is important to not complicate the syntax for `enum`.
