@@ -65,10 +65,24 @@ In the above example, the `"larger"` property must be strictly greater than the 
 
 ### Concerns
 
+##### Theoretical purity
+
 The use of `$data` does (in some cases) limit the amount of static analysis that can be done on schemas, because their behaviour becomes much more data-dependent.  However, the expressive power it opens up is quite substantial.
+
+##### Not available for all keywords
 
 It's also tempting to allow its use for *all* schema keywords - however, not only is that a bad idea for keywords such as `properties`/`id`, but it also might present an obstacle to anybody extending the standard.
 
+##### Not available *inside* `enum` values
+
 It should be noted that while `{"enum": {"$data":...}}` would extract a list of possible values from the data, `{"enum": [{"$data":...}]}` *would not* - it would in fact specify that there is only one valid value: `{"$data":...}`.
 
+Similar concerns would exist with an extra keyword like `constant` - what if you *want* the constant value to be a literal `{"$data":...}`?
+
 Do we need a way to wrap our data in a single-item array, for use in `enum`?  It would be a bit of a hack, but it would enable us to specify that two properties had to be equal.
+
+##### Describing using the meta-schema
+
+The existing mechanics of `$ref` can be nicely described using a `rel="full"` link relation.
+
+The mechanics of `$data`, however, would be impossible to even approach in the meta-schema.  We could describe the syntax, but nothing more.  Is this a problem?
