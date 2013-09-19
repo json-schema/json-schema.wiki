@@ -1,0 +1,38 @@
+### Proposed keywords
+
+* `enumNames`
+
+### Purpose
+
+Currently, enum values might be inscrutable, they might be meaningful in only one language, or they might be complex objects/arrays.
+
+This keyword would provide short, meaningful names for each enum entry.
+
+### Values
+
+The value of `enumNames` should be an array.  The items in the array should be strings (or [multilingual objects](multilingual-meta-data-(v5-proposal\)), if that makes it into the standard).
+
+### Behaviour
+
+The names should be matched up to the enum options according to their positions in the respective arrays.
+
+### Example
+
+```json
+{
+    "enum": [
+        "tri",
+        "sq"
+        "saw"
+    ],
+    "enumNames": [
+        "triangle wave",
+        "square wave",
+        "sawtooth wave"
+    ]
+}
+```
+
+### Concerns
+
+It seems a bit clunky to have this as a separate keyword, but this method does not complicate the syntax for `enum`.
