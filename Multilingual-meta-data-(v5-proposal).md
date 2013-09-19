@@ -7,9 +7,9 @@ This proposal modifies the existing properties:
 
 ### Purpose
 
-Currently, schemas can only specify meta-data in one language at a time.  Different localisations *may* be requested by the client using the HTTP `Accept-Language` header, but that requires multiple (largely redundant) requests to get multiple localisations, and is only available over HTTP (not when pre-loading schemas, for instance).
-
 This modification would allow inclusions of multiple translated values for the specified properties.
+
+Currently, schemas can only specify meta-data in one language at a time.  Different localisations *may* be requested by the client using the HTTP `Accept-Language` header, but that requires multiple (largely redundant) requests to get multiple localisations, and is only available over HTTP (not when pre-loading schemas, for instance).
 
 ### Values
 
