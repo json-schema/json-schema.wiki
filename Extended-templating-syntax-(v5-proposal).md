@@ -63,8 +63,14 @@ Schema:
 
 ### Concerns
 
+##### Mismatched pre-processing rules
+
 This syntax is in many ways *much simpler* than the existing syntax, because there is no need for escaping rules.  (The current syntax does pre-processing using `(`, `)` and `$`.)
 
 We are faced with a choice, then - to make the new syntax equally complex, or to have complex pre-processing rules for URI Templates in some situations but not others.  (Or, of course, remove the old plain-string syntax, which will impact brevity as well as backwards-compatability.)
 
+##### Usage inside `$ref`
+
 Use inside `$ref` would limit static analysis for schemas.  However, (like `$data`) allowing this keyword in `$ref` would open up quite a lot of expressive power.
+
+Use inside `$ref` would also ruin our ability to describe `$ref` relationships in the meta-schema.  Currently, the `$ref` behaviour is characterised by a `full` link, but allowing templating would undermine that.
