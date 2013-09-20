@@ -67,7 +67,11 @@ In the above example, the `"larger"` property must be strictly greater than the 
 
 ##### Theoretical purity
 
-The use of `$data` does (in some cases) limit the amount of static analysis that can be done on schemas, because their behaviour becomes much more data-dependent.  However, the expressive power it opens up is quite substantial.
+Currently, validation is "context-free", meaning that one part of the data has minimal effect on the validation of another part.  This has an effect on things like referencing sub-schemas.  Changing this is a *big* issue, and should not be done lightly.
+
+Some interplay of different parts of the data can currently be specified using `oneOf` (and the proposed `switch`) - but crucially, these constraints are specified in the schema for a common parent node, meaning that sub-schema referencing is still simple.
+
+The use of `$data` also (in some cases) limits the amount of static analysis that can be done on schemas, because their behaviour becomes much more data-dependent.  However, the expressive power it opens up is quite substantial.
 
 ##### Not available for all keywords
 
