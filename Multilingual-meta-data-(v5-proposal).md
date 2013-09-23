@@ -5,6 +5,8 @@ This proposal modifies the existing properties:
 * `title`
 * `description`
 
+This proposal would also apply to the proposed [`enumNames`](enumNames-(v5-proposal\)) keyword, if that makes it in.
+
 ### Purpose
 
 This modification would allow inclusions of multiple translated values for the specified properties.
