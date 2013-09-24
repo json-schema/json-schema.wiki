@@ -6,11 +6,9 @@ None - this would be described in a separate heading, titled something like "Alt
 
 There have been many attempts to write schemas (or propose/modify keywords) in order to ban undocumented properties from a schema while *still* allowing these "undocumented" properties to be given definitions by other schemas that inherit the basic standard.
 
-This proposal would document an "alternative validation mode" called "Ban Unknown Properties".  This would be completely option, and probably implemented as a flag or option in validators that support it.
+This proposal would document an "alternative validation mode" called "Ban Unknown Properties".  This would be completely option, and probably implemented as a flag or config option in validators that support it.
 
-It is worth emphasising that any validator that operates in "alternative validation mode" by default *should not* be considered JSON Schema compliant - it would fail the official test suites with its non-standard behaviour.
-
-However, if included in the standard, it is likely that a completely optional and clearly separate set of tests would be written that tested behaviour for "ban additional properties" mode.
+If included in the standard, it is likely that a completely optional and clearly separate set of tests would be written that tested behaviour for "ban additional properties" mode.
 
 ### Behaviour
 
@@ -138,6 +136,10 @@ However, for *this* data, there is an unknown property at `/0/propB` (`"propB"` 
 
 ### Concerns
 
+##### Default behaviour
+
+It must be made abundantly clear that this should *not* be the default mode for validators.  If your default mode fails the test suite, then we would not list you as "v5-compliant" on the web-site.
+
 ##### Implementation
 
 Actually relatively straight-forward.  One validator ([tv4](https://github.com/geraintluff/tv4)) has already implemented this feature.
@@ -164,7 +166,3 @@ This mode does not allow unknown properties in some schemas but not others.  How
 ```
 
 In that example, *even* when validated under "ban additional properties" mode, `"propB"` would be allowed arbitrary extra/undocumented properties, because they are covered by `"additionalProperties": true`.
-
-##### Default behaviour
-
-It must be made abundantly clear that this should *not* be the default mode for validators.  If your default mode fails the test suite, then we would not list you as "v5-compliant" on the web-site.
