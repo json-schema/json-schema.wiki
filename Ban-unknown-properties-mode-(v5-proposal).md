@@ -6,7 +6,7 @@ None - this would be described in a separate heading, titled something like "Alt
 
 There have been many attempts to write schemas (or propose/modify keywords) in order to ban undocumented properties from a schema while *still* allowing these "undocumented" properties to be given definitions by other schemas that inherit the basic standard.
 
-This proposal would document an "alternative validation mode" called "Ban Unknown Properties".  This would likely be implemented as a flag or option in validators that support it.
+This proposal would document an "alternative validation mode" called "Ban Unknown Properties".  This would be completely option, and probably implemented as a flag or option in validators that support it.
 
 It is worth emphasising that any validator that operates in "alternative validation mode" by default *should not* be considered JSON Schema compliant - it would fail the official test suites with its non-standard behaviour.
 
