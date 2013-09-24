@@ -146,7 +146,7 @@ Actually relatively straight-forward.  One validator ([tv4](https://github.com/g
 
 ##### Flexibility
 
-This mode does not allow unknown properties in some schemas but not others.  However, this can be counter-acted by specifying `additionalProperties`:
+This mode does not allow unknown properties in some schemas but not others.  However, this can be counteracted by specifying `additionalProperties`:
 
 ```json
 {
@@ -158,7 +158,7 @@ This mode does not allow unknown properties in some schemas but not others.  How
         },
         "propB": {
             "type": "object",
-            "additionalProperties": true,    // a schema would also work here
+            "additionalProperties": true,
             ...
         }
     }
@@ -166,3 +166,5 @@ This mode does not allow unknown properties in some schemas but not others.  How
 ```
 
 In that example, *even* when validated under "ban additional properties" mode, `"propB"` would be allowed arbitrary extra/undocumented properties, because they are covered by `"additionalProperties": true`.
+
+(An actual schema for `additionalProperties` would also work.)
