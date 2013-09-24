@@ -5,7 +5,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 * [`$data`](\$data-(v5-proposal\)) - allow schemas to use values from the data, specified using Relative JSON Pointers
 * [Multilingual meta-data](multilingual-meta-data-(v5-proposal\)) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
 * [`enumNames`](enumNames-(v5-proposal\)) - allow annotations for enum values
-* Document ["ban additional properties"](ban-additional-properties-mode-(v5-proposal\)) mode - an optional (and *non-default*) extra check for undocumented properties
+* Document ["ban unknown properties"](ban-unknown-properties-mode-(v5-proposal\)) mode - an optional (and *non-default*) extra check for undocumented properties
 
 #### Validation/structural features
 
