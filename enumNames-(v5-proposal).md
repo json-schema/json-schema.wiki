@@ -36,3 +36,7 @@ The names should be matched up to the enum options according to their positions 
 ### Concerns
 
 It seems a bit clunky to have this as a separate keyword, but it is important to not complicate the syntax for `enum`.
+
+##### Other keywords
+
+Are there any other keywords that need something like this?  If we're doing it for `enum`, should we think about a human-readable description for `pattern`?
