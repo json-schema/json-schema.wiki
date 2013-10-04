@@ -65,7 +65,7 @@ The order in which items are scanned should have no effect on later processing. 
 
 ### Concerns
 
-This is presumably in the hyper-schema part of the spec - it's not a validation concern, and is mostly about whether the
+This is presumably in the hyper-schema part of the spec - it's not a validation concern, and is mostly about whether the item order is expected to matter to another party processing the data.
 
 This would have no effect on value comparison (for things like "enum").
 
