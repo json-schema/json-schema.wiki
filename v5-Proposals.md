@@ -28,5 +28,5 @@ Any new keywords would be totally non-compulsory, in exactly the same way as `fo
 
 * [`formatMinimum`/`formatMaximum`](formatMinimum-(v5-proposal\)) - allow format-specific min/max.
 * Re-introduction of some v3 `format` values: `"date"`, `"time"`, `"utc-millisec"` and `"regex"`
-* Additional `format` values: `"json-pointer"`
+* Additional `format` values: `"json-pointer"`, `"relative-json-pointer"`, `"uri-template"`
 * [`unordered`](unordered-(v5-proposal\)) - declare that ordering of array items is irrelevant
