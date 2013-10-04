@@ -142,7 +142,7 @@ It must be made abundantly clear that this should *not* be the default mode for 
 
 ##### Implementation
 
-Actually relatively straight-forward.  One validator ([tv4](https://github.com/geraintluff/tv4)) has already implemented this feature.
+Can be relatively straight-forward.  One validator ([tv4](https://github.com/geraintluff/tv4)) has already implemented this feature.
 
 ##### Flexibility
 
