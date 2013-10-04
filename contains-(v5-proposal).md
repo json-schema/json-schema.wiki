@@ -80,9 +80,17 @@ Invalid:
 
 ### Concerns
 
-##### Complexity
+##### Implementation
 
-Validation of the array form is actually slightly complicated to implement.  For example:
+The plain-schema case is simple.
+
+The array case is equivalent to Hall's Marriage Theorem.  There are [relatively efficient](http://www.mcs.csueastbay.edu/~simon/handouts/4245/hall.html) solutions for the general problem - but, I suspect a brute-force search will be surprisingly effective and efficient (due to the relatively small number of entries in `contains`).
+
+It may or may not be worth warning schema authors about stuffing hundreds of entries into `contains`, because a naive implementation could easily end up having O(n<sup>3</sup>*m) complexity.
+
+##### Complexity of understanding (for humans)
+
+Behaviour for the array for may be slightly complicated.  For example:
 
 ```json
 {
@@ -95,6 +103,6 @@ Validation of the array form is actually slightly complicated to implement.  For
 }
 ```
 
-In this case, `["A", "B", "C"]` is valid - but figuring this out programmatically could be complicated.  
+In this case, `["A", "B", "C"]` is valid.
 
-Here, the first `contains` entry could match either of the first two array items, and the second entry could match any of the three.  It's only when we get to the third entry that we figure out that there is only one option (`"A"`) - and therefore, the first entry must match `"B"`, and therefore the second entry must match `"C"`.
+However, this is not due to the syntax - it's simply a complex constraint.
