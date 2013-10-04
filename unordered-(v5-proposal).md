@@ -4,15 +4,15 @@
 
 ### Purpose
 
-There are many situations (e.g. lists of tags) where the order of the entries does not matter - and in fact, should not be relied upon.  This keyword would supply meta-data to tools (similar to `title` or `description`), informing them that the array should be considered `unordered`.
+There are many situations (e.g. lists of tags) where the order of the entries does not matter - and in fact, should not be relied upon.
 
-This would be a non-validatable keyword.
+This would be a non-validatable keyword - it would supply meta-data to tools (similar to `title` or `description`), informing them that any tool processing this data format array can be expected to ignore the ordering of the items.
 
 To create something like a "set", `unordered` could be combined with `uniqueItems`.
 
 ### Values
 
-The value of `unordered` would be a boolean, defaulting to `false` if not specified.
+The value of `unordered` would be a boolean.  It has no default value if unspecified - in the such cases, tools should probably assume that ordering matters (to be on the safe side).
 
 ### Example
 
@@ -23,6 +23,7 @@ The value of `unordered` would be a boolean, defaulting to `false` if not specif
         "tags": {
             "type": "array",
             "unordered": true,
+            "uniqueItems": true,
             "items": {"$ref": "#/definitions/tag"}
         }
     },
@@ -43,6 +44,8 @@ The value of `unordered` would be a boolean, defaulting to `false` if not specif
 
 ### Concerns
 
-This is presumably in the hyper-schema part of the spec.
+This is presumably in the hyper-schema part of the spec - it's not a validation concern, and is mostly about whether the
 
 This would have no effect on value comparison (for things like "enum").
+
+Multiple schemas can specify multiple values - if one schema declares that ordering doesn't matter, and another declares that it does, then tools should probably assume that ordering does matter (to be on the safe side).
