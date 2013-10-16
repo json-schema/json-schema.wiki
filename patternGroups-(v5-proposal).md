@@ -10,8 +10,6 @@ which would **replace** the existing keyword:
 
 ### Purpose
 
-This modification would allow specification of more aspects of regex-limited properties.
-
 Currently, schemas can specify a minimum/maximum number of object properties, but they cannot place such constraints on particular groups of properties.
 
 This proposal basically allows us to specify the number of properties that must match a particular pattern.
