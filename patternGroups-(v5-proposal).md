@@ -1,10 +1,10 @@
 ### Proposed keywords
 
-This proposal would introduce the new property:
+This proposal would introduce the new keyword:
 
 * `patternGroups`
 
-which would **replace** the property:
+which would **replace** the existing keyword:
 
 * `patternProperties`
 
