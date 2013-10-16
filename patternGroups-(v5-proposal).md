@@ -56,7 +56,7 @@ This schema expresses the constraint that instance objects must have at least on
 
 Additionally, the alphabetic keys must hold strings, and the numeric keys must hold integers.
 
-Valid: `{"abc": "foo", "123": 456}`
+Valid: `{"abc": "foo", "123": 456}` 
 Invalid: `{"abc": "foo", "def": "bar"}`
 
 ### Concerns
