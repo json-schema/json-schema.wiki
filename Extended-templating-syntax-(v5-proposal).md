@@ -2,7 +2,7 @@
 
 Uses existing keyword - proposes extension of [`href`](href) in [LDOs](Link-description-object).
 
-Should this syntax also be allowed inside `"$ref"` to allow templating of references?
+*(Should this syntax also be allowed inside `"$ref"` to allow templating of references?)*
 
 ### Purpose
 
@@ -71,6 +71,23 @@ We are faced with a choice, then - to make the new syntax equally complex, or to
 
 ##### Usage inside `$ref`
 
+Allowing templating inside `$ref` would force all validators to implement link-parsing - currently, validators can ignore all hyper-schema aspects, which is convenient.
+
 Use inside `$ref` would limit static analysis for schemas.  However, (like `$data`) allowing this keyword in `$ref` would open up quite a lot of expressive power.
 
 Use inside `$ref` would also ruin our ability to describe `$ref` relationships in the meta-schema.  Currently, the `$ref` behaviour is characterised by a `full` link, but allowing templating would undermine that.
+
+##### Current behaviour, and `rel="describedby"`
+
+The behaviour of templating `$ref` can currently be mirrored by adding a `rel="describedby"` link:
+
+```json
+{
+    "links": [{
+        "rel": "describedby",
+        "href": "/schemas/{type}"
+    }]
+}
+```
+
+The only difference is that validators are not obliged to take any notice of links.  "Hyper-validators" would, but it is not guaranteed.
