@@ -4,7 +4,7 @@ This proposal would introduce the new property:
 
 * `patternGroups`
 
-and would **remove** the property:
+which would **replace** the property:
 
 * `patternProperties`
 
