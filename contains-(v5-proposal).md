@@ -53,7 +53,7 @@ If the value of `contains` is an array, then validation would only succeed if it
 }
 ```
 
-Valid: `["foo"]`, `[5, null, "foo"]`
+Valid: `["foo"]`, `[5, null, "foo"]`  
 Invalid: `[]`, `[5, null]`
 
 #### Array of schemas
