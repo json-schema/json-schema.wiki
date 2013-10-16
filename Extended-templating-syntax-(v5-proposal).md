@@ -90,4 +90,4 @@ The behaviour of templating `$ref` can currently be mirrored by adding a `rel="d
 }
 ```
 
-The only difference is that validators are not obliged to take any notice of links.  "Hyper-validators" would, but it is not guaranteed.
+The only difference is that validators are not obliged to take any notice of links.  "Hyper-validators" should, but it is not expected that plain validators would.
