@@ -35,6 +35,23 @@ The names should be matched up to the enum options according to their positions 
 
 ### Concerns
 
+##### Already covered by `oneOf`
+
+You can express this (and more) using `oneOf`:
+
+```json
+{
+    "oneOf": [
+        {"enum": ["value1"], "title": "Value #1"},
+        {"enum": ["value2"], "title": "Value #2"}
+    ]
+}
+```
+
+It's actually not that much more verbose than `enumNames`, plus it would group the title/description/value in the same place.
+
+##### Clunkiness
+
 It seems a bit clunky to have this as a separate keyword, but it is important to not complicate the syntax for `enum`.
 
 ##### Other keywords
