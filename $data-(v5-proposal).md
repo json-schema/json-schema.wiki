@@ -81,9 +81,7 @@ It's also tempting to allow its use for *all* schema keywords - however, not onl
 
 It should be noted that while `{"enum": {"$data":...}}` would extract a list of possible values from the data, `{"enum": [{"$data":...}]}` *would not* - it would in fact specify that there is only one valid value: `{"$data":...}`.
 
-Similar concerns would exist with an extra keyword like `constant` - what if you *want* the constant value to be a literal `{"$data":...}`?
-
-Do we need a way to wrap our data in a single-item array, for use in `enum`?  It would be a bit of a hack, but it would enable us to specify that two properties had to be equal.
+Similar concerns would exist with an extra keyword like `constant` - what if you *want* the constant value to be a literal `{"$data":...}`?  However, perhaps `constant` could be given this data-templating ability, and if you want a literal `{"$data":...}`, then you can still use `enum`.
 
 ##### Describing using the meta-schema
 
