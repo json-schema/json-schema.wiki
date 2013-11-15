@@ -13,7 +13,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 * [`switch`](switch-(v5-proposal\)) - allow conditional schemas ("when X, then Y") in a sequence of fallbacks
 * [`patternGroups`](patternGroups-(v5-proposal\)) - replacement for `patternProperties`, but with min/max constraints
 * [`contains`](contains-(v5-proposal\)) - array must contain at least one item matching this schema
-* [`constant`] - constant values, tidier than single-value enum
+* [`constant`](constant-(v5-proposal\)) - constant values, tidier than single-value enum
 
 #### Hyper-schema features
 
