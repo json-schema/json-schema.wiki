@@ -2,32 +2,32 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 
 #### General features
 
-* [`$data`](\$data-(v5-proposal\)) - allow schemas to use values from the data, specified using Relative JSON Pointers
-* [Multilingual meta-data](multilingual-meta-data-(v5-proposal\)) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
-* [`enumNames`](enumNames-(v5-proposal\)) - allow annotations for enum values
-* Document ["ban unknown properties"](ban-unknown-properties-mode-(v5-proposal\)) mode - an optional (and *non-default*) extra check for undocumented properties
+* [`$data`](\$data-\(v5-proposal\)) - allow schemas to use values from the data, specified using Relative JSON Pointers
+* [Multilingual meta-data](multilingual-meta-data-\(v5-proposal\)) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
+* [`enumNames`](enumNames-\(v5-proposal\)) - allow annotations for enum values
+* Document ["ban unknown properties"](ban-unknown-properties-mode-\(v5-proposal\)) mode - an optional (and *non-default*) extra check for undocumented properties
 
 #### Validation/structural features
 
 * Allow alternative string values for `type` (reverting to v3 behaviour)
-* [`switch`](switch-(v5-proposal\)) - allow conditional schemas ("when X, then Y") in a sequence of fallbacks
-* [`patternGroups`](patternGroups-(v5-proposal\)) - replacement for `patternProperties`, but with min/max constraints
-* [`contains`](contains-(v5-proposal\)) - array must contain at least one item matching this schema
-* [`constant`](constant-(v5-proposal\)) - constant values, tidier than single-value enum
+* [`switch`](switch-\(v5-proposal\)) - allow conditional schemas ("when X, then Y") in a sequence of fallbacks
+* [`patternGroups`](patternGroups-\(v5-proposal\)) - replacement for `patternProperties`, but with min/max constraints
+* [`contains`](contains-\(v5-proposal\)) - array must contain at least one item matching this schema
+* [`constant`](constant-\(v5-proposal\)) - constant values, tidier than single-value enum
 
 #### Hyper-schema features
 
-* [Extended templating syntax](Extended-templating-syntax-(v5-proposal\)) - allow templating using data outside the immediate properties, and more
-* [Templating for `rel` and maybe others](More-templating-(v5-proposal\)) - allow extraction of more than just target URIs for links
-* [`propertyLinks`](propertyLinks-(v5-proposal\)) - allow description of parent-child *relationship*, not just child format (possibly including link relation?)
-* [`baseUri`](baseUri-(v5-proposal\)) - provide a base URI for resolving links in data, without implying anything else.
-* [`linkSource`](linkSource-(v5-proposal\)) - allow a link definition to specify a subject instance other than the data being described
+* [Extended templating syntax](Extended-templating-syntax-\(v5-proposal\)) - allow templating using data outside the immediate properties, and more
+* [Templating for `rel` and maybe others](More-templating-\(v5-proposal\)) - allow extraction of more than just target URIs for links
+* [`propertyLinks`](propertyLinks-\(v5-proposal\)) - allow description of parent-child *relationship*, not just child format (possibly including link relation?)
+* [`baseUri`](baseUri-\(v5-proposal\)) - provide a base URI for resolving links in data, without implying anything else.
+* [`linkSource`](linkSource-\(v5-proposal\)) - allow a link definition to specify a subject instance other than the data being described
 
 #### Semantic: `format`-related (optional)
 
 Any new keywords would be totally non-compulsory, in exactly the same way as `format`.
 
-* [`formatMinimum`/`formatMaximum`](formatMinimum-(v5-proposal\)) - allow format-specific min/max.
+* [`formatMinimum`/`formatMaximum`](formatMinimum-\(v5-proposal\)) - allow format-specific min/max.
 * Re-introduction of some v3 `format` values: `"date"`, `"time"`, `"utc-millisec"` and `"regex"`
 * Additional `format` values: `"json-pointer"`, `"relative-json-pointer"`, `"uri-template"`
-* [`unordered`](unordered-(v5-proposal\)) - declare that ordering of array items is irrelevant
+* [`unordered`](unordered-\(v5-proposal\)) - declare that ordering of array items is irrelevant
