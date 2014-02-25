@@ -5,7 +5,7 @@ This proposal modifies the existing properties:
 * `title`
 * `description`
 
-This proposal would also apply to the proposed [`enumNames`](enumNames-(v5-proposal\)) keyword, if that makes it in.
+This proposal would also apply to the proposed [`enumNames`](enumNames-\(v5-proposal\)) keyword, if that makes it in.
 
 ### Purpose
 
