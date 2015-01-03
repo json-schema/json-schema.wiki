@@ -17,6 +17,16 @@ For instance, say you want title and description to be based on the users locale
 }
 ```
 
+You can only specify one language per title ...
+
+### Values
+
+The value of `translations` would be an object. The values would be a JSON schema meta keyword and would themselves be objects,
+where each property MUST be in accordance with [RFC 3066](http://www.ietf.org/rfc/rfc3066.txt)
+
+
+### Example
+
 When translating title and description, you can easily write an object where the meta keywords are RFC3066 conformal:
 ```json
 {
@@ -39,16 +49,6 @@ When translating title and description, you can easily write an object where the
 }
 ```
 
-
-### Values
-
-The value of `translations` would be an object. The values would be a JSON schema meta keyword and would themselves be objects,
-where each property MUST be in accordance with [RFC 3066](http://www.ietf.org/rfc/rfc3066.txt)
-
-
-### Example
-
-See the "Motivating example" above.
 
 
 ### Concerns
