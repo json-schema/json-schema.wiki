@@ -31,3 +31,6 @@ Any new keywords would be totally non-compulsory, in exactly the same way as `fo
 * Re-introduction of some v3 `format` values: `"date"`, `"time"`, `"utc-millisec"` and `"regex"`
 * Additional `format` values: `"json-pointer"`, `"relative-json-pointer"`, `"uri-template"`
 * [`unordered`](unordered-\(v5-proposal\)) - declare that ordering of array items is irrelevant
+
+#### Meta keywords related
+* [`translations`](\translations-\(v5-proposal\)) - allow i18n for title and description
