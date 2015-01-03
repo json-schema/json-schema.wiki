@@ -24,7 +24,7 @@ When translating title and description, you can easily write an object where the
     "description": "A postal code.",
 	"translations": { 
 	    "title": { 
-	        "en-GB": "postal code",
+	        "en-GB": "postcode",
 			"en-US": "zip code",
 		    "de": "Postleitzahl",
 		    "fr": "code postal"
