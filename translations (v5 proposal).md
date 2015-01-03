@@ -22,7 +22,7 @@ You can only specify one language per title ...
 ### Values
 
 The value of `translations` would be an object. The values would be a JSON schema meta keyword and would themselves be objects,
-where each property MUST be in accordance with [RFC 3066](http://www.ietf.org/rfc/rfc3066.txt)
+where each property key MUST be in accordance with [RFC 3066](http://www.ietf.org/rfc/rfc3066.txt)
 
 
 ### Example
