@@ -1,3 +1,5 @@
+please note : this is an alternate proposal to the problem described in [multilingual-meta-data-(v5-proposal)](https://github.com/json-schema/json-schema/wiki/multilingual-meta-data-(v5-proposal)) already
+
 ### Proposed keywords
 
 * `translations`
