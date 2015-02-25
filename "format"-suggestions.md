@@ -23,3 +23,7 @@ It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section
 ### `regex`
 
 It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.
+
+### `csv`
+
+It is very commonly used and is well known
