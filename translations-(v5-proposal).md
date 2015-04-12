@@ -42,13 +42,13 @@ When translating title and description, you can easily write an object where the
 		    "de": "Postleitzahl",
 		    "fr": "code postal"
 		},
-		description: {
+		"description": {
 			"en-GB": "A Royal Mail postcode.",
 			"en-US": "An USPS ZIP code.",
-		    ...
+		    //  ...
 		}
 	}
-    ...
+    //  ...
 }
 ```
 
