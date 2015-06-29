@@ -33,3 +33,11 @@ It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section
 ### `int64`, `int32`, `int16`, `int8`
 
 The first three are defined by Swagger, more readable than specifying e.g. "minimum":-9223372036854775808, "maximum":9223372036854775807.
+
+### `double`, `float`
+
+Also used by Swagger: IEEE 754 binary64 resp. binary32 floating-point number
+
+### `base64url`
+
+Base64url-endoced value, see http://tools.ietf.org/html/rfc4648#section-5
