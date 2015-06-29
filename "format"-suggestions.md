@@ -50,6 +50,8 @@ Defined by Swagger: IEEE 754 binary64 floating-point number
 
 IEEE 754 binary32 floating-point number
 
+Swagger uses `float`
+
 ### `base64url`
 
 Base64url-endoced value, see http://tools.ietf.org/html/rfc4648#section-5
