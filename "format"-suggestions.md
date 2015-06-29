@@ -42,9 +42,13 @@ The first three are defined by Swagger, more readable than specifying e.g. `"min
 
 Defined by Swagger, unsigned 8-bit integer, i.e. `"minimum":0, "maximum":255`.
 
-### `double`, `float`
+### `double`
 
-Defined by Swagger: IEEE 754 binary64 resp. binary32 floating-point number
+Defined by Swagger: IEEE 754 binary64 floating-point number
+
+### `single`
+
+IEEE 754 binary32 floating-point number
 
 ### `base64url`
 
