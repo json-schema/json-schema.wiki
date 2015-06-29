@@ -34,10 +34,18 @@ It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section
 
 The first three are defined by Swagger, more readable than specifying e.g. `"minimum":-9223372036854775808, "maximum":9223372036854775807`.
 
+### `byte`
+
+Defined by Swagger, unsigned 8-bit integer, i.e. `"minimum":0, "maximum":255`.
+
 ### `double`, `float`
 
-Also used by Swagger: IEEE 754 binary64 resp. binary32 floating-point number
+Defined by Swagger: IEEE 754 binary64 resp. binary32 floating-point number
 
 ### `base64url`
 
 Base64url-endoced value, see http://tools.ietf.org/html/rfc4648#section-5
+
+### `duration`
+
+Same format as XSD dayTimeDuration, see http://www.w3.org/TR/xmlschema11-2/#dayTimeDuration
