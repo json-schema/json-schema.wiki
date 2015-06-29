@@ -6,11 +6,13 @@ These values may or may not make it into the specification - in fact, they may e
 
 Suggested [here](https://github.com/json-schema/json-schema/issues/101).
 
-Referenced spec: [RFC 4122](https://www.ietf.org/rfc/rfc4122.txt), section 3, ABNF rule UUID
+Referenced spec: [RFC 4122](https://www.ietf.org/rfc/rfc4122.txt), section 3, ABNF rule `UUID`
 
 ### `date`
 
-It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.  I believe this is also defined in ISO 8601, the same as `date-time`
+It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful. 
+
+See http://tools.ietf.org/html/rfc3339#section-5.6, ABNF rule `full-date`
 
 ### `time`
 
