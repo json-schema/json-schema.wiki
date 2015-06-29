@@ -16,6 +16,8 @@ It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section
 
 It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.
 
+Extend it to allow fractional seconds, see http://tools.ietf.org/html/rfc3339#section-5.6, ABNF rule `partial-time`
+
 ### `utc-millisec`
 
 It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.
