@@ -27,3 +27,9 @@ It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section
 ### `csv`
 
 It is very commonly used and is well known
+
+It was in [draft v3](http://tools.ietf.org/html/draft-zyp-json-schema-03#section-5.23), and it's useful.
+
+### `int64`, `int32`, `int16`, `int8`
+
+The first three are defined by Swagger, more readable than specifying e.g. "minimum":-9223372036854775808, "maximum":9223372036854775807.
