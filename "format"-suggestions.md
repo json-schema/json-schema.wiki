@@ -6,7 +6,7 @@ These values may or may not make it into the specification - in fact, they may e
 
 Suggested [here](https://github.com/json-schema/json-schema/issues/101).
 
-Referenced spec: [RFC 4122](https://github.com/json-schema/json-schema/issues/tools.ietf.org/html/rfc4122)
+Referenced spec: [RFC 4122](https://www.ietf.org/rfc/rfc4122.txt), section 3, ABNF rule UUID
 
 ### `date`
 
