@@ -92,7 +92,7 @@ After:
 {
     "not": {
         "anyOf": [
-            { "type" [ "string", "boolean" ] },
+            { "type": [ "string", "boolean" ] },
             { "schema1": "here" },
             { "schema2": "here" }
         ]
