@@ -38,4 +38,4 @@ When the value of the keyword is an object, the most appropriate language tag sh
 
 Schemas with many languages could end up quite bulky.
 
-In fact, the `Accept-Languge` option is in many ways more elegant, as the majority of the time only one language will be used by the client (and the other localisations will simply be noise).  However, this option is not available in all situations. One might also avoid the extra bulk by using JSON references (and thereby also enable localisation files to contain all translatable text).
+In fact, the `Accept-Langage` option is in many ways more elegant, as the majority of the time only one language will be used by the client (and the other localisations will simply be noise).  However, this option is not available in all situations. One might also avoid the extra bulk by using JSON references (and thereby also enable localisation files to contain all translatable text).
