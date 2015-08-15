@@ -77,7 +77,7 @@ It just makes no sense at all. First, because you will not be able to use this i
 {
     "description": "DON'T DO THAT",
     "id": "a/schema.json",
-    "schema" {
+    "schema": {
         "description": "you want to go here"
     }
 }
