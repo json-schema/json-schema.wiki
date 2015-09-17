@@ -40,7 +40,7 @@ The first three are defined by [Swagger](http://swagger.io/specification/#dataTy
 
 ### `byte`
 
-Defined by [Swagger](http://swagger.io/specification/#dataTypeFormat), unsigned 8-bit integer, i.e. `"minimum":0, "maximum":255`.
+Defined by [Swagger](http://swagger.io/specification/#dataTypeFormat), string with base64-encoded content.
 
 ### `double`
 
