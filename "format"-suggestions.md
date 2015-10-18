@@ -56,6 +56,8 @@ IEEE 754 binary32 floating-point number
 
 Base64url-endoced value, see http://tools.ietf.org/html/rfc4648#section-5
 
+-> Whoever wrote this note: Does this makes sense? Isn't this what `media` (is defined for)[http://json-schema.org/latest/json-schema-hypermedia.html#anchor10] ?
+
 ### `duration`
 
 Same format as [XML Schema's dayTimeDuration](http://www.w3.org/TR/xmlschema11-2/#dayTimeDuration)
