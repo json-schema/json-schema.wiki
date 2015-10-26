@@ -29,7 +29,7 @@ When the value of the keyword is an object, the most appropriate language tag sh
 {
     "title": {
         "en": "Example schema",
-        "de": ...
+        "de": "..."
     }
 }
 ```
@@ -47,15 +47,15 @@ An alternative approach to the above would be to reserve `localeKey` as a proper
     "localization-strings": {
         "en": {
             "example": {
-                "title": "Example schema"
+                "title": "Example schema",
                 "description": "Example schema description"
             }
-        }
+        },
         "de": {
             "example": {}
         }
-    }
-    "type: "object"
+    },
+    "type": "object",
     "localeKey": "example"
 }
 ```
@@ -67,12 +67,12 @@ The advantage to this approach would be that, as typically occurs with locale fi
     "localization-strings": {
         "en": {
             "$ref": "locale_en-US.json"
-        }
+        },
         "de": {
             "$ref": "locale_de.json"
         }
-    }
-    "type: "object"
+    },
+    "type": "object",
     "localeKey": "example"
 }
 ```
@@ -81,8 +81,8 @@ or yet simpler:
 
 ```json
 {
-    "localization-strings": {"$ref": "locales.json"}
-    "type: "object"
+    "localization-strings": {"$ref": "locales.json"},
+    "type": "object",
     "localeKey": "example"
 }
 ```
