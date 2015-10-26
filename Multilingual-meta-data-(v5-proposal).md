@@ -39,3 +39,50 @@ When the value of the keyword is an object, the most appropriate language tag sh
 Schemas with many languages could end up quite bulky.
 
 In fact, the `Accept-Language` option is in many ways more elegant, as the majority of the time only one language will be used by the client (and the other localisations will simply be noise).  However, this option is not available in all situations. One might also avoid the extra bulk by using JSON references (and thereby also enable localisation files to contain all translatable text).
+
+An alternative approach to the above would be to reserve `localeKey` as a property for any schema object or sub-object and `localization-strings` as a top-level property:
+
+```json
+{
+    "localization-strings": {
+        "en": {
+            "example": {
+                "title": "Example schema"
+                "description": "Example schema description"
+            }
+        }
+        "de": {
+            "example": {}
+        }
+    }
+    "type: "object"
+    "localeKey": "example"
+}
+```
+
+The advantage to this approach would be that, as typically occurs with locale files (for reasons of convenience in independent editing by different translators), all language strings could be stored together. Thus, if leveraging JSON references, it would be a simple matter of:
+
+```json
+{
+    "localization-strings": {
+        "en": {
+            "$ref": "locale_en-US.json"
+        }
+        "de": {
+            "$ref": "locale_de.json"
+        }
+    }
+    "type: "object"
+    "localeKey": "example"
+}
+```
+
+or yet simpler:
+
+```json
+{
+    "localization-strings": {"$ref": "locales.json"}
+    "type: "object"
+    "localeKey": "example"
+}
+```
