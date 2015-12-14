@@ -6,6 +6,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 * [Multilingual meta-data](multilingual-meta-data-\(v5-proposal\)) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
 * [`enumNames`](enumNames-\(v5-proposal\)) - allow annotations for enum values
 * Document ["ban unknown properties"](ban-unknown-properties-mode-\(v5-proposal\)) mode - an optional (and *non-default*) extra check for undocumented properties
+* Custom error messages with [`errors`](https://github.com/json-schema/json-schema/wiki/Custom-error-messages-(v5-proposal)) keyword.
 
 #### Validation/structural features
 
