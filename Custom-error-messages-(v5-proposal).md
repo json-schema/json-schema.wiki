@@ -22,7 +22,7 @@ Add keyword `errors` that would contain error messages, potentially templated, t
 }
 ```
 
-Maybe they can be merged using absolute or relative JSON pointers:
+They can be merged using absolute or relative JSON pointers:
 
 ```
 {
