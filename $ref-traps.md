@@ -31,18 +31,7 @@ and when you resolve that reference, you have _yet another_ JSON reference:
 In this case, you MUST also resolve that reference, and so on, until you fetch content which is not a JSON Reference.
 
 ## JSON References can loop
-
-The most simple JSON Schema with a <tt>$ref</tt> loop:
-
-```json
-{
-    "$ref": "#"
-}
-```
-
-(<tt>#</tt> refers to the schema itself -- FIXME: make page)
-
-Of course, this is a "single" ref loop, so here is a more involved example (and this is still only a "local only" example):
+Consider this example:
 
 ```json
 {
@@ -52,7 +41,7 @@ Of course, this is a "single" ref loop, so here is a more involved example (and 
 }
 ```
 
-This situation should of course be detected and acted upon appropriately!
+Clearly, an infinite loop may arise. Implementations must detect loops in a chain of references being resolved and raise an exception.
 
 ## A JSON Reference can resolve to anything
 
