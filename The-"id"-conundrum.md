@@ -173,4 +173,4 @@ Here are the suggested rules for fixing this mess:
 
 * In subschemas, `id` MUST be a fragment only URI. The fragment MUST NOT be empty, and MUST NOT start with a solidus (`/`) _[this is to avoid conflicts with JSON Pointer]_.
 * The same `id` MUST NOT be used twice in a same schema.
-* Implementations SHOULD ignore the value of `id` if the rules above are not met.
+* Implementations MUST raise an exception if the rules above are not met.
