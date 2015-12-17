@@ -43,6 +43,18 @@ Consider this example:
 
 Clearly, an infinite loop may arise. Implementations must detect loops in a chain of references being resolved and raise an exception.
 
+## References *through* other references
+Consider this example:
+
+```json
+{
+    "a": { "milk": "cow", "eggs": "bird" },
+    "b": { "$ref": "#/a" },
+    "c": { "$ref": "#/b/milk" }
+}
+```
+(todo: is this situation resolvable in all cases?? Someone provide an algorithm.)
+
 ## A JSON Reference can resolve to anything
 
 A JSON reference is only a URI, and if you happen to be able to dereference that URI, the content type is undefined.
