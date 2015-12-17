@@ -35,7 +35,6 @@ Consider this example:
 
 ```json
 {
-    "$ref": "#/a",
     "a": { "$ref": "#/b" },
     "b": { "$ref": "#/a" }
 }
