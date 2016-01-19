@@ -51,7 +51,7 @@ The order in which items are scanned should have no effect on later processing. 
 {
     "type": "array",
     "unordered": true,
-    "items": {"$ref": "#/definitions/ean13"}
+    "items": {"$ref": "#/definitions/ean13"},
     "definitions": {
         "ean13": {
             "type": "string",
