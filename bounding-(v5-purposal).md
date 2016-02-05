@@ -17,6 +17,15 @@ key (bounding) properties have been matched inside it.
 
 The `bounding` is an option boolean flag with default false value.
 
+### Concerns
+
+This keyword introduces a completely new concept in the design principles of JSON-schema. Currently the keywords are either fully independent of each other or only dependent on the keywords on the same level of the schema (minimum/exclusiveMinimum, items/additionalItems, etc.). If `bounding` is introduced into the standard the keywords anyOf/oneOf will behave differently depending on the `bounding` keyword on any level inside the contained schemas. Not only it is difficult to implement, it introduces potential ambiguity and contradictions: what if this keyword is encountered more than once? what if it binds more than one schema? or if it is in refs inside refs? Does it mean they have to be all resolved?
+
+The suggestion is to consider alternative solutions to this problem. Maybe just to improve error reporting? It seems like this is an issue of a particular validator rather than JSON-schema standard.
+
+For example if you use [Ajv](https://github.com/epoberezkin/ajv), you will get these errors (reduced to messages only): "data.record should have required property 'age', data.record.type should be equal to one of values, data.record should have required property 'pages', data.record should match exactly one schema in oneOf" (which is slightly better than the example below). But if you rewrite the schema using `switch` keyword as in [the example in tonic](https://tonicdev.com/esp/bounding-alternative) the error message is simply: "data.record should have required property 'age'" that is exactly what bounding is trying to achieve.
+
+
 ### Validation
 
 For object that have properties with `bounding` set as true data record first of all is checking against this properties ignoring all other and if it matches no other objects with the same level is used for validation and validation continues bounded by this object.
