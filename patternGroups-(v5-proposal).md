@@ -67,7 +67,7 @@ It would replace an existing property, which complicates the move from v4 to v5.
 
 ##### Different design approach from properties/required.
 
-Maybe instead of patternGroups it is better not to touch patternProperties and introduce `patternRequired`? Its value could be:
+Maybe instead of `patternGroups` it is better not to touch `patternProperties` and introduce `patternRequired`? Its value could be:
 
 - array of patterns (simple form simply requiring at least one property matching the pattern)
 - map of patterns where each pattern would map to an object with minimum/maximum property
