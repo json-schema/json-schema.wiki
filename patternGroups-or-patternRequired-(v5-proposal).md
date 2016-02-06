@@ -84,6 +84,22 @@ If the instance is an object and `patternRequired` is an object then the number 
 }
 ```
 
+or
+
+```json
+{
+    "type": "object",
+    "patternProperties": {
+        "^[a-z]+$": {"type": "string"},
+        "^[0-9]+$": {"type": "integer"}
+    },
+    "patternRequired": {
+        "^[a-z]+$": { "minimum": 1 },
+        "^[0-9]+$": { "minimum": 1 }
+    }
+}
+```
+
 Both these schemas expresses the constraint that instance objects must have at least one alphabetic key, and at least one numeric-key.  (This constraint is currently not possible to express).
 
 Additionally, the alphabetic keys must hold strings, and the numeric keys must hold integers.
@@ -91,7 +107,7 @@ Additionally, the alphabetic keys must hold strings, and the numeric keys must h
 Valid: `{"abc": "foo", "123": 456}` 
 Invalid: `{"abc": "foo", "def": "bar"}`
 
-`patternRequired` syntax is simpler and consistent with `properties`/`required`
+The first syntax of `patternRequired` is the simplest and consistent with `properties`/`required`. The second option allows to require more than one property and also to limit the maximum number of properties.
 
 
 ### Concerns for `patternGroups`
