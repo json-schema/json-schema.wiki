@@ -4,7 +4,7 @@ This proposal would introduce one of new keywords:
 
 * `patternGroups` or `patternRequired`
 
-`patternGroups` would **replace**, `patternRequired` would complement the existing keyword:
+`patternGroups` would **replace**, `patternRequired` would **complement** the existing keyword:
 
 * `patternProperties`
 
