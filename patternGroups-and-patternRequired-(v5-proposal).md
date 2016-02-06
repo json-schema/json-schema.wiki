@@ -2,7 +2,7 @@
 
 This proposal would introduce two new keywords:
 
-* `patternGroups` or `patternRequired`
+* `patternGroups` and `patternRequired`
 
 these keywords would **complement** the existing keyword:
 
