@@ -79,7 +79,7 @@ If the instance is an object and `patternRequired` is an object then the number 
     "patternProperties": {
         "^[a-z]+$": {"type": "string"},
         "^[0-9]+$": {"type": "integer"}
-    }
+    },
     "patternRequired": ["^[a-z]+$", "^[0-9]+$"]
 }
 ```
