@@ -84,7 +84,7 @@ If the instance is an object and `patternRequired` is an object then the number 
 }
 ```
 
-These schema expresses the constraint that instance objects must have at least one alphabetic key, and at least one numeric-key.  (This constraint is currently not possible to express).
+Both these schemas expresses the constraint that instance objects must have at least one alphabetic key, and at least one numeric-key.  (This constraint is currently not possible to express).
 
 Additionally, the alphabetic keys must hold strings, and the numeric keys must hold integers.
 
