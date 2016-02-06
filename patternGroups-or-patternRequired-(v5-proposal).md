@@ -1,10 +1,10 @@
 ### Proposed keywords
 
-This proposal would introduce the new keyword:
+This proposal would introduce one of new keywords:
 
-* `patternGroups`
+* `patternGroups` or `patternRequired`
 
-which would **replace** the existing keyword:
+`patternGroups` would **replace**, `patternRequired` would complement the existing keyword:
 
 * `patternProperties`
 
@@ -16,6 +16,8 @@ This proposal basically allows us to specify the number of properties that must 
 
 ### Values
 
+#### `patternGroups`
+
 The value of `patternGroups` would be an object.  The keys of the object would be regular expressions (exactly like the existing `patternProperties` which it would replace).
 
 The values inside `patternGroups` would be objects, containing zero or more of the following properties:
@@ -26,7 +28,17 @@ The values inside `patternGroups` would be objects, containing zero or more of t
 
 `minimum`/`maximum` would be non-negative integers, and `schema` would be a schema.
 
+#### `patternRequired`
+
+The value can be:
+
+* array of patterns (simple form requiring at least one property matching the pattern)
+* map of patterns where each pattern would map to an object with `minimum`/`maximum` properties
+
+
 ### Behaviour
+
+#### `patternGroups`
 
 If the instance is an object, then for every entry in `patternGroups`:
 
@@ -34,7 +46,14 @@ If the instance is an object, then for every entry in `patternGroups`:
 2. if `minimum` or `maximum` are specified in the `patternGroups` entry, then the size of this property set must be between these values (inclusive)
 3. if `schema` is specified in the `patternGroups` entry, then for every property in the property set, the corresponding object member in the instance must follow that schema.
 
-### Example
+#### `patternRequired`
+
+If the instance is an object and `patternRequired` is an array of patterns, the data to be valid should have at least one property matching each pattern (the same property can match multiple patterns).
+
+If the instance is an object and `patternRequired` is an object then the number of properties matching patterns should be within the limits set by corresponding (optional) `minimum`/`maximum` properties.
+
+
+### Example `patternGroups`
 
 ```json
 {
@@ -52,25 +71,36 @@ If the instance is an object, then for every entry in `patternGroups`:
 }
 ```
 
-This schema expresses the constraint that instance objects must have at least one alphabetic key, and at least one numeric-key.  (This constraint is currently not possible to express).
+### Example with `patternRequired`
+
+```json
+{
+    "type": "object",
+    "patternProperties": {
+        "^[a-z]+$": {"type": "string"},
+        "^[0-9]+$": {"type": "integer"}
+    }
+    "patternRequired": ["^[a-z]+$", "^[0-9]+$"]
+}
+```
+
+These schema expresses the constraint that instance objects must have at least one alphabetic key, and at least one numeric-key.  (This constraint is currently not possible to express).
 
 Additionally, the alphabetic keys must hold strings, and the numeric keys must hold integers.
 
 Valid: `{"abc": "foo", "123": 456}` 
 Invalid: `{"abc": "foo", "def": "bar"}`
 
-### Concerns
+`patternRequired` syntax is simpler and consistent with `properties`/`required`
+
+
+### Concerns for `patternGroups`
 
 ##### Backwards-compatability
 
 It would replace an existing property, which complicates the move from v4 to v5.
 
 ##### Different design approach from `properties`/`required`.
-
-Maybe instead of `patternGroups` it is better not to touch `patternProperties` and to introduce `patternRequired` instead? Its value could be:
-
-- array of patterns (simple form simply requiring at least one property matching the pattern)
-- map of patterns where each pattern would map to an object with minimum/maximum property
 
 The advantages of `patternRequired` over `patternGroups` are:
 
