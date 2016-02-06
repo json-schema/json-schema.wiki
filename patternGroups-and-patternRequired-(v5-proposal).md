@@ -20,7 +20,7 @@ This proposal basically allows us to specify the number of properties that must 
 
 #### `patternGroups`
 
-The value of `patternGroups` would be an object.  The keys of the object would be regular expressions (exactly like the existing `patternProperties` which it would replace).
+The value of `patternGroups` would be an object.  The keys of the object would be regular expressions (exactly like the existing `patternProperties`).
 
 The values inside `patternGroups` would be objects, containing zero or more of the following properties:
 
