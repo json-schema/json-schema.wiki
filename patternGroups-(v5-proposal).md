@@ -39,7 +39,7 @@ If the instance is an object, then for every entry in `patternGroups`:
 ```json
 {
     "type": "object",
-    "propertyGroups": {
+    "patternGroups": {
         "^[a-z]+$": {
             "minimum": 1,
             "schema": {"type": "string"}
