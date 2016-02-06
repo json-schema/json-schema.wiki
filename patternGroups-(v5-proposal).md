@@ -75,6 +75,6 @@ Maybe instead of `patternGroups` it is better not to touch `patternProperties` a
 The advantages of that over patternGroups are:
 
 - backward compatible
-- keeps simple syntax of patternProperties
-- provides simple syntax to require that pattern property exists (array of strings)
-- more advanced and verbose syntax for those who needs it to limit the number of properties matching pattern
+- keeps simple syntax of `patternProperties`
+- provides simple syntax to require that pattern property exists (`patternRequired` is array of strings)
+- more advanced and verbose syntax for those who needs to limit the number of properties matching pattern (`patternRequired` is an object)
