@@ -12,5 +12,9 @@ Contributions are welcome.
 * <a href="https://github.com/json-schema/json-schema/wiki/Anatomy-of-a-json-schema">Anatomy of a JSON Schema</a> **(OUT OF DATE: documents draft v3)**
 
 ## Proposals for v5
+If you want to create a wiki page for a v5 feature or amendment it is recommended you:
 
-[This page](https://github.com/json-schema/json-schema/wiki/v5-Proposals) documents potential new features for v5.
+ * Open an issue first with title <Name of proposal> (v5 proposal). Hopefully some will tag it appropriately.
+ * Create a wiki page with the same title, and link the title of the wiki page to the issue.
+
+[This page](https://github.com/json-schema/json-schema/wiki/v5-Proposals) summarizes the potential new features for v5 at current.
