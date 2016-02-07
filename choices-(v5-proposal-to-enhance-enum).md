@@ -22,15 +22,28 @@ An example of a subset of choices for timezones:
 
 ## Backward compatibility
 
-Adding a "choices" (or an equivalent) attribute can be **backward compatible** with the current draft (4):
+Adding a "choices" (or an equivalent) attribute can be **backward compatible** with the current draft (v4):
 if both `enum` and `choices` would be present, `choices` would be used.
 if only `enum` is present implementations can still support it for **backward compatibility**.
 
+Full backward compatible example:
+
+
+```javascript
+{
+  enum: ["UTC", "GMT0", "EAT-3"],
+  choices: [
+    ["UTC", "Coordinated Universal Time"],
+    ["GMT0", "Africa/Abidjan"],
+    ["EAT-3", "Africa/Addis Ababa"],
+  ]
+}
+```
 ## Advantages
 
 Using a list of tuples (opposed as a list of objects) has the advantage of being a very simple, portable, and concise.
 
-It's faster to type and easy to read. Additional attributes can be allowed from the third element onwards if needed.
+It's easier to maintain, faster to type and easier to read. Additional attributes can be allowed from the third element onwards if needed.
 
 Another advantage is that this pattern is very well known in many MVC frameworks and it will result familiar to a lot of developers.
 
