@@ -81,3 +81,7 @@ The point of allowing `then` to be a boolean is to provide a concise expression 
     ]
 }
 ```
+
+### Discussion
+
+ * See [switch (v5 proposal) #205](https://github.com/json-schema/json-schema/issues/205)
