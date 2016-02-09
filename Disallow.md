@@ -32,3 +32,8 @@ the following instances are invalid:
 * <tt>4</tt> (remember: <tt>number</tt> includes <tt>integer</tt>);
 * <tt>"foo"</tt> (emails are not required to have a domain part as per the RFC);
 * <tt>true</tt>.
+
+## Concerns
+
+ * How is this different from the existing `not`?
+ * The syntax `"disallow": [ "boolean", ... ]` is deviant from the existing `{"type": "boolean" }`
