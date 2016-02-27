@@ -12,10 +12,10 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 
 * Allow alternative string values for `type` (reverting to v3 behaviour)
 * [`switch`](switch-\(v5-proposal\)) - allow conditional schemas ("when X, then Y") in a sequence of fallbacks
-* [`patternGroups`](patternGroups-\(v5-proposal\)) - replacement for `patternProperties`, but with min/max constraints
+* [`patternGroups` and `patternRequired`](patternGroups-and-patternRequired-\(v5-proposal\)) - like `patternProperties` but with min/max constraints and `required` with patterns.
 * [`contains`](contains-\(v5-proposal\)) - array must contain at least one item matching this schema
 * [`constant`](constant-\(v5-proposal\)) - constant values, tidier than single-value enum
-* [`bounding`](bounding-\(v5-purposal\)) - prevent AnyOf/OneOf from failing to the "No valid schemas" error. See [Concerns](https://github.com/json-schema/json-schema/wiki/bounding-(v5-purposal)#concerns)
+* [`bounding`](bounding-\(v5-purposal\)) - prevent anyOf/oneOf from failing to the "No valid schemas" error. See [Concerns](https://github.com/json-schema/json-schema/wiki/bounding-(v5-purposal)#concerns)
 
 #### Hyper-schema features
 
