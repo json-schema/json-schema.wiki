@@ -4,6 +4,15 @@ the `enum` attribute for strings is really useful but has a severe limitation: *
 
 I tried workaround solutions but I prefer to stick to `enum` for its **simplicity** and for the fact that UI implementations (like [JSON Editor](https://github.com/jdorn/json-editor)) can very easily generate an HTML *select* with the allowed values.
 
+Unfortunately though, `enum` cannot provide human readable values for decoration and documentation purposes (just like `title` and `description` properties included in the json-schema validation RFC), which makes it difficult to work with a long list of raw values that differ greatly from the corresponding human readable ones, for example, in a list of timezone settings for the entire globe, how can a programmer remember that "SAST-2" means "Africa/Mbabane" and "MST7MDT,M3.2.0,M11.1.0" means "America/Cambridge Bay".
+
+The human readable value can be used for different purposes:
+
+* decoration
+* documentation
+* UI generation
+* validation error message generation
+
 ## Solution proposed
 
 Many popular frameworks like [Django](https://docs.djangoproject.com/en/1.8/ref/models/fields/#choices) (python), [Ruby on Rails](http://guides.rubyonrails.org/form_helpers.html#the-select-and-option-tags) (ruby) and [Symfony](http://symfony.com/doc/current/reference/forms/types/choice.html#choices) (php) support specifying a list of `choices`, which are usually either a list of tuples or a dictionary (associative array), in which one element is the raw value while the other is the corresponding human readable label.
