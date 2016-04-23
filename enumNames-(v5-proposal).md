@@ -57,3 +57,7 @@ It seems a bit clunky to have this as a separate keyword, but it is important to
 ##### Other keywords
 
 Are there any other keywords that need something like this?  If we're doing it for `enum`, should we think about a human-readable description for `pattern`?
+
+##### See also
+
+[choices (v5 proposal to enhance enum)](https://github.com/json-schema/json-schema/wiki/choices-(v5-proposal-to-enhance-enum))
