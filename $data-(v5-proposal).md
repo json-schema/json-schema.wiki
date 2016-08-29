@@ -28,21 +28,21 @@ When used inside LDOs, this allows extraction of many more link attributes/param
 
 ### Values
 
-Wherever it is used, the value of `$data` is a [Relative JSON Pointer](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
+Wherever it is used, the value of `$data` is a [JSON Pointer](https://tools.ietf.org/html/rfc6901) or [Relative JSON Pointer](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
 
 ### Behaviour
 
 If the `$data` keyword is defined in a schema, then *before any further processing of the schema*:
 
-* The value of `$data` is interpreted as Relative JSON Pointer.
-* This pointer is resolved relative to the current instance being validated/processed/etc.
+* The value of `$data` is interpreted as a JSON Pointer or Relative JSON Pointer.
+* JSON pointers are resolved from the root of the document, while Relative JSON pointers are resolved relative to the current instance being validated/processed/etc.
 * The resolved value is taken to be the value of the schema for all further processing.
 
 When used in one of the permitted schema/LDO properties, then *before any further processing of the schema/LDO*:
 
 * The value of `$data` is interpreted as Relative JSON Pointer.
-* This pointer is resolved relative to the current instance being validated/processed/etc.
-* The resolved value is substituted as the property value
+* JSON pointers are resolved from the root of the document, while Relative JSON pointers are resolved relative to the current instance being validated/processed/etc.
+* The resolved value is substituted as the property value.
 
 ### Example
 
