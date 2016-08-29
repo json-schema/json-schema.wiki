@@ -20,7 +20,7 @@ This keyword would be available:
 
 ### Purpose
 
-This keyword would allow schemas to use values from the data, specified using [Relative JSON Pointers](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
+This keyword would allow schemas to use values from the data, specified using [JSON Pointers](https://tools.ietf.org/html/rfc6901) or [Relative JSON Pointers](http://tools.ietf.org/html/draft-luff-relative-json-pointer-00).
 
 This allows more complex behaviour, including interaction between different parts of the data.
 
