@@ -16,6 +16,8 @@ Support for these two keywords vary quite a lot between implementations. This pa
 
 ### Inline schema reference using JSON Pointer
 
+**NOTE:** as eventually specified in the JSON Reference draft RFC, it is not valid to have any other properties in the same object as "$ref".  Presumably this example predates that decision.  Noted here so as not to mislead, but left visible for historical accuracy.
+
 #### Schema
 
 ```json
