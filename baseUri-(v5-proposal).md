@@ -1,3 +1,6 @@
+This discussion, including the entire contents of this page, has been moved to
+https://github.com/json-schema-org/json-schema-spec/issues/46
+
 ### Proposed keywords
 
 * `baseUri`
