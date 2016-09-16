@@ -2,7 +2,7 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 
 #### General features
 
-* [`$data`](\$data-\(v5-proposal\)) - allow schemas to use values from the data, specified using Relative JSON Pointers
+* [`$data`](https://github.com/json-schema-org/json-schema-spec/issues/51) - allow schemas to use values from the data, specified using Relative JSON Pointers
 * [Multilingual meta-data](multilingual-meta-data-\(v5-proposal\)) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
 * [`enumNames`](enumNames-\(v5-proposal\)) - allow annotations for enum values
 * Document ["ban unknown properties"](ban-unknown-properties-mode-\(v5-proposal\)) mode - an optional (and *non-default*) extra check for undocumented properties
@@ -19,10 +19,10 @@ This is a list of proposed new features for v5.  They might not all make it in, 
 
 #### Hyper-schema features
 
-* [Extended templating syntax](Extended-templating-syntax-\(v5-proposal\)) - allow templating using data outside the immediate properties, and more
+* [Extended templating syntax](https://github.com/json-schema-org/json-schema-spec/issues/52) - allow templating using data outside the immediate properties, and more
 * [Templating for `rel` and maybe others](More-templating-\(v5-proposal\)) - allow extraction of more than just target URIs for links
 * [`propertyLinks`](propertyLinks-\(v5-proposal\)) - allow description of parent-child *relationship*, not just child format (possibly including link relation?)
-* [`baseUri`](baseUri-\(v5-proposal\)) - provide a base URI for resolving links in data, without implying anything else.
+* [`baseUri`](https://github.com/json-schema-org/json-schema-spec/issues/46) - provide a base URI for resolving links in data, without implying anything else.
 * [`linkSource`](linkSource-\(v5-proposal\)) - allow a link definition to specify a subject instance other than the data being described
 
 #### Semantic: `format`-related (optional)
