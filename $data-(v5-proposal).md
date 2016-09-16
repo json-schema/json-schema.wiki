@@ -1,3 +1,6 @@
+**NOTE:** This proposal has been migrated to https://github.com/json-schema-org/json-schema-spec/issues/51
+
+
 ### Proposed keywords
 
 * `$data`
