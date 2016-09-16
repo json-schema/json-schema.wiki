@@ -1,3 +1,5 @@
+**NOTE:** Migrated to https://github.com/json-schema-org/json-schema-spec/issues/52
+
 ### Proposed keywords
 
 Uses existing keyword - proposes extension of [`href`](href) in [LDOs](Link-description-object).
