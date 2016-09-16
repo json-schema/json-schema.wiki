@@ -1,4 +1,4 @@
-This is a list of proposed new features for v5.  They might not all make it in, and other features might be added.
+**NOTE:** Since this list was proposed, `v5` has become a minimal cleanup of `v4`, so these features are primarily now targeted at `v6`.  These proposals may or may not all be accepted, and others may be added.
 
 #### General features
 
