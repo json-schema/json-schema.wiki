@@ -1,4 +1,4 @@
-_under construction_
+**NOTE:** This page holds preliminary notes made during work on earlier drafts of the specification, and is not being updated.
 
 ## Purpose
 
