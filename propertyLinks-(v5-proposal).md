@@ -1,3 +1,5 @@
+**Note:** This proposal has been migrated to https://github.com/json-schema-org/json-schema-spec/issues/60
+
 ### Proposed keywords
 
 * `propertyLinks`
