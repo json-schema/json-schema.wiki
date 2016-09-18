@@ -1,3 +1,5 @@
+**NOTE:** This proposal has been migrated to https://github.com/json-schema-org/json-schema-spec/issues/57
+
 ## Problem
 
 the `enum` attribute for strings is really useful but has a severe limitation: **it does not support providing a human readable label for raw values**.
@@ -64,8 +66,4 @@ The main downside is duplication of efforts when backward compatibility is neede
 
 ## Discussion
 
-See [#211: [v5 proposal] choices (improvement to enum)](https://github.com/json-schema/json-schema/issues/211).
-
-## See also
-
-* [enumNames (v5 proposal)](https://github.com/json-schema/json-schema/wiki/enumNames-(v5-proposal))
+[Named enumerations](https://github.com/json-schema-org/json-schema-spec/issues/57)
