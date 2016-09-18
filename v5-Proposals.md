@@ -3,8 +3,8 @@
 #### General features
 
 * [`$data`](https://github.com/json-schema-org/json-schema-spec/issues/51) - allow schemas to use values from the data, specified using Relative JSON Pointers
-* [Multilingual meta-data](multilingual-meta-data-\(v5-proposal\)) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
-* [`enumNames`](enumNames-\(v5-proposal\)) - allow annotations for enum values
+* [Multilingual meta-data](https://github.com/json-schema-org/json-schema-spec/issues/53) - allow keywords such as `title` to provide a map from language codes to values (e.g. `{"title":{"en":"Example schema", "zh-tw": ...}}`)
+* [Named enumerations](https://github.com/json-schema-org/json-schema-spec/issues/57) - allow annotations for enum values
 * Document ["ban unknown properties"](ban-unknown-properties-mode-\(v5-proposal\)) mode - an optional (and *non-default*) extra check for undocumented properties
 * Custom error messages with [`errors`](https://github.com/json-schema/json-schema/wiki/Custom-error-messages-(v5-proposal)) keyword.
 
@@ -20,7 +20,7 @@
 #### Hyper-schema features
 
 * [Extended templating syntax](https://github.com/json-schema-org/json-schema-spec/issues/52) - allow templating using data outside the immediate properties, and more
-* [Templating for `rel` and maybe others](More-templating-\(v5-proposal\)) - allow extraction of more than just target URIs for links
+* [Templating for `rel` and maybe others](https://github.com/json-schema-org/json-schema-spec/issues/56) - allow extraction of more than just target URIs for links
 * [`propertyLinks`](propertyLinks-\(v5-proposal\)) - allow description of parent-child *relationship*, not just child format (possibly including link relation?)
 * [`baseUri`](https://github.com/json-schema-org/json-schema-spec/issues/46) - provide a base URI for resolving links in data, without implying anything else.
 * [`linkSource`](linkSource-\(v5-proposal\)) - allow a link definition to specify a subject instance other than the data being described
