@@ -1,3 +1,5 @@
+**NOTE:** This proposal was incorporated into Draft 04
+
 ## Description
 
 The validity of an array instance with regards to these keywords is determined as follows:
