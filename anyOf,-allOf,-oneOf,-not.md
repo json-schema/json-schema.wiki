@@ -1,3 +1,5 @@
+**NOTE:** This proposal was incorporated in Draft 04.
+
 ## Purpose
 
 Those four keywords intend to bring logical processing primitives to JSON Schema validation. They would allow to get rid of:
