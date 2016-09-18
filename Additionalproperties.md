@@ -1,3 +1,5 @@
+**NOTE:** This proposal was incorporated into Draft 04
+
 ## Description
 
 The validity of an object instance with regards to this keyword depends on its value:
