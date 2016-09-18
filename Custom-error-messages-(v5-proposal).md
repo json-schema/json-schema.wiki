@@ -1,3 +1,5 @@
+**Note:** This proposal has been migrated to https://github.com/json-schema-org/json-schema-spec/issues/62
+
 Add keyword `errors` that would contain error messages, potentially templated, that would be added to errors reported by validators when some keyword fails the validation. Example:
 
 ```
