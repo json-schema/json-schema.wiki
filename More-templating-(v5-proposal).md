@@ -1,3 +1,5 @@
+**NOTE:** This has been migrated to https://github.com/json-schema-org/json-schema-spec/issues/56
+
 ### Proposed keywords
 
 Uses existing keywords - proposes extension of [`rel`](rel) in [LDOs](Link-description-object).
@@ -12,7 +14,7 @@ Currently, the only property of links that is templated is "href".  However, som
 
 ### Values
 
-The allowed values would be exactly the same as for `href` (including the [extended templating syntax](Extended-templating-syntax-(v5-proposal\)), if applicable).
+The allowed values would be exactly the same as for `href` (including the [extended templating syntax](https://github.com/json-schema-org/json-schema-spec/issues/52), if applicable).
 
 ### Behaviour
 
