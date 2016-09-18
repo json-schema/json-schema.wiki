@@ -1,3 +1,5 @@
+**NOTE:** This proposal has been migrated to https://github.com/json-schema-org/json-schema-spec/issues/57
+
 ### Proposed keywords
 
 * `enumNames`
