@@ -1,3 +1,5 @@
+**NOTE:** This document refers to Draft 03 and will not be updated.
+
 ## Foreword
 
 In this page, you will find links to all currently existing defined validation keywords, and notes on the validation process itself.
