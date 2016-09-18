@@ -1,3 +1,5 @@
+**NOTE:** This page was written around the time of Draft 03 and is not being updated.
+
 ## Basic definitions
 
 ### JSON Schema
