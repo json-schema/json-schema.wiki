@@ -1,3 +1,5 @@
+**NOTE:** This algorithm was included in Draft 04.  Adding the more verbose wording to the web site is tracked at https://github.com/json-schema-org/json-schema-org.github.io/issues/25
+
 ## Implied keywords
 
 For one object member, the set of schemas which the associated value must be valid against depends on the member itself and the following keywords:
