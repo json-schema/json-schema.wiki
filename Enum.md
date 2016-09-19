@@ -1,3 +1,5 @@
+**NOTE:** The `enum` feature was included in Draft 04 (if not earlier).
+
 ## Description
 
 An instance will be valid with regards to this keyword if and only if it is _exactly equal_ to one of the elements in this keyword's value.
