@@ -1,3 +1,5 @@
+**NOTE:** This information has been incorporated into the specifications, and this page is no longer being updated.
+
 JSON Schema is not just for validation.  It can also be used to enrich instances with extra information, including hyper-links.
 
 ## Links
