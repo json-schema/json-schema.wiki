@@ -1,3 +1,5 @@
+This proposal has been incorporated into https://github.com/json-schema-org/json-schema-spec/issues/64
+
 ### Proposed keywords
 
 * `bounding`
