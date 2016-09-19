@@ -1,3 +1,5 @@
+**NOTE:** This proposal with this or very similar language was included in Draft 04
+
 ## Description
 
 An object instance is valid against this keyword if it satisfies both _property dependencies_ (if any) and _schema dependencies_ (if any), see below.
