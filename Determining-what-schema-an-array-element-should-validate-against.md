@@ -1,3 +1,5 @@
+**NOTE:** This algorithm was included in Draft 04.
+
 ## Implied keywords
 
 For one array element, the schema which this element must validate against depends on its index in the array and the following keywords:
