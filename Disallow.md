@@ -1,3 +1,5 @@
+**NOTE:** This Draft 03 feature was intentionally removed in Draft 04.  The functionality is now addressed with the `not` keyword.
+
 ## Description
 
 An instance is valid against this keyword if an only if:
