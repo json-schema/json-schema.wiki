@@ -1,3 +1,5 @@
+**NOTE:** This information has been migrated to https://github.com/json-schema-org/json-schema-org.github.io/issues/24
+
 ## Foreword
 
 If you implement JSON Reference support in your JSON Schema implementation, all points below should be considered carefully.
