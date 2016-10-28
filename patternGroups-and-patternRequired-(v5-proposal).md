@@ -1,3 +1,5 @@
+Added to new org as issue: https://github.com/json-schema-org/json-schema-spec/issues/117
+
 ### Proposed keywords
 
 This proposal would introduce two new keywords:
