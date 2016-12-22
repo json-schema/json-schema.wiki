@@ -1,20 +1,11 @@
-## Welcome to JSON Schema.
+# DEPRECATED
 
-_under construction_
+_This repository is **deprecated**.  JSON Schema work continues under the [json-schema-org organization](https://github.com/json-schema-org/) and its repositories._
 
-Here you will find mainly two types of contents:
+## Welcome to (the former home of the) JSON Schema Wiki.
 
-* a description of JSON Schema (OUTDATED - see spec for up-to-date version);
-* discussions on the next version of the draft.
+Here you will find some mostly outdated discussions of past and at-some-point-newly-proposed features.  Where possible, we have added a link to the newer discussions in the new repository.
 
-Contributions are welcome.
+## Proposals for future drafts
 
-* <a href="https://github.com/json-schema/json-schema/wiki/Anatomy-of-a-json-schema">Anatomy of a JSON Schema</a> **(OUT OF DATE: documents draft v3)**
-
-## Proposals for v5
-If you want to create a wiki page for a v5 feature or amendment it is recommended you:
-
- * Open an issue first with title \[Name-Of-Proposal\](v5 proposal). Hopefully some will tag it appropriately.
- * Create a wiki page with the same title, and link the title of the wiki page to the issue.
-
-[This page](https://github.com/json-schema/json-schema/wiki/v5-Proposals) summarizes the potential new features for v5 at current.
+* Please file issues at the [https://github.com/json-schema-org/json-schema-spec](json-schema-org/json-schema-spec repository)
