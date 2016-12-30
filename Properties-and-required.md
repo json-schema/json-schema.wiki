@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 An object instance is valid against these two keywords if and only if it contains all required members defined by these two keywords. See below.
