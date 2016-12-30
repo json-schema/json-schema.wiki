@@ -1,4 +1,10 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+
 **NOTE:** This page was written around the time of Draft 03 and is not being updated.
+
+----
 
 ## Basic definitions
 
