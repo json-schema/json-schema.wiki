@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 A numeric instance is valid against <tt>divisibleBy</tt> if and only if the remainder of the division of the instance by this keyword's value is 0.
