@@ -1,4 +1,10 @@
-Added to new org as issue: https://github.com/json-schema-org/json-schema-spec/issues/116
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+
+**NOTE:** Added to new org as issue: https://github.com/json-schema-org/json-schema-spec/issues/116
+
+----
 
 ### Proposed keywords
 
