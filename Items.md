@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 Validation of an array instance always succeeds with regards to this keyword. The purpose of <tt>items</tt> is to validate an array instance's children (ie, elements), see <a href="https://github.com/json-schema/json-schema/wiki/Determining-what-schema-an-array-element-should-validate-against">here</a>.
