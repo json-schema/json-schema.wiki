@@ -1,5 +1,11 @@
-This discussion, including the entire contents of this page, has been moved to
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+
+**NOTE:** This discussion, including the entire contents of this page, has been moved to
 https://github.com/json-schema-org/json-schema-spec/issues/46
+
+----
 
 ### Proposed keywords
 
