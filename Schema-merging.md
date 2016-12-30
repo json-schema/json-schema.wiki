@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 **This page is entirely speculative.  It does not represent behaviour in any existing specification.**
 
 ## The problem
