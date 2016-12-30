@@ -1,4 +1,10 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+
 **NOTE:** Since this list was proposed, `v5` has become a minimal cleanup of `v4`, so these features are primarily now targeted at `v6`.  These proposals may or may not all be accepted, and others may be added.
+
+----
 
 #### General features
 
