@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 A string instance is valid against <tt>maxLength</tt> if and only if its length is lower than, or equal to, this keyword's value.
