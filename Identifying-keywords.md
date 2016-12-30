@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Note: work in progress
 
 There is a lot to say about <tt>$ref</tt> an <tt>id</tt> in particular, this page tries and extripates useful information for day-to-day use of JSON Schema. If you consider the wording and explanations in this section to be inappropriate, confusing or just plain wrong, please [open an issue](https://github.com/json-schema/json-schema/issues).
