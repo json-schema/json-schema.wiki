@@ -1,4 +1,10 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+
 **NOTE:** This information has been incorporated into the specifications, and this page is no longer being updated.
+
+----
 
 JSON Schema is not just for validation.  It can also be used to enrich instances with extra information, including hyper-links.
 
