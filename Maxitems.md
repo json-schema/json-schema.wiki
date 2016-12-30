@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 An array instance is valid with regards to this keyword if and only if its number of elements is less than, or equal to, this keyword's value.
