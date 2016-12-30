@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 If the value of this keyword is boolean value <tt>false</tt>, validation of the instance always succeeds.
