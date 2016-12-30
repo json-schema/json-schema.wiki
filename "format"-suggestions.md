@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 This is a list of suggested values for "format", what they would roughly do, and any standards that would be appropriate to reference.
 
 These values may or may not make it into the specification - in fact, they may end up forming an out-of-spec registry of values.
