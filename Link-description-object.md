@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 A Link Description Object must be an object, and it has the following properties:
 
 ## Universal properties
