@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 Validation of an object instance against <tt>patternProperties</tt> always succeeds. This keyword only influences validation of this instance's children (ie, member values).
