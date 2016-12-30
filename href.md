@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 The <tt>href</tt> property of a Link Description Object is the only property that is templated.  It defines the URI that is the target of the link, and is filled out using values from the instance itself.
 
 The rules are: the `href` value in a Link Description Object can contain pairs of `{` and `}`.  These brackets (and the section of the string in between them) are replaced using data from the instances.  The value in between these brackets is used to determine what data is taken from the instance as a replacement:
