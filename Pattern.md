@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 A string instance is valid against <tt>pattern</tt> if and only if this keyword's value, which is a regular expression, matches the instance successfully.
