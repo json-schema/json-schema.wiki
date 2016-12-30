@@ -1,4 +1,10 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+
 **Note:** This proposal has been migrated to https://github.com/json-schema-org/json-schema-spec/issues/53
+
+----
 
 please note : this is an alternate proposal to the problem described already in 
 [multilingual-meta-data-(v5-proposal)](https://github.com/json-schema/json-schema/wiki/multilingual-meta-data-(v5-proposal)) 
