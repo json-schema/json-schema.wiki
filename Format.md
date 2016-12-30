@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## Description
 
 The <tt>format</tt> keyword value is a string which is called a _format attribute_. This format attribute only applies to a certain set of primitive types as defined by JSON Schema (see <a href="https://github.com/json-schema/json-schema/wiki/validation%20keywords">here</a>).
