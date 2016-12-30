@@ -1,4 +1,10 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+
 **NOTE:** This Draft 03 feature was intentionally removed in Draft 04.  The functionality is now addressed with the `not` keyword.
+
+----
 
 ## Description
 
