@@ -1,3 +1,8 @@
+## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+
+----
+----
+
 ## What this page IS NOT
 
 First things first: at this moment, **JSON Schema has no schema merging support**.
