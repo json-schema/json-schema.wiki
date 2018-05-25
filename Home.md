@@ -1,11 +1,5 @@
-# DEPRECATED
+# DEAD WIKI
 
-_This repository is **deprecated**.  JSON Schema work continues under the [json-schema-org organization](https://github.com/json-schema-org/) and its repositories._
+_This repository is **dead**.  JSON Schema work continues under the [json-schema-org organization](https://github.com/json-schema-org/) and its repositories._
 
-## Welcome to (the former home of the) JSON Schema Wiki.
-
-Here you will find some mostly outdated discussions of past and at-some-point-newly-proposed features.  Where possible, we have added a link to the newer discussions in the new repository.
-
-## Proposals for future drafts
-
-* Please file issues at the [https://github.com/json-schema-org/json-schema-spec](json-schema-org/json-schema-spec repository)
+Due to complicated history, no current JSON Schema team member has the required permissions to remove the wiki, hence all of the "DEAD PAGE" pages.  Even with a deprecation notice, the old pages still appeared high in search results and continued to cause confusion with outdated information.  The changed page titles ensures that any outdated links land here instead.
