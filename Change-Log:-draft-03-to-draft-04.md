@@ -5,13 +5,7 @@
 
 ## Note
 
-This page lists differences with draft v3.
-
-Links:
-
-* core: https://github.com/json-schema/json-schema/blob/next/proposals/json-schema-core.txt
-* validation: https://github.com/json-schema/json-schema/blob/next/proposals/json-schema-validation.txt
-* hyperschema: https://github.com/json-schema/json-schema/blob/next/proposals/json-schema-hypermedia.txt
+This page lists differences from draft-03 to draft-04.
 
 ## General
 
